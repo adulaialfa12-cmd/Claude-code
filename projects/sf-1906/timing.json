@@ -1,0 +1,464 @@
+[
+ {
+  "section": "1. Hook (0:00)",
+  "text": "At twelve minutes past five in the morning, on April eighteenth, nineteen oh six, San Francisco was asleep.",
+  "start": 0.0,
+  "end": 6.4,
+  "show_until": 7.08
+ },
+ {
+  "section": "1. Hook (0:00)",
+  "text": "Within minutes, the ground beneath it would tear open.",
+  "start": 7.08,
+  "end": 10.14,
+  "show_until": 10.7
+ },
+ {
+  "section": "1. Hook (0:00)",
+  "text": "Within days, most of the city would be gone.",
+  "start": 10.7,
+  "end": 13.42,
+  "show_until": 14.14
+ },
+ {
+  "section": "1. Hook (0:00)",
+  "text": "This is the story of the earthquake that destroyed a city, and the science it gave the world.",
+  "start": 14.14,
+  "end": 19.22,
+  "show_until": 20.12
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "In nineteen oh six, San Francisco was the great city of the American West.",
+  "start": 20.12,
+  "end": 24.42,
+  "show_until": 24.94
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "About four hundred thousand people lived here.",
+  "start": 24.94,
+  "end": 27.28,
+  "show_until": 27.88
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "Ships crowded the harbor, and the fortunes of the Gold Rush still shaped its streets.",
+  "start": 27.88,
+  "end": 32.52,
+  "show_until": 33.16
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "Grand hotels and theaters stood beside crowded wooden homes.",
+  "start": 33.16,
+  "end": 36.82,
+  "show_until": 37.34
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "It was a city built fast, mostly of wood and brick.",
+  "start": 37.34,
+  "end": 40.38,
+  "show_until": 41.0
+ },
+ {
+  "section": "2. The city before (0:35)",
+  "text": "And no one could imagine how quickly it could be undone.",
+  "start": 41.0,
+  "end": 44.18,
+  "show_until": 45.1
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "Running beneath the hills of California is a crack in the earth called the San Andreas Fault.",
+  "start": 45.1,
+  "end": 49.7,
+  "show_until": 50.3
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "Here, two enormous pieces of the planet's crust grind past each other, slowly, year after year.",
+  "start": 50.3,
+  "end": 56.84,
+  "show_until": 57.44
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "But the rock does not slide smoothly.",
+  "start": 57.44,
+  "end": 59.42,
+  "show_until": 59.78
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "It sticks, and the strain quietly builds, for decades.",
+  "start": 59.78,
+  "end": 63.64,
+  "show_until": 64.3
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "Like a ruler bent further and further, it can only bend so far.",
+  "start": 64.3,
+  "end": 68.4,
+  "show_until": 69.14
+ },
+ {
+  "section": "3. The fault (1:20)",
+  "text": "On that April morning, the rock finally broke.",
+  "start": 69.14,
+  "end": 71.94,
+  "show_until": 72.58
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "The fault snapped along roughly three hundred miles of California.",
+  "start": 72.58,
+  "end": 76.2,
+  "show_until": 76.86
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Scientists today estimate the quake at a magnitude of about seven point eight.",
+  "start": 76.86,
+  "end": 80.9,
+  "show_until": 81.52
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "In San Francisco, buildings swayed, cracked, and fell into the streets.",
+  "start": 81.52,
+  "end": 85.74,
+  "show_until": 86.28
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Chimneys crashed through roofs.",
+  "start": 86.28,
+  "end": 87.88,
+  "show_until": 88.24
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Brick walls collapsed onto the people sleeping inside.",
+  "start": 88.24,
+  "end": 91.12,
+  "show_until": 91.74
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Streets buckled, and car tracks twisted like ribbon.",
+  "start": 91.74,
+  "end": 94.7,
+  "show_until": 95.38
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Across northern California, towns felt the same violent shaking.",
+  "start": 95.38,
+  "end": 99.1,
+  "show_until": 99.76
+ },
+ {
+  "section": "4. The shaking (2:10)",
+  "text": "Yet in San Francisco, the shaking was only the beginning.",
+  "start": 99.76,
+  "end": 103.06,
+  "show_until": 103.84
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "As the ground went still, fires began to appear.",
+  "start": 103.84,
+  "end": 106.58,
+  "show_until": 107.14
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "Broken gas lines, overturned stoves, and fallen wires lit the ruins.",
+  "start": 107.14,
+  "end": 111.5,
+  "show_until": 112.18
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "Fire Chief Dennis Sullivan had spent years warning that the city's water supply could not survive a disaster.",
+  "start": 112.18,
+  "end": 117.86,
+  "show_until": 118.46
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "Three years earlier, he had told city leaders that it needed to be fixed.",
+  "start": 118.46,
+  "end": 122.1,
+  "show_until": 122.64
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "His warnings were never acted on.",
+  "start": 122.64,
+  "end": 124.46,
+  "show_until": 125.18
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "The earthquake had burst the water mains, and firefighters opened their hoses to almost nothing.",
+  "start": 125.18,
+  "end": 130.38,
+  "show_until": 130.979
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "Chief Sullivan never got to fight the blaze he had feared.",
+  "start": 130.979,
+  "end": 133.66,
+  "show_until": 134.2
+ },
+ {
+  "section": "5. The fire (3:10)",
+  "text": "A falling dome crushed the fire station where he was sleeping, and he died four days later.",
+  "start": 134.2,
+  "end": 139.22,
+  "show_until": 140.0
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "For three days, the fire swept across the city.",
+  "start": 140.0,
+  "end": 142.8,
+  "show_until": 143.34
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "Whole neighborhoods burned, block by block.",
+  "start": 143.34,
+  "end": 145.82,
+  "show_until": 146.48
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "Thousands of people fled with whatever they could carry.",
+  "start": 146.48,
+  "end": 148.98,
+  "show_until": 149.52
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "Some dragged trunks through the streets.",
+  "start": 149.52,
+  "end": 151.28,
+  "show_until": 151.72
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "Others simply walked, carrying nothing at all.",
+  "start": 151.72,
+  "end": 154.3,
+  "show_until": 154.94
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "Families camped in parks, and slept on hillsides, watching their city burn in the night.",
+  "start": 154.94,
+  "end": 159.94,
+  "show_until": 160.24
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "When the flames finally died, about two hundred twenty-five thousand people had lost their homes.",
+  "start": 160.24,
+  "end": 166.06,
+  "show_until": 166.64
+ },
+ {
+  "section": "6. Three days of flames (4:25)",
+  "text": "That was more than half the city.",
+  "start": 166.64,
+  "end": 168.16,
+  "show_until": 168.8
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "At first, officials reported that about seven hundred people had died.",
+  "start": 168.8,
+  "end": 172.72,
+  "show_until": 173.28
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "But that number was never complete.",
+  "start": 173.28,
+  "end": 175.1,
+  "show_until": 175.68
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "Today, scientists believe the real toll was several times higher, likely at least three thousand.",
+  "start": 175.68,
+  "end": 181.84,
+  "show_until": 182.48
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "No one will ever know the exact number.",
+  "start": 182.48,
+  "end": 184.54,
+  "show_until": 185.16
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "It remains one of the deadliest disasters in American history.",
+  "start": 185.16,
+  "end": 188.44,
+  "show_until": 189.0
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "And it left a question hanging over every survivor.",
+  "start": 189.0,
+  "end": 191.64,
+  "show_until": 192.26
+ },
+ {
+  "section": "7. How many died? (5:30)",
+  "text": "How could a city be so unprepared?",
+  "start": 192.26,
+  "end": 194.48,
+  "show_until": 195.1
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "Out of the ruins came a scientific breakthrough.",
+  "start": 195.1,
+  "end": 197.54,
+  "show_until": 198.12
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "Investigators crossed California, measuring how far the ground had moved.",
+  "start": 198.12,
+  "end": 202.2,
+  "show_until": 202.7
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "Their findings were gathered in a landmark study known as the Lawson report.",
+  "start": 202.7,
+  "end": 206.74,
+  "show_until": 207.36
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "Roads and fences had been torn apart, and shifted by many feet.",
+  "start": 207.36,
+  "end": 211.24,
+  "show_until": 211.8
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "A scientist named Harry Fielding Reid studied those measurements.",
+  "start": 211.8,
+  "end": 215.32,
+  "show_until": 215.92
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "In nineteen ten, he proposed an idea called elastic rebound.",
+  "start": 215.92,
+  "end": 219.78,
+  "show_until": 220.4
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "Rock bends and stores energy, like a stretched rubber band, until it snaps back.",
+  "start": 220.4,
+  "end": 225.14,
+  "show_until": 225.72
+ },
+ {
+  "section": "8. The science (6:10)",
+  "text": "That idea still sits at the heart of how we understand earthquakes today.",
+  "start": 225.72,
+  "end": 229.58,
+  "show_until": 230.2
+ },
+ {
+  "section": "9. Rebuilding (7:00)",
+  "text": "The people of San Francisco did not give up on their city.",
+  "start": 230.2,
+  "end": 233.1,
+  "show_until": 233.56
+ },
+ {
+  "section": "9. Rebuilding (7:00)",
+  "text": "They rebuilt, faster than anyone had expected.",
+  "start": 233.56,
+  "end": 236.34,
+  "show_until": 236.92
+ },
+ {
+  "section": "9. Rebuilding (7:00)",
+  "text": "New buildings were designed to resist fire and shaking.",
+  "start": 236.92,
+  "end": 239.74,
+  "show_until": 240.28
+ },
+ {
+  "section": "9. Rebuilding (7:00)",
+  "text": "The city later built a new water system, so that firefighters would never again face empty hoses.",
+  "start": 240.28,
+  "end": 245.72,
+  "show_until": 246.32
+ },
+ {
+  "section": "9. Rebuilding (7:00)",
+  "text": "In nineteen fifteen, San Francisco invited the world to the Panama-Pacific Exposition, to show how far it had come.",
+  "start": 246.32,
+  "end": 253.16,
+  "show_until": 253.8
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "San Francisco still lives on that same fault.",
+  "start": 253.8,
+  "end": 256.32,
+  "show_until": 256.88
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "The next great earthquake is not a question of if, but when.",
+  "start": 256.88,
+  "end": 260.38,
+  "show_until": 260.959
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "But the city learned a lesson written in ashes.",
+  "start": 260.959,
+  "end": 263.42,
+  "show_until": 264.08
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "Cities survive disasters by preparing for them, and by listening to the people who warn us.",
+  "start": 264.08,
+  "end": 269.02,
+  "show_until": 269.62
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "The earthquake of nineteen oh six broke a city.",
+  "start": 269.62,
+  "end": 272.3,
+  "show_until": 272.72
+ },
+ {
+  "section": "10. Legacy (7:30)",
+  "text": "But it also taught the world how the earth really works.",
+  "start": 272.72,
+  "end": 275.66,
+  "show_until": 277.16
+ }
+]

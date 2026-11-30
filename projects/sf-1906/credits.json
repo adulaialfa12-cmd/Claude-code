@@ -1,0 +1,309 @@
+{
+ "01": {
+  "shot": 1,
+  "sentences": [
+   1,
+   2
+  ],
+  "file": "photos/shot01.jpg",
+  "pk": "2007681301",
+  "title": "[Two men cleaning street, horse-drawn wagon and damaged buildings in the background, after the 1906 San Francisco earthquake]",
+  "creator": "Genthe, Arnold, 1869-1942",
+  "date": "[1906]",
+  "reproduction_number": "LC-USZ62-17359 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2007681301/",
+  "query": "san francisco earthquake 1906 ruins street",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "02": {
+  "shot": 2,
+  "sentences": [
+   3,
+   3
+  ],
+  "file": "photos/shot02.jpg",
+  "pk": "2023635599",
+  "title": "A panorama of ruins from Mark Hopkin's Institute on Nob Hill, San Francisco, April 1906",
+  "creator": "Universal View Co.",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48672 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635599/",
+  "query": "san francisco ruins panorama 1906 nob hill",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "03": {
+  "shot": 3,
+  "sentences": [
+   4,
+   5
+  ],
+  "file": "photos/shot03.jpg",
+  "pk": "2002698585",
+  "title": "Market (left) and Post Streets, looking west, San Francisco",
+  "creator": null,
+  "date": "c1905.",
+  "reproduction_number": "LC-DIG-stereo-1s10711 (digital file from original)\nLC-USZ62-76488 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2002698585/",
+  "query": "market street san francisco 1905",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "05": {
+  "shot": 5,
+  "sentences": [
+   7,
+   8
+  ],
+  "file": "photos/shot05.jpg",
+  "pk": "2011636082",
+  "title": "Garden Court of the Sheraton Palace Hotel, San Francisco, California",
+  "creator": "Highsmith, Carol M., 1946-",
+  "date": "[between 1980 and 2006]",
+  "reproduction_number": "LC-DIG-highsm-17888 (digital file from original)\nLC-HS503-6350 (color film transparency)",
+  "source": "https://www.loc.gov/pictures/item/2011636082/",
+  "query": "palace hotel san francisco 1906",
+  "rights": "No known restrictions on publication (Library of Congress)",
+  "rejected": "modern color photo of the rebuilt Sheraton Palace, not 1906"
+ },
+ "06": {
+  "shot": 6,
+  "sentences": [
+   9,
+   9
+  ],
+  "file": "photos/shot06.jpg",
+  "pk": "2005691266",
+  "title": "City Hall after the earthquake, showing the shattered foundations, San Francisco, Cal.",
+  "creator": "Griffith & Griffith.",
+  "date": "c1906.",
+  "reproduction_number": "LC-DIG-ppmsca-09828 (digital file from original stereograph)",
+  "source": "https://www.loc.gov/pictures/item/2005691266/",
+  "query": "san francisco earthquake ruins city hall 1906",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "10": {
+  "shot": 10,
+  "sentences": [
+   18,
+   19
+  ],
+  "file": "photos/shot10.jpg",
+  "pk": "2004680492",
+  "title": "San Francisco Earthquake and Fire: partially collapsed buildings, tents, man seated in rocking chair in foreground",
+  "creator": null,
+  "date": "c1906 May.",
+  "reproduction_number": "LC-USZ62-56472 (b&w film copy neg. of half stereo)",
+  "source": "https://www.loc.gov/pictures/item/2004680492/",
+  "query": "san francisco 1906 earthquake collapsed building",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "11": {
+  "shot": 11,
+  "sentences": [
+   20,
+   20
+  ],
+  "file": "photos/shot11.jpg",
+  "pk": "2023635500",
+  "title": "Opening safes from the great business buildings wrecked by earthquake, San Francisco, Cal.",
+  "creator": "Underwood & Underwood",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48573 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635500/",
+  "query": "san francisco earthquake wrecked building",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "13": {
+  "shot": 13,
+  "sentences": [
+   22,
+   23
+  ],
+  "file": "photos/shot13.jpg",
+  "pk": "2012646329",
+  "title": "Santa Rosa flour mill, after earthquake, April 18th 1906, Santa Rosa, Cal.",
+  "creator": "Hosmer, W. S.",
+  "date": "1906.",
+  "reproduction_number": "LC-USZ62-20370 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2012646329/",
+  "query": "santa rosa earthquake 1906 ruins",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "14": {
+  "shot": 14,
+  "sentences": [
+   24,
+   25
+  ],
+  "file": "photos/shot14.jpg",
+  "pk": "2025662826",
+  "title": "The burning of Lincoln School and the Metropolitan Temple on Fifth Street, San Francisco, Cal., April 18, 1906",
+  "creator": null,
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-pcrd-1a01206 (digital file from original, front)\nLC-DIG-pcrd-2a01206 (digital file from original, back)",
+  "source": "https://www.loc.gov/pictures/item/2025662826/",
+  "query": "san francisco earthquake fire 1906 burning",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "15": {
+  "shot": 15,
+  "sentences": [
+   26,
+   28
+  ],
+  "file": "photos/shot15.jpg",
+  "pk": "ca0723",
+  "title": "San Francisco Fire Department, Pumping Station No. 2, Van Ness Avenue at Bay, San Francisco, San Francisco County, CA",
+  "creator": "Historic American Engineering Record",
+  "date": "Documentation compiled after 1968",
+  "reproduction_number": null,
+  "source": "https://www.loc.gov/pictures/item/ca0723/",
+  "query": "san francisco fire department 1906 engine",
+  "rights": "No known restrictions on publication (Library of Congress)",
+  "rejected": "modern color photo of pumping station gauges, not 1906"
+ },
+ "19": {
+  "shot": 19,
+  "sentences": [
+   37,
+   37
+  ],
+  "file": "photos/shot19.jpg",
+  "pk": "2023635706",
+  "title": "Refugees in camp at Golden Gate Park, San Francisco, Cal.",
+  "creator": "Griffith, Geo. W.",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48779 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635706/",
+  "query": "san francisco 1906 refugee camp golden gate park",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "20": {
+  "shot": 20,
+  "sentences": [
+   38,
+   39
+  ],
+  "file": "photos/shot20.jpg",
+  "pk": "2007660522",
+  "title": "Panorama of burned district from Jones & Bush Sts., S.F.",
+  "creator": "Street, W. J.",
+  "date": "c1906.",
+  "reproduction_number": "LC-USZ62-123116 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2007660522/",
+  "query": "san francisco 1906 burned district panorama",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "21": {
+  "shot": 21,
+  "sentences": [
+   40,
+   42
+  ],
+  "file": "photos/shot21.jpg",
+  "pk": "2023635591",
+  "title": "An outlook of ruins, N.E. from Nob Hill to Telegraph Hill, San Francisco, April 1906",
+  "creator": "Universal View Co.",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48664 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635591/",
+  "query": "san francisco ruins 1906 view from hill",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "22": {
+  "shot": 22,
+  "sentences": [
+   43,
+   46
+  ],
+  "file": "photos/shot22.jpg",
+  "pk": "89709550",
+  "title": "Ruins of City Hall, from the corners of Van Ness Ave. and Market Sts., Friday the 20th, April 1906",
+  "creator": null,
+  "date": "c1906.",
+  "reproduction_number": "LC-USZ62-96787 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/89709550/",
+  "query": "san francisco 1906 city hall ruins",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "26": {
+  "shot": 26,
+  "sentences": [
+   55,
+   56
+  ],
+  "file": "photos/shot26.jpg",
+  "pk": "ca1255",
+  "title": "Grace Building, 87 Third Street, San Francisco, San Francisco County, CA",
+  "creator": "Historic American Buildings Survey",
+  "date": "Documentation compiled after 1933",
+  "reproduction_number": null,
+  "source": "https://www.loc.gov/pictures/item/ca1255/",
+  "query": "san francisco rebuilding 1907 construction",
+  "rights": "No known restrictions on publication (Library of Congress)",
+  "rejected": "modern photo of Grace Building, not 1906-era rebuilding"
+ },
+ "28": {
+  "shot": 28,
+  "sentences": [
+   59,
+   59
+  ],
+  "file": "photos/shot28.jpg",
+  "pk": "2022641364",
+  "title": "West from the So. Pacific R.R. Bldg. on the Avenue of Palms to the Tower of Jewels and the Towers of the Court of Flowers, Panama-Pacific Int. Expo., San Francisco, Calif.",
+  "creator": "Keystone View Company",
+  "date": "1915.",
+  "reproduction_number": "LC-USZ62-29938 (b&w film copy neg. of half stereo)",
+  "source": "https://www.loc.gov/pictures/item/2022641364/",
+  "query": "panama-pacific international exposition 1915 tower of jewels",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "29": {
+  "shot": 29,
+  "sentences": [
+   60,
+   61
+  ],
+  "file": "photos/shot29.jpg",
+  "pk": "2007663448",
+  "title": "Panama-Pacific International Exposition, Feb. 20, 1914, one year before opening day",
+  "creator": "Swadley, W. Wesley",
+  "date": "1914 February 20.",
+  "reproduction_number": "",
+  "source": "https://www.loc.gov/pictures/item/2007663448/",
+  "query": "san francisco 1915 skyline",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "30": {
+  "shot": 30,
+  "sentences": [
+   62,
+   63
+  ],
+  "file": "photos/shot30.jpg",
+  "pk": "2007663896",
+  "title": "Bird's-eye-view of ruins of San Francisco from captive airship, 600 feet above Folsom between Fifth and Sixth Sts.",
+  "creator": "Geo. R. Lawrence Co.",
+  "date": "c1906.",
+  "reproduction_number": "LC-DIG-ppmsca-73526 (digital file from original, copy 2)\nLC-DIG-ds-08266 (digital file from original item)\nLC-USZ62-136557 (b&w film copy neg. of whole panorama)\nLC-USZ62-53409 (b&w film copy neg. made from another print)",
+  "source": "https://www.loc.gov/pictures/item/2007663896/",
+  "query": "san francisco earthquake ruins 1906 view",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "31": {
+  "shot": 31,
+  "sentences": [
+   64,
+   65
+  ],
+  "file": "photos/shot31.jpg",
+  "pk": "2007660705",
+  "title": "No. 2, Panorama of the ruins in the valley that sweeps from Russian Hill to Telegraphs Hill, showing Alcatraz Island in the distance. Supplement to San Francisco Examiner, July 14, 1906",
+  "creator": "Kytka, Theodore",
+  "date": "1906.",
+  "reproduction_number": "LC-USZ62-124174 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2007660705/",
+  "query": "san francisco panorama 1906 ruins",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ }
+}
