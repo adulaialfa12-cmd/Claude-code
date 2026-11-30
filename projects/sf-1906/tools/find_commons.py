@@ -5,7 +5,7 @@ description or date mentions a year between 1850 and 1960.
 Updates credits.json and photos/. Safe to re-run.
 Run from the sf-1906 folder:  python3 -u -I tools/find_commons.py
 """
-import json, os, re, time, urllib.parse, urllib.request, html
+import json, os, re, time, urllib.error, urllib.parse, urllib.request, html
 
 QUERIES = {
  "00": ["San Francisco panorama 1906 before earthquake", "San Francisco skyline 1905 Ferry Building"],
@@ -29,10 +29,18 @@ HDR = {"User-Agent": "history-video-research/1.0 (educational documentary projec
 YEAR = re.compile(r"\b(18[5-9]\d|19[0-5]\d)\b")
 
 def get(url, binary=False):
-    time.sleep(3)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=60) as r:
-        d = r.read()
-    return d if binary else json.loads(d)
+    """Slow and polite: 12 s between requests, wait 60 s and retry on HTTP 429."""
+    for attempt in range(4):
+        time.sleep(12)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=60) as r:
+                d = r.read()
+            return d if binary else json.loads(d)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 3:
+                raise
+            print("  429, waiting 60 s ...", urllib.parse.urlparse(url).netloc, flush=True)
+            time.sleep(60)
 
 def strip(s): return re.sub(r"<[^>]+>", "", html.unescape(s or "")).strip()
 
