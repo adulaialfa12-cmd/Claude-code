@@ -305,5 +305,21 @@
   "source": "https://www.loc.gov/pictures/item/2007660705/",
   "query": "san francisco panorama 1906 ruins",
   "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "12": {
+  "shot": 12,
+  "sentences": [
+   21,
+   21
+  ],
+  "file": "photos/shot12.jpg",
+  "pk": "File:Sanfranciscoearthquake1906.jpg",
+  "title": "Sanfranciscoearthquake1906",
+  "creator": "",
+  "date": "Taken in\u00a01906",
+  "reproduction_number": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Sanfranciscoearthquake1906.jpg",
+  "query": "1906 San Francisco earthquake street damage",
+  "rights": "Public domain (Wikimedia Commons)"
  }
 }
