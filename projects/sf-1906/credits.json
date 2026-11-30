@@ -54,15 +54,14 @@
    8
   ],
   "file": "photos/shot05.jpg",
-  "pk": "2011636082",
-  "title": "Garden Court of the Sheraton Palace Hotel, San Francisco, California",
-  "creator": "Highsmith, Carol M., 1946-",
-  "date": "[between 1980 and 2006]",
-  "reproduction_number": "LC-DIG-highsm-17888 (digital file from original)\nLC-HS503-6350 (color film transparency)",
-  "source": "https://www.loc.gov/pictures/item/2011636082/",
-  "query": "palace hotel san francisco 1906",
-  "rights": "No known restrictions on publication (Library of Congress)",
-  "rejected": "modern color photo of the rebuilt Sheraton Palace, not 1906"
+  "pk": "2023635463",
+  "title": "From Palace Hotel, over ruins of Grand Hotel E. to Wells Fargo & Co. Bldg., San Francisco, Cal.",
+  "creator": "Underwood & Underwood",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48536 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635463/",
+  "query": "palace hotel san francisco ruins",
+  "rights": "No known restrictions on publication (Library of Congress)"
  },
  "06": {
   "shot": 6,
@@ -151,15 +150,14 @@
    28
   ],
   "file": "photos/shot15.jpg",
-  "pk": "ca0723",
-  "title": "San Francisco Fire Department, Pumping Station No. 2, Van Ness Avenue at Bay, San Francisco, San Francisco County, CA",
-  "creator": "Historic American Engineering Record",
-  "date": "Documentation compiled after 1968",
-  "reproduction_number": null,
-  "source": "https://www.loc.gov/pictures/item/ca0723/",
-  "query": "san francisco fire department 1906 engine",
-  "rights": "No known restrictions on publication (Library of Congress)",
-  "rejected": "modern color photo of pumping station gauges, not 1906"
+  "pk": "2005675866",
+  "title": "On duty \"amid the encircling gloom\" of a city's certain destruction. Magnificent fire scene near Union Ferry Bldg. San Francisco, U.S.A.",
+  "creator": "Wasson, C. L. (Charles L.)",
+  "date": "c1906 July 21.",
+  "reproduction_number": "LC-DIG-stereo-1s48838 (digital file from original)\nLC-DIG-ppmsca-09839 (digital file from original stereograph)\nLC-USZ62-57128 (b&w film copy neg. of full stereo)\nLC-USZ62-33523 (b&w film copy neg. of left half stereo)",
+  "source": "https://www.loc.gov/pictures/item/2005675866/",
+  "query": "san francisco 1906 fire engine",
+  "rights": "No known restrictions on publication (Library of Congress)"
  },
  "19": {
   "shot": 19,
@@ -232,15 +230,14 @@
    56
   ],
   "file": "photos/shot26.jpg",
-  "pk": "ca1255",
-  "title": "Grace Building, 87 Third Street, San Francisco, San Francisco County, CA",
-  "creator": "Historic American Buildings Survey",
-  "date": "Documentation compiled after 1933",
-  "reproduction_number": null,
-  "source": "https://www.loc.gov/pictures/item/ca1255/",
-  "query": "san francisco rebuilding 1907 construction",
-  "rights": "No known restrictions on publication (Library of Congress)",
-  "rejected": "modern photo of Grace Building, not 1906-era rebuilding"
+  "pk": "2023635425",
+  "title": "One year of rebuilding,--San Francisco from Kohl Building, north to Telegraph Hill",
+  "creator": "Underwood & Underwood",
+  "date": "1907.",
+  "reproduction_number": "LC-DIG-stereo-1s48498 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635425/",
+  "query": "san francisco rebuilding",
+  "rights": "No known restrictions on publication (Library of Congress)"
  },
  "28": {
   "shot": 28,
@@ -321,5 +318,117 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sanfranciscoearthquake1906.jpg",
   "query": "1906 San Francisco earthquake street damage",
   "rights": "Public domain (Wikimedia Commons)"
+ },
+ "00": {
+  "shot": 0,
+  "sentences": [
+   0,
+   0
+  ],
+  "file": "photos/shot00.jpg",
+  "pk": "ca0714.photos.016044p",
+  "title": "1.  Historic American Buildings Survey Wells Fargo Bank Historical Museum PANORAMA - FACING SOUTH April 18, 1906 - San Francisco, Historic View, 1906, San Francisco, San Francisco County, CA",
+  "creator": null,
+  "date": "",
+  "reproduction_number": "HABS CAL,38-SANFRA,106--1",
+  "source": "https://www.loc.gov/pictures/item/ca0714.photos.016044p/",
+  "query": "san francisco panorama 1906",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "04": {
+  "shot": 4,
+  "sentences": [
+   6,
+   6
+  ],
+  "file": "photos/shot04.jpg",
+  "pk": "2014649292",
+  "title": "San Francisco harbor from Telegraph Hill, Calif.",
+  "creator": "Keystone View Company.",
+  "date": "c1923 Jun. 2.",
+  "reproduction_number": "LC-DIG-stereo-1s10694 (digital file from original)\nLC-USZ62-26281 (b&w film copy neg. right half stereo)",
+  "source": "https://www.loc.gov/pictures/item/2014649292/",
+  "query": "san francisco harbor",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "08": {
+  "shot": 8,
+  "sentences": [
+   12,
+   15
+  ],
+  "file": "photos/shot08.jpg",
+  "pk": "2023636639",
+  "title": "Remarkable earthquake fissure in the Sobrante Hills near Berkeley, Cal.",
+  "creator": "Keystone View Company",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48935 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023636639/",
+  "query": "earthquake fissure 1906",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "16": {
+  "shot": 16,
+  "sentences": [
+   29,
+   31
+  ],
+  "file": "photos/shot16.jpg",
+  "pk": "2003679673",
+  "title": "[Scene painter amid earthquake rubble painting picture of ruins of large building after San Francisco earhtquake-fire. 1906",
+  "creator": null,
+  "date": "1906.",
+  "reproduction_number": "LC-USZ62-64748 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2003679673/",
+  "query": "san francisco fire 1906",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "17": {
+  "shot": 17,
+  "sentences": [
+   32,
+   33
+  ],
+  "file": "photos/shot17.jpg",
+  "pk": "2005675868",
+  "title": "San Francisco Earthquake and Fire, 1906: The Call Building in a maelstrom of flame",
+  "creator": null,
+  "date": "c1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48837 (digital file from original)\nLC-USZ62-57130 (b&w film copy neg.)",
+  "source": "https://www.loc.gov/pictures/item/2005675868/",
+  "query": "san francisco 1906 flames",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "18": {
+  "shot": 18,
+  "sentences": [
+   34,
+   36
+  ],
+  "file": "photos/shot18.jpg",
+  "pk": "2023635597",
+  "title": "Cheerful in adversity, in refugee camp, San Francisco, April 1906",
+  "creator": "Universal View Co.",
+  "date": "1906.",
+  "reproduction_number": "LC-DIG-stereo-1s48670 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2023635597/",
+  "query": "refugees san francisco 1906",
+  "rights": "No known restrictions on publication (Library of Congress)"
+ },
+ "24": {
+  "shot": 24,
+  "sentences": [
+   49,
+   50
+  ],
+  "file": "photos/shot24.jpg",
+  "pk": "2016825111",
+  "title": "Amouri Seismograph for recording earthquakes (Weather Bureau)",
+  "creator": null,
+  "date": "[between 1910 and 1925]",
+  "reproduction_number": "LC-DIG-npcc-31685 (digital file from original)",
+  "source": "https://www.loc.gov/pictures/item/2016825111/",
+  "query": "seismograph earthquake",
+  "rights": "No known restrictions on publication (Library of Congress)"
  }
 }
