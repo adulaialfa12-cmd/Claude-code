@@ -10,15 +10,10 @@ the topic is geopolitics, money, or power.
 
 ## Style key
 
-Reusable style key already generated — attach its job id as an image
-reference instead of regenerating:
-
-```
-STYLE KEY (diorama): 0561c26f-ad53-44da-815d-a8796d32d864
-```
-
-If a fresh key is ever needed, the prompt that produced it
-(`generate_image`, `nano_banana_pro`, 16:9):
+Look up the diorama key in `references/assets.md` and attach its job id as
+an image reference. If none is recorded yet, generate one
+(`generate_image`, `nano_banana_pro`, 16:9) with the prompt below, then
+record the id in `references/assets.md`:
 
 ```
 Cinematic vintage paper diorama style swatch, documentary collage
@@ -61,16 +56,16 @@ alongside the style key as extra `image_references` and say "the X from
 the reference image" in the prompt so the object doesn't morph between
 clips:
 
-| Prop | Job id |
-|---|---|
-| Paper nuclear missile (orange nose) | 0cb0ada4-5376-44fe-8950-822425825336 |
-| Aged newspaper front page (censor-bar portrait) | 4cf403d1-6791-4661-af13-7d61330accdd |
-| Powder keg "WHO BLINKS?" + coiled fuse | 68d803d1-3876-4410-9be4-9d800f6913be |
-| Three leader cutouts (US red tie / RU / CN) | bd35a771-ddd9-456f-827a-18027293d1b0 |
+Prop ids live in the registry in `references/assets.md` (none ship with
+this skill — ids are tied to the Higgsfield account that generated them).
+Examples of useful props: a powder keg with a coiled fuse, an aged newspaper
+front page with an anonymous censor-bar portrait, a burnt-orange stamp.
 
 New props: `generate_image` + `nano_banana_pro`, 1:1, style key attached,
 "Single reusable prop asset, centered on a plain warm off-white paper
-background… Nothing else in frame."
+background… Nothing else in frame." Record each new prop's id in
+`references/assets.md`. People-props are always anonymous archetypes with
+censor bars — never a recognizable real person.
 
 ## Engine: seedance_2_0 (ref-grade)
 
@@ -92,9 +87,8 @@ beautifully. Its native audio (fuse crackle, drones, impacts) survives
 assembly under the voiceover — design it in the prompt ("Sound design: …
 No speech.").
 
-gemini_omni (30 cr) is the fallback — notably it renders RECOGNIZABLE
-politician likenesses from descriptions where seedance refuses (see
-moderation notes).
+gemini_omni (30 cr) is the cheaper fallback when seedance is unavailable or
+the budget is tight — not a way around seedance's moderation.
 
 ## Fake-oner block prompt shape
 
@@ -120,11 +114,10 @@ ramps.
 The shot: from black, EXTREME slow-motion macro of a halftone-printed
 human eye on newsprint as a thick black censor bar SLAMS down over it
 like a guillotine, paper dust exploding on impact. Violent speed-ramp
-pull-back reveals it is a giant newspaper front-page portrait of a
-heavyset elderly American statesman with a long red tie; a gust RIPS the
-page away revealing a second portrait — a compact stern Russian
-statesman — ripped away again to a third — an East Asian statesman —
-each rip faster than the last. The camera then DIVES at full speed into a
+pull-back reveals it is a giant newspaper front-page portrait of an
+anonymous suited statesman with a censor bar over the eyes; a gust RIPS
+the page away revealing a second anonymous censor-barred portrait, ripped
+away again to a third, each rip faster than the last. The camera then DIVES at full speed into a
 tearing gap in a giant aged treaty document as a burnt-orange stamp
 punches the letterpress word "EXPIRED" across it; the lens plunges
 through the torn fibers into swirling paper dust, ending mid-dive fully
@@ -134,18 +127,20 @@ rips, one massive stamp punch, rushing paper wind. No speech.
 No text except "EXPIRED". …
 ```
 
-## Moderation map (hard-won)
+## Moderation notes
 
-- **Named politicians in video prompts → job FAILS** on seedance (submits
-  fine, dies at render). Names are fine in the TTS voiceover.
-- **Close-up recognizable statesman faces** (even described, unnamed) →
-  seedance fails; **gemini_omni renders them** — route face-forward
-  blocks to gemini, keep the same style key.
-- Mid-shot / full-body "leader with red tie / compact Russian / East
-  Asian statesman" descriptions pass on BOTH engines. Censor bars over
-  the eyes both sell the editorial look and defuse likeness issues.
+A moderation failure means change the content, never switch engines to get
+the same content through.
+
+- **Named politicians in video prompts → job fails.** Keep names out of
+  video prompts; they may be spoken in the voiceover when factually
+  relevant.
+- **Recognizable faces of real people are off-limits** (see Channel rules
+  in `SKILL.md`). Use anonymous mid-shot / full-body archetypes ("a suited
+  statesman") with censor bars over the eyes — they sell the editorial
+  look and avoid likeness problems.
 - **"mushroom cloud" → nsfw flag.** Replace with another silhouette
-  (hourglass worked and fit the deadline theme better).
+  (an hourglass worked and fit a deadline theme better).
 - The server intercepts stylized prompts with `preset_recommendation`
   notices (3D RENDER / IN THE DARK / DROWN IN MUSIC / FREE FALL…). Never
   accept — resubmit with `declined_preset_id` from `retry_literal_with`.

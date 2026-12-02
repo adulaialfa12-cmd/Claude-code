@@ -39,7 +39,7 @@ push-ins during "listen to this" beats, whip-pans or page-flips between
 ideas, parallax drift between collage layers. Something should always be
 moving, but only one thing should be *loud* at a time.
 
-## STYLE KEY prompt (only for 16:9 runs — default 9:16 uses the preset)
+## STYLE KEY prompt (16:9 default — 9:16 Shorts can use the free preset instead)
 
 Use with `generate_image`, model `nano_banana_pro`, `aspect_ratio: "16:9"`:
 

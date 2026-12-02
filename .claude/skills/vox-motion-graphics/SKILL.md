@@ -36,36 +36,67 @@ motion-designed magazine spread, never a filmed scene.
 - **Paper-diorama documentary** (`references/diorama-doc.md`) — cinematic sepia
   newsprint dioramas, censor-bar cutout figures, one burnt-orange accent,
   letterpress text ON props, fake-oner FPV camera. Best for geopolitics,
-  money, power, anything the user wants "cinematic" or high-energy. Comes
-  with a ready style key and a registry of reusable prop assets.
+  money, power, anything the user wants "cinematic" or high-energy. Its
+  style key and reusable props are generated once per account and recorded
+  in `references/assets.md`.
 
 ## Operating mode
 
-This skill is built to run **hands-off**. The user delegates everything:
-topic discovery, script, voice, assets, assembly. That means:
+The free phases run hands-off; spending credits needs one explicit approval.
 
 - If the user gave a topic, angle, duration, or voice preference — honor it.
   Everything they didn't specify, decide yourself using the defaults below.
-- Right before submitting the first **paid** generation, post one short plan
-  message (topic, angle, block count, voice, estimated credits) so the user
-  can interrupt — then **proceed immediately without waiting for approval**,
-  unless the user asked to be consulted.
-- Never stop mid-pipeline to ask a question you can answer with a default.
-  Delivering loose clips instead of an assembled MP4 is a failure.
+- Run the free phases (T, R, 2, 3) without stopping.
+- **Approval gate:** before the first **paid** generation, post one plan
+  message — topic + runner-up, angle, format (16:9 / 9:16), block count,
+  voice, engine, the full script, the Sources list, and the estimated
+  credits (use `get_cost: true` / `estimate_video_cost`). Then **stop and
+  wait for the user to approve**. Proceed without waiting only if the user
+  said so in this request (e.g. "don't ask, just make it").
+- After approval, never stop mid-pipeline to ask a question you can answer
+  with a default. Delivering loose clips instead of an assembled MP4 is a
+  failure. If the real spend is heading past the estimate by more than
+  ~20% (many re-rolls), pause and tell the user.
 
 Deviation note: the underlying Higgsfield `video-explainer` workflow asks the
-user to pick style and voice interactively. This skill intentionally
-pre-answers those questions (Mixed Media preset, auto-picked documentary
-voice) because the user has delegated the whole run. Only show the preset
-gallery / voice picker if the user explicitly asks to choose.
+user to pick style and voice interactively. This skill pre-answers those
+questions (Mixed Media preset, auto-picked documentary voice) and shows the
+choices in the plan message instead. Only show the preset gallery / voice
+picker if the user explicitly asks to choose.
+
+## Channel rules (non-negotiable)
+
+These keep the output original, honest and within YouTube policy:
+
+- **No recognizable real people.** Never prompt for, or route engines to
+  render, a recognizable likeness of a real person (politicians included).
+  Real people appear only as anonymous silhouettes, mid-shot figures with
+  censor bars, or generic archetypes. Names may be spoken in narration
+  when factually relevant; they never go into video prompts.
+- **Never work around moderation.** If a job fails moderation, change the
+  idea (different metaphor, more abstract figure) — do not hunt for an
+  engine or phrasing that lets the same content through.
+- **Facts vs. opinion.** Narration states verified facts plainly and marks
+  opinion or speculation as such ("critics argue…", "one estimate puts…").
+  Nothing in the script may be invented.
+- **Original work.** "Vox-style" means the editorial collage *aesthetic*
+  only. Never use Vox's name, logo, branding, music or footage, and never
+  copy another creator's script, structure beat-for-beat, or thumbnails.
+- **AI disclosure.** These videos are AI-generated. Remind the user, at
+  delivery, to tick YouTube's "altered or synthetic content" disclosure
+  when the video depicts realistic-looking events, people or places.
+- **Not mass-produced.** Vary topics, structure and visuals between videos;
+  each one must carry real research and a distinct angle. Templated,
+  repetitive uploads risk YouTube's inauthentic-content monetization rules
+  (check the current policy wording before scaling up).
 
 ## Defaults
 
 | Setting    | Default                                | Override when… |
 |------------|----------------------------------------|----------------|
 | Style      | Mixed Media preset, id `80e4dd7b-cd65-42d4-b191-b58d62558602` | user names another preset or supplies reference images |
-| Aspect     | 9:16 vertical (shorts/TikTok/Reels) — pass `aspect_ratio: "9:16"` explicitly on every clip; the style key alone does NOT set framing (verified: `gemini_omni` defaults to 16:9 regardless of a vertical key) | user says YouTube/landscape → 16:9 |
-| Duration   | 1 minute → N = 6 blocks (N = minutes × 6, each block = one 10s clip) | user gives a length (1–10 min) |
+| Aspect     | 16:9 landscape (YouTube long-form) — pass `aspect_ratio: "16:9"` explicitly on every clip; the style key alone does NOT set framing | user says Short / TikTok / Reels / vertical → 9:16 |
+| Duration   | 16:9: 3 minutes → N = 18 blocks. 9:16: 1 minute → N = 6 blocks. (N = minutes × 6, each block = one 10s clip) | user gives a length (1–10 min) |
 | Character  | Faceless (no mascot)                   | user asks for a host/mascot |
 | Language   | English narration                      | user asks otherwise (prompts stay English regardless) |
 | Voice      | Auto-pick a deep, measured documentary narrator from `list_voices` | user wants to choose → show the picker and wait |
@@ -100,7 +131,7 @@ makes the reference-grade videos hit:
 |---|---|---|
 | T Topic | use the given topic, or research what's trending and pick one | WebSearch / WebFetch |
 | R Research | gather verified facts, numbers, names; keep a Sources list | WebSearch / WebFetch |
-| 1 Style key | resolve the Mixed Media preset into a style-reference media_id (free) | `resolve_explainer_preset` (or `generate_image` for 16:9) |
+| 1 Style key | reuse the saved key from `references/assets.md`, or make one | `generate_image` (16:9) / `resolve_explainer_preset` (9:16, free) |
 | 2 Script | N narration blocks, Vox formula, ~20–24 words each | reasoning (free) |
 | 3 Block prompts | N labeled video prompts in the Vox visual language | reasoning (free) — templates in `references/vox-prompts.md` |
 | 4 Clips | N × 10s clips, style key attached to every one | `generate_video` (`gemini_omni`) |
@@ -109,7 +140,8 @@ makes the reference-grade videos hit:
 
 Read `references/vox-prompts.md` before Phase 1 — it holds the style
 descriptor, the block-prompt template with worked examples, and the negative
-list. Phases T, R, 2, 3 are free; 1 (preset branch), 4, 5 cost credits.
+list. Phases T, R, 2, 3 are free; 4 and 5 cost credits, and so does 1
+unless a saved key or the free 9:16 preset is used.
 
 **Job model:** every `generate_*` call submits an async job and returns a job
 id. Poll with `job_status { jobId, sync: true }` where the server exposes it;
@@ -134,7 +166,9 @@ call before Phase 4 to estimate total spend for the plan message.
    everywhere", "The real reason X costs so much", "How X quietly changed Y"
    are the shape you want.
 3. Avoid: breaking tragedies and active disasters, raw celebrity gossip with
-   no data angle, anything you can't verify with two independent sources.
+   no data angle, anything you can't verify with two independent sources,
+   and any angle that only works by exaggerating or misleading (clickbait
+   the video can't pay off).
 4. Pick the strongest candidate yourself and state it in the plan message
    (with one runner-up in case the user swaps).
 
@@ -149,18 +183,24 @@ invented numbers — a vague true line beats a specific false one.
 
 ## Phase 1 — Style key
 
-**Default (9:16):** call `resolve_explainer_preset` with preset id
-`80e4dd7b-cd65-42d4-b191-b58d62558602` (Mixed Media). The returned
-`media_id` IS the style key — attach it as `medias: [{ value: <media_id>,
-role: "image" }]` on **every** clip in Phase 4. This branch is free. The
-preset image is 9:16, and `gemini_omni` inherits framing from the key, so
-the video comes out vertical.
+**First check `references/assets.md`.** If it holds a key for this style and
+aspect, reuse that id — consistent look across videos, zero cost.
 
-**16:9 requested:** the preset key would force vertical framing, so instead
-generate your own landscape Vox-style key with `generate_image`, model
-`nano_banana_pro`, `aspect_ratio: "16:9"`, using the STYLE KEY prompt in
+**Default (16:9), no saved key:** the Mixed Media preset image is vertical,
+so generate a landscape key with `generate_image`, model `nano_banana_pro`,
+`aspect_ratio: "16:9"`, using the STYLE KEY prompt in
 `references/vox-prompts.md`. Poll to completion; that job id becomes the
-style key. (Costs one image generation.)
+style key. (Costs one image generation — include it in the plan estimate.)
+Afterwards, write the id and date into `references/assets.md` so later
+videos reuse it.
+
+**9:16 Short, no saved key:** call `resolve_explainer_preset` with preset id
+`80e4dd7b-cd65-42d4-b191-b58d62558602` (Mixed Media). The returned
+`media_id` IS the style key. This branch is free. If the preset id is
+rejected, list presets with `get_presets` and pick Mixed Media there.
+
+Attach the key as `medias: [{ value: <id>, role: "image" }]` on **every**
+clip in Phase 4.
 
 ## Phase 2 — Script (Vox formula)
 
@@ -203,9 +243,7 @@ easy to forget:
 
 **Engine choice:**
 
-- `gemini_omni` — 30 cr/clip, fast, workhorse for Mixed Media collage. Also
-  the only engine that renders recognizable politician likenesses from
-  descriptions (see moderation map in `references/diorama-doc.md`).
+- `gemini_omni` — 30 cr/clip, fast, workhorse for Mixed Media collage.
 - `seedance_2_0` — 45 cr (720p std) / 90 cr (1080p), ref-grade cinematic:
   executes in-prompt cuts ("Shot 1 … Cut to shot 2"), real speed ramps and
   FPV moves, native SFX sound design (`generate_audio: true`) that survives
@@ -278,8 +316,8 @@ aspect than planned, the assembly must match the clips, not the plan.
 ```
 explainer_video
   params:
-    width: 720            # 1280 for 16:9 — always the clips' real size
-    height: 1280          # 720 for 16:9
+    width: 1280           # 720 for 9:16 — always the clips' real size
+    height: 720           # 1280 for 9:16
     subtitles: { font: "anton" }   # omit if user said subtitles off
     items:
       - { video: "<clip 1 job id>", audio: "<voice 1 job id>" }
@@ -295,9 +333,11 @@ Poll the returned job to completion, then present the final MP4 with
 ## Delivery
 
 Final message: the video, the topic + angle in one sentence, the full script
-(so the user can reuse it), and the Sources list. Then offer — don't run
-unasked — the `youtube-seo` skill for titles/description/tags if the video
-is headed to YouTube.
+(so the user can reuse it), the Sources list, the credits actually spent,
+and a reminder to tick YouTube's altered/synthetic content disclosure where
+it applies. Then offer — don't run unasked — `youtube-agent:yt-package`
+(title + thumbnail), `youtube-agent:yt-seo` (description, tags) and
+`youtube-agent:yt-chapters` if the video is headed to YouTube.
 
 ## Failure handling
 
@@ -310,10 +350,11 @@ is headed to YouTube.
 - Assembly rejects an id → the job isn't terminal yet; poll it, then retry
   assembly with all N items in order. Block N's audio always lands on clip N.
 - Video job status `failed` or `nsfw` with no error text → moderation, not
-  bad luck. Check the moderation map in `references/diorama-doc.md`: named
-  politicians and close-up recognizable faces fail on seedance (route those
-  blocks to gemini_omni or drop to mid-shot descriptions); "mushroom cloud"
-  and similar flag nsfw — swap the image, keep the idea.
+  bad luck. Change the content, not the engine: remove names and
+  recognizable faces from the prompt (anonymous mid-shot figures with
+  censor bars instead), and replace flagged imagery such as "mushroom
+  cloud" with a different metaphor. Never route a block to another engine
+  just because it will render what the first one refused.
 - User wants isolated deliverables (SFX-only track, single clips, stills):
   raw clips have no voice — narration exists only in the assembly, so
   extracting per-clip audio/frames locally (AVFoundation/ffmpeg) yields
