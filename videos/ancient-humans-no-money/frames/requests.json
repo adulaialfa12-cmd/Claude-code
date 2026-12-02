@@ -1,0 +1,1729 @@
+[
+{
+"index": 0,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure caveman standing outside a gray rock cave next to a small brown goat. A thought bubble above his head shows a pair of shoes."
+}
+},
+{
+"index": 1,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: The caveman holding a rope tied to a goat, facing a second stick figure holding a pair of brown shoes. A red double arrow between the goat and the shoes. Handwritten text: \"DEAL!\""
+}
+},
+{
+"index": 2,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big blue textbook standing open, with a tiny goat drawn on one page and tiny shoes on the other. Handwritten title on the cover: \"ECONOMICS\"."
+}
+},
+{
+"index": 3,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure teacher pointing at a green chalkboard with a goat, a red arrow and shoes drawn on it. Small students sitting at simple desks."
+}
+},
+{
+"index": 4,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure explorer with a magnifying glass and a hat looking around a flat landscape, a big red question mark above him. Handwritten text: \"NOT ONE\"."
+}
+},
+{
+"index": 5,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A coin with a red X over it next to a goat-and-shoes trade with a red X over it. A confused stick figure in the middle with red question marks."
+}
+},
+{
+"index": 6,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A very long simple timeline arrow across the image with tiny stick figures along it. Handwritten text above: \"300,000 YEARS?\""
+}
+},
+{
+"index": 7,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure pulling a few coins and a paper bill out of a pocket, looking surprised with round eyes. A yellow exclamation mark."
+}
+},
+{
+"index": 8,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple map: on the left an orange campfire with stick figures, a red dotted arrow to the right pointing to a black shiny rock. Labels: \"AFRICA\" and \"TURKEY\"."
+}
+},
+{
+"index": 9,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A blue sea with a small canoe carrying a red shell necklace, then a red arrow pointing to a brown clay tablet with scratch marks on a sandy patch."
+}
+},
+{
+"index": 10,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure looking at a simple phone screen that shows \"$ 1,250\", tilting its head with a curious face."
+}
+},
+{
+"index": 11,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure standing inside a giant simple circle made of linked stick figures holding hands, looking around amazed."
+}
+},
+{
+"index": 12,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure in an old-fashioned powdered wig sitting at a desk writing with a feather quill. Handwritten text: \"1776\"."
+}
+},
+{
+"index": 13,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A thick red book with handwritten title \"THE WEALTH OF NATIONS\" sitting on a simple table, with little yellow shine lines around it."
+}
+},
+{
+"index": 14,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Three simple arrows in a loop between a fish, a basket of apples and an axe. Handwritten words: \"TRUCK\", \"BARTER\", \"EXCHANGE\"."
+}
+},
+{
+"index": 15,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A tired stick figure carrying a huge messy pile of goods (a goat, a pot, sticks) on its back, sweating blue drops."
+}
+},
+{
+"index": 16,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure holding a blue fish on the left, a stick-figure baker with a white hat holding a loaf of bread on the right, a red question mark between them."
+}
+},
+{
+"index": 17,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two thought bubbles: one stick figure wants bread, the other wants fish, and the two thought bubbles match. A small yellow light bulb. Handwritten: \"DOUBLE COINCIDENCE OF WANTS\"."
+}
+},
+{
+"index": 18,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A single shiny yellow coin in the center with happy stick figures around it all pointing at it with smiles."
+}
+},
+{
+"index": 19,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A neat simple gift box tied with a red bow, with a small green check mark next to it. Handwritten: \"TIDY STORY\"."
+}
+},
+{
+"index": 20,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A brain on the left with a green check mark, a magnifying glass on the right with a red question mark, and a not-equal sign between them."
+}
+},
+{
+"index": 21,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure anthropologist with glasses holding up a paper with a big red X on a goat-and-shoes drawing. Handwritten: \"1985\"."
+}
+},
+{
+"index": 22,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with a beard standing on a small wooden box shouting into a simple megaphone, red sound lines coming out."
+}
+},
+{
+"index": 23,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big brown book with the handwritten title \"DEBT\" and a small \"5,000 YEARS\" underneath, with yellow shine lines."
+}
+},
+{
+"index": 24,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures arguing, each with a speech bubble: one shows a check mark, the other shows an X. A small balance scale between them."
+}
+},
+{
+"index": 25,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures quickly swapping a fish for a basket of berries, with a small sign above that says \"BARTER\"."
+}
+},
+{
+"index": 26,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures who clearly do not know each other, standing far apart with a red question mark above each, trading a pot for a fish."
+}
+},
+{
+"index": 27,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big simple clock with a red arrow spinning backwards, and a tiny campfire behind it. Handwritten: \"THE OLDEST ECONOMY\"."
+}
+},
+{
+"index": 28,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small group of five stick figures walking in a line across a green hill, carrying spears and baskets."
+}
+},
+{
+"index": 29,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple shop, a price tag and a dollar sign, each crossed out with a big red X, with a small tree and grass behind them."
+}
+},
+{
+"index": 30,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure looking through a simple brown telescope toward a small camp with huts and a campfire, a red question mark above."
+}
+},
+{
+"index": 31,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple gray time capsule box with a red X next to a happy modern stick figure waving, with a small hut behind it."
+}
+},
+{
+"index": 32,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure hunter with a bow next to a big simple brown animal lying on the ground, with tiny huts in the background."
+}
+},
+{
+"index": 33,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Several stick figures in a camp each holding a piece of meat, with red arrows spreading out from the hunter to everyone."
+}
+},
+{
+"index": 34,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with an open hand reaching out and asking for meat, with a speech bubble containing a drawing of a piece of meat."
+}
+},
+{
+"index": 35,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures pulling on the same piece of meat in a silly tug of war, with angry eyebrows."
+}
+},
+{
+"index": 36,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with arms out and a funny annoyed face, with a big speech bubble: \"WHERE'S MINE?\""
+}
+},
+{
+"index": 37,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: The hunter stick figure standing proudly while smaller stick figures clap around him, with little yellow stars above his head."
+}
+},
+{
+"index": 38,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A pile of meat with many red arrows going out in every direction to stick figures. Handwritten: \"THE MEAT MOVES\"."
+}
+},
+{
+"index": 39,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple white refrigerator with a big red X over it, and next to it a piece of meat with green stink lines and a sad face."
+}
+},
+{
+"index": 40,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures: one gives food today, and a second panel shows the other giving food back. A red arrow loops between them."
+}
+},
+{
+"index": 41,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple piggy bank drawn as a circle of stick figures holding hands, with a yellow dollar sign above. Handwritten: \"SAVINGS\"."
+}
+},
+{
+"index": 42,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A happy small group of stick figures who know each other, with tiny red hearts above their heads, sitting around a campfire."
+}
+},
+{
+"index": 43,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure on the left looking at a tiny distant mountain far to the right, with a long red dotted arrow and a red question mark."
+}
+},
+{
+"index": 44,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A shiny black stone in the center with white sparkle lines around it. Handwritten: \"9,000 YEARS AGO\"."
+}
+},
+{
+"index": 45,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A crowded group of simple brown mud-brick boxy houses packed tightly together, with many tiny stick figures on the flat roofs."
+}
+},
+{
+"index": 46,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure archaeologist with a hat and a small shovel digging and holding up a shiny black glass stone."
+}
+},
+{
+"index": 47,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A shiny black stone broken into a sharp blade shape, with small red lines showing a very sharp edge, and a stick figure saying \"OUCH\"."
+}
+},
+{
+"index": 48,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure looking at its face in a round shiny black mirror and smiling, with sparkle lines."
+}
+},
+{
+"index": 49,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A gray volcano with a little orange top on the left, a long red arrow to a small village on the right. Handwritten: \"190 KM\"."
+}
+},
+{
+"index": 50,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A much longer red dotted arrow across the whole image from a tiny volcano to a few black blades. Handwritten: \"600+ KM\"."
+}
+},
+{
+"index": 51,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A road, a wheel and a horse, each crossed out with a red X, with mountains in the background."
+}
+},
+{
+"index": 52,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A shiny black stone with tiny legs walking over green and brown mountains toward happy stick figures waving."
+}
+},
+{
+"index": 53,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A row of small huts, with stick figures passing a black stone hand to hand from one hut to the next, small red arrows between them."
+}
+},
+{
+"index": 54,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: One big central village with red lines connecting it to several smaller villages around it, like a simple star network."
+}
+},
+{
+"index": 55,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Stick figures of different heights (old and young) in a line passing a black stone along, with a small sun and moon above to show time passing."
+}
+},
+{
+"index": 56,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure scratching its head with a red question mark above, next to a sign that says \"BARTER?\""
+}
+},
+{
+"index": 57,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A blue ocean with a few small green islands with palm trees, and a little sailing canoe on the water."
+}
+},
+{
+"index": 58,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure in a round explorer hat and simple glasses holding a notebook, standing on a beach next to a palm tree. Handwritten: \"1900s\"."
+}
+},
+{
+"index": 59,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple map of a few green islands in a blue sea, with a little red dot. Handwritten label: \"TROBRIAND ISLANDS\"."
+}
+},
+{
+"index": 60,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A large circle made of small green islands, with red arrows going around the ring. Handwritten: \"KULA\"."
+}
+},
+{
+"index": 61,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two simple canoes with stick figures paddling on blue water between two small islands."
+}
+},
+{
+"index": 62,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A red shell necklace moving clockwise around a ring of islands and a white shell armband moving the other way, with red and gray arrows."
+}
+},
+{
+"index": 63,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A calendar with many pages flying off. Handwritten: \"2 - 10 YEARS\", next to a red shell necklace."
+}
+},
+{
+"index": 64,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure wearing a red shell necklace with a happy face, a red arrow showing it handing the necklace to another stick figure."
+}
+},
+{
+"index": 65,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures shaking hands with tiny yellow stars and a red heart above their joined hands."
+}
+},
+{
+"index": 66,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A proud stick figure standing on a small podium wearing a red necklace and a white armband, with other stick figures cheering."
+}
+},
+{
+"index": 67,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big red exclamation mark next to two stick figures on an island, one holding a yam and one holding a fish."
+}
+},
+{
+"index": 68,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple sign split in two halves. Left half: \"KULA\" with a necklace. Right half: \"GIMWALI\" with a fish and a yam swapping."
+}
+},
+{
+"index": 69,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: On the left, two stick figures tied together by a red heart-shaped string. On the right, two stick figures doing a quick swap and walking away from each other."
+}
+},
+{
+"index": 70,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple coastline with tall green pine trees and a big wooden house with a stick-figure crowd outside."
+}
+},
+{
+"index": 71,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A long simple table covered with food, blankets and baskets, with a stick figure host giving things away to a smiling crowd."
+}
+},
+{
+"index": 72,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with empty hands and a big golden crown, next to a pile of goods being given away. Handwritten: \"GIVE MORE\"."
+}
+},
+{
+"index": 73,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A gray government building with a flag, a stern stick figure official frowning and pointing."
+}
+},
+{
+"index": 74,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A paper notice nailed to a post with a big red X over a drawing of a feast. Handwritten: \"1885 - 1951\"."
+}
+},
+{
+"index": 75,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure holding up one finger with a yellow sticky note above it that says \"NOTE\"."
+}
+},
+{
+"index": 76,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A modern notebook on the left, and on the right a caveman stick figure with a red question mark, with a not-equal sign between them."
+}
+},
+{
+"index": 77,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Three simple icons in a row: a gift box, a handshake, and a star. A coin on the side with a small minus sign."
+}
+},
+{
+"index": 78,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big handwritten word \"OBLIGATION\" in the middle with a gift box below it and a red arrow from the box to a stick figure."
+}
+},
+{
+"index": 79,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with a thought bubble full of tally marks, trying hard to remember, with sweat drops."
+}
+},
+{
+"index": 80,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple map with a sandy land, two blue wavy rivers, and small green wheat stalks. Handwritten: \"NEAR EAST\"."
+}
+},
+{
+"index": 81,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small village with simple huts, a pen with two sheep, and a pile of yellow grain sacks, with a stick figure counting on its fingers."
+}
+},
+{
+"index": 82,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure archaeologist kneeling and looking at many small brown clay objects scattered on the ground."
+}
+},
+{
+"index": 83,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A neat row of small brown clay shapes: a cone, a sphere, a flat disc and a small cylinder, each with a tiny label line."
+}
+},
+{
+"index": 84,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with glasses and a long skirt pointing at clay tokens with a big yellow light bulb above her head."
+}
+},
+{
+"index": 85,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two pairs: a brown clay cone next to a sack of grain with an equals sign, and a clay sphere next to a sheep with an equals sign."
+}
+},
+{
+"index": 86,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small city with simple mud-brick walls and a few towers. Handwritten: \"5,500 YEARS AGO\"."
+}
+},
+{
+"index": 87,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A hollow brown clay ball cut open like a cartoon to show small tokens inside, with a small padlock next to it."
+}
+},
+{
+"index": 88,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure smashing a clay ball with a small hammer, tokens flying out, with a sad face."
+}
+},
+{
+"index": 89,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure pressing a small cone into the outside of a clay ball, leaving simple marks on its surface."
+}
+},
+{
+"index": 90,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with a big yellow light bulb above its head, looking at a clay ball with marks on it."
+}
+},
+{
+"index": 91,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A flat brown clay tablet with simple wedge-shaped marks drawn on it, with a stick figure holding a reed pen."
+}
+},
+{
+"index": 92,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A red arrow from clay tokens to a clay tablet, then a red arrow to a scroll. Handwritten: \"WRITING\"."
+}
+},
+{
+"index": 93,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A clay tablet with a simple list of sheep and grain drawings with tally marks. Handwritten title: \"ACCOUNTING\"."
+}
+},
+{
+"index": 94,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Three stick-figure scholars: two nodding with check marks above them, and one with a small red question mark."
+}
+},
+{
+"index": 95,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A tall stack of clay tablets with tally marks on them and a stick figure proudly pointing at the stack."
+}
+},
+{
+"index": 96,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stacks: a very tall stack of tablets labeled \"RECORDS\" and a tiny stack labeled \"STORIES\"."
+}
+},
+{
+"index": 97,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big golden-yellow barley stalk in the center with a small city behind it and stick figures smiling."
+}
+},
+{
+"index": 98,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple city wall with a tall stepped brown temple tower. Handwritten: \"URUK\"."
+}
+},
+{
+"index": 99,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A huge pile of identical rough brown clay bowls with slanted rims, with a stick figure looking at them amazed."
+}
+},
+{
+"index": 100,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure holding a brown clay bowl full of grain, with a second bowl beside it full of orange stew, with a red question mark between them."
+}
+},
+{
+"index": 101,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stepped temple building with a line of stick-figure workers carrying bricks and baskets toward it."
+}
+},
+{
+"index": 102,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure worker receiving three things: a sack of barley, a round loaf of bread and a jug of beer."
+}
+},
+{
+"index": 103,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A clay tablet showing a drawing of a head with a bowl and a simple beer jug, inside a simple museum frame."
+}
+},
+{
+"index": 104,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A clay tablet drawn like a paycheck with handwritten text \"PAYCHECK?\" with a red question mark."
+}
+},
+{
+"index": 105,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure holding up a small shiny gray silver lump with white sparkle lines."
+}
+},
+{
+"index": 106,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple balance scale with a silver lump on one side and a small weight on the other. Handwritten: \"SHEKEL\"."
+}
+},
+{
+"index": 107,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A ruler next to a silver lump with a red twist arrow. Handwritten: \"MEASURING STICK\"."
+}
+},
+{
+"index": 108,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A clay tablet that says \"5 SILVER\" with a red arrow pointing to a sack of barley."
+}
+},
+{
+"index": 109,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure farmer carrying a heavy sack of grain up the steps of a temple, sweating."
+}
+},
+{
+"index": 110,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A heavy black rock labeled \"DEBT\" sitting on the shoulders of a stick figure."
+}
+},
+{
+"index": 111,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A dry brown field with wilted plants and a sad farmer stick figure, a gray rain cloud with no rain."
+}
+},
+{
+"index": 112,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A sad stick figure walking away from its small house, with a red chain around its ankle."
+}
+},
+{
+"index": 113,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure king with a yellow crown holding up a clay tablet, broken red chains falling off happy stick figures. Handwritten: \"RESET\"."
+}
+},
+{
+"index": 114,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple market stall with price tags and a stick-figure seller, but no coins anywhere."
+}
+},
+{
+"index": 115,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Handwritten words \"PRICES\", \"WAGES\", \"DEBTS\" with green check marks, and a coin with a red X."
+}
+},
+{
+"index": 116,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A large shiny yellow-gold lumpy coin with a simple lion head stamped on it. Handwritten: \"LYDIA\"."
+}
+},
+{
+"index": 117,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple calendar with a red question mark and two stick-figure scholars pointing at different dates."
+}
+},
+{
+"index": 118,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A very long timeline arrow labeled \"300,000 YEARS\" with a tiny yellow coin at the far right end."
+}
+},
+{
+"index": 119,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small green island in a blue sea with a single palm tree. Handwritten: \"YAP\"."
+}
+},
+{
+"index": 120,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A huge round gray stone disc with a hole in the middle, standing upright next to a small stick figure."
+}
+},
+{
+"index": 121,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure carving a big round gray stone disc with a small chisel on a rocky island."
+}
+},
+{
+"index": 122,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small canoe towing a wooden raft carrying a big round stone disc across blue waves."
+}
+},
+{
+"index": 123,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A huge round stone disc sitting still in a field, with two stick figures shaking hands in front of it."
+}
+},
+{
+"index": 124,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A row of stick figures standing in front of a round stone disc, each with a thought bubble showing the stone."
+}
+},
+{
+"index": 125,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A round stone disc with a floating list of names written as squiggly lines above it, and a stick figure adding one new line with a small plus sign."
+}
+},
+{
+"index": 126,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A canoe in a stormy blue sea tipping over, with a round stone disc falling off into the water."
+}
+},
+{
+"index": 127,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A round stone disc lying at the bottom of the blue sea, with simple fish and bubbles around it."
+}
+},
+{
+"index": 128,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Stick figures on the beach pointing down at the sea, with a big green check mark. Handwritten: \"STILL COUNTS\"."
+}
+},
+{
+"index": 129,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Many stick figures holding hands in a circle around a thought bubble with a round stone disc inside it."
+}
+},
+{
+"index": 130,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure holding a paper bill and a coin, both with a red question mark above them."
+}
+},
+{
+"index": 131,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple computer monitor showing \"$ 1,250\", with stick figures around it nodding."
+}
+},
+{
+"index": 132,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Split image: a phone showing \"$ 1,250\" on the left and a round stone disc underwater on the right, with an equals sign between them."
+}
+},
+{
+"index": 133,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure with wide eyes noticing small shapes floating around it: a campfire, a gift box and a clay tablet."
+}
+},
+{
+"index": 134,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure family at a simple dinner table sharing food, with small hearts above them."
+}
+},
+{
+"index": 135,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures carrying a brown couch together into a house, with a red heart above them."
+}
+},
+{
+"index": 136,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A gift box with a red bow, next to a stick figure handing another stick figure a small business card."
+}
+},
+{
+"index": 137,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure walking through an open door with yellow light behind it, a price tag with a red X on the ground, and a small clay tablet in the corner."
+}
+},
+{
+"index": 138,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple paper with a half-circle gauge drawn on it and a needle pointing to the green zone. Handwritten: \"CREDIT SCORE\"."
+}
+},
+{
+"index": 139,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick-figure scribe holding a clay tablet, looking at a modern phone and giving a thumbs up."
+}
+},
+{
+"index": 140,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A pile of yellow coins with a red heart and a green check mark next to it."
+}
+},
+{
+"index": 141,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple house where the roof is made of coins and the foundation underneath is a row of stick figures holding hands."
+}
+},
+{
+"index": 142,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple wrench shaped like a coin, resting on top of a big gray stone foundation block."
+}
+},
+{
+"index": 143,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Three simple icons in a row: a handshake, a gift box, and a group of stick figures hugging."
+}
+},
+{
+"index": 144,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A caveman stick figure in the center with a big red question mark, next to a coin with a red X."
+}
+},
+{
+"index": 145,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures handing each other a gift, with a small notebook between them showing a check mark."
+}
+},
+{
+"index": 146,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple map with many red lines connecting small dots across mountains and seas."
+}
+},
+{
+"index": 147,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A clay tablet with tally marks on the left, a red arrow, and a shiny yellow coin on the right."
+}
+},
+{
+"index": 148,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A small goat-and-shoes trade drawn on one puzzle piece fitting into a bigger puzzle."
+}
+},
+{
+"index": 149,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Many stick figures standing together in a circle holding hands, smiling. Handwritten: \"EACH OTHER\"."
+}
+},
+{
+"index": 150,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big shiny yellow coin wearing a small crown, with little stars around it."
+}
+},
+{
+"index": 151,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A treasure chest filled with small red hearts instead of gold, with stick figures smiling around it."
+}
+},
+{
+"index": 152,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A big red button with a white play-triangle and a small stick figure pointing at it. Handwritten: \"SUBSCRIBE\"."
+}
+},
+{
+"index": 153,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A simple sign that reads \"WHY WE WORK\" with a tiny clay tablet, a coin and a campfire drawn around it."
+}
+},
+{
+"index": 154,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure typing on a simple laptop, with a speech bubble containing three dots."
+}
+},
+{
+"index": 155,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: Two stick figures helping each other over a fence, with a gift box and a red heart above them."
+}
+},
+{
+"index": 156,
+"params": {
+"model": "gpt_image_2_6",
+"aspect_ratio": "16:9",
+"quality": "low",
+"resolution": "1k",
+"use_unlim": false,
+"prompt": "A horizontal 16:9 widescreen, intentionally bad, amateur MS Paint drawing on a plain white background. Childish stick-figure style: wobbly, thick, uneven black hand-drawn outlines; stick-figure people with round heads, line bodies, dot eyes and very simple expressions; objects made from basic shapes; flat colors only (green, brown, gray, red, yellow, orange, blue); lots of empty white space; centered, uncluttered composition with nothing cropped at the edges. Flat 2D, no shading, no gradients, no depth. Any handwritten text must be short, spelled exactly as given, and easy to read. Scene: A stick figure waving goodbye with a big smile next to a small yellow sun. Handwritten: \"SEE YOU!\""
+}
+}
+]
