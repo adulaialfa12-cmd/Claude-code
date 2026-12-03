@@ -41,3 +41,8 @@ Angle: For most ancient people, a "broke day" meant falling back on cheap staple
 - Galen on famine foods (overview). https://exploregalen.com/project/diet
 - Strabo, *Geography* 3.3.7 (LacusCurtius). https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/3C*.html
 - EXARC Journal (2013), "Acorn Bread in Iron Age of North-western Iberia". https://exarc.net/ark:/88735/10133
+
+## Images (Higgsfield)
+- 140 MS Paint-style frames, one per timestamp, in `frames/img/` (named `NNN_M-SS.png`, e.g. `005_0-31.png`)
+- Model: gpt_image_2_6, 16:9, 1344x752, 1 generation per frame (0.75 credits each, 105 total)
+- Prompts: `frames/scenes.py` (style + one scene per timestamp); download log in `frames/jobs.log`
