@@ -1,0 +1,2382 @@
+[
+ {
+  "index": 0,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "0eebaa84-381d-4838-b343-fbc434559ebc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure holding open an empty brown wallet, a small gray moth flying out of it. A wall calendar shows the last day of the month circled in red. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 1,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "911bb1d0-d3d6-4089-80cd-725a6e22dcf1"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An open white fridge with only half an onion and a piece of old bread inside. A sad stick figure looks in. A calendar on the wall with handwritten text: \"PAYDAY\" circled in red. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 2,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f1765d8b-bb74-4bb4-bf21-dc4a78376d63"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An ancient stick figure in a simple brown tunic peering into a big clay storage jar. Inside the jar there are only a few grains. Mud-brick houses in the background. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 3,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "baba2f32-6aa0-4fdc-84af-bc360ca572d0"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: The ancient stick figure holding an empty bowl, a big red question mark above its head. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 4,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "2f45a090-a76c-4af3-b28f-70c17a11f37d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Two boxes side by side with the same bowl of porridge in each. Handwritten labels: \"BROKE DAY\" on the left and \"NORMAL DAY\" on the right. A red equals sign between them. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 5,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b9dd07f5-c040-4ac5-b76c-4c58b14625d9"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple wooden table with a bowl of lentils, a small fish and some olives, a green check mark above it. Next to it, a burger and a soda cup with a red question mark. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 6,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b5e3b742-f973-4e49-99fd-6114b1c83853"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A long black timeline arrow across the image with tiny stick figures standing along it, each holding a small bowl. Handwritten text: \"HISTORY\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 7,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "725ffa46-2cec-48c5-9115-09dbea06813b"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Left: a stick-figure hunter holding a spear. Right: a stick-figure worker carrying a sack of barley next to a small stepped mud-brick temple. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 8,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "49cbe7b7-66cc-49b8-8693-7cdca60464a5"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Three small scenes in a row: a yellow pyramid with stick-figure builders, a white Greek temple with columns, and a gray Roman arch, each with a small stick figure in front. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 9,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f83c99f4-aee4-4549-8c7d-93f070fa99f7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A thin, sad stick figure holding an acorn and a twig. Two other stick figures next to it make \"yuck\" faces. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 10,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "1ffa8740-ef4c-4036-aa50-065546faee07"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A group of stick-figure workers standing together holding protest signs. One sign says: \"WE WANT GRAIN\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 11,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ccca76ad-1ef3-4a09-9461-c8f0d36cca4d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A brown sack of grain next to a big wall clock. Handwritten red text: \"LATE\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 12,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d727098c-586e-4008-aaf9-f8b1d61dd88c"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Three simple icons in a row, each crossed out with a red X: a yellow coin, a farming plow, and a small city of houses. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 13,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ce753d4b-9d26-45e6-92da-10ab500c84de"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure hunter with a spear chasing a brown deer, and a stick-figure gatherer picking red berries from a green bush. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 14,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "8782cfe1-6de3-4049-9abf-d0876f4635ba"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple gray bank building crossed out with a red X. Next to it, a sad stick-figure hunter with empty hands while a deer runs away. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 15,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "255893b2-1219-4da3-a394-11d12d977b07"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A bush with small green unripe berries, and an empty brown honey pot with a sad little yellow bee next to it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 16,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "32189c3c-be80-491c-92e8-f1f605b15e26"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple green outline map of Africa with a red dot. Handwritten text next to the dot: \"TANZANIA\". A small baobab tree drawn next to the map. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 17,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "571fe402-7b2f-4edd-afe4-b3d8bc1e4036"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple gray box-shaped time machine with a big red X over it. Next to it, smiling stick figures standing by a baobab tree, waving. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 18,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "0dc18416-de47-4a07-ba2b-3a5b3f72e574"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure researcher with round glasses holding a clipboard and writing a list. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 19,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b5da225d-3003-40f9-b071-2e2bb678902a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big clipboard with a ranked list numbered 1 to 4, with a tiny drawing next to each number: a honey pot, a piece of meat, red berries, and a brown root. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 20,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "139cd9c9-bfd6-4348-9b50-9038ce0d8d74"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A three-step winners' podium. A honey pot stands on the top step with a yellow star. A lumpy brown tuber root lies on the ground below the podium. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 21,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e23fac38-53ab-476b-8c3d-ee703094c51b"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A wall calendar where every month has a small brown tuber drawn on it. A smiling tuber character stands next to the calendar. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 22,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7a5ffe24-ffe1-48ad-ab2e-132f8fc4fe83"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure digging in the ground with a stick, sweating, next to a lumpy brown tuber. A battery icon nearby shows almost no charge in red. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 23,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "00d242f6-8beb-4cea-95d3-2df5392b8852"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An empty honey pot and a bare bush. A stick figure holds a brown tuber and shrugs. Handwritten text: \"FALLBACK FOOD\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 24,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "51bb35bc-c958-485f-9e04-e39968c0fb77"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A grumpy stick figure holding a brown tuber, with a thought bubble above its head showing a honey pot. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 25,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "bf87c9c2-fdc1-4769-9faf-78c2768afea4"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big yellow key with a small brown tuber hanging from its ring like a keychain. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 26,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7cd4168e-0826-49ec-9050-fceb87748216"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A funny stick figure falling backwards onto a soft pile of brown tubers, with motion lines. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 27,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "c7a257d4-9fb8-428d-98c5-3ebd9d5c9ae6"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A field of golden barley stalks with a stick-figure farmer holding a simple hoe. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 28,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "3c869dfb-1c4d-494e-a95f-843f16dd6b38"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small mud-brick city with a stepped temple between two wavy blue rivers. Handwritten text: \"MESOPOTAMIA\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 29,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "2b0625b7-2e66-4af1-b8f1-4c7f2bf01a35"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure official handing a sack of barley to a stick-figure worker. In the corner, a yellow coin with a red X over it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 30,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d65b8884-d4ce-4c77-9edf-4c0fd469c02c"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure scribe pressing a stick into a flat brown clay tablet, with a stack of clay tablets next to him. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 31,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "2f5b09da-1bca-4d5d-8f97-dcccca1a5a67"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A wall calendar with a small sack of barley drawn on it. Handwritten text: \"RATION\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 32,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "6c135b84-a671-499c-a9cd-a0cc6aa87d81"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure man next to a big sack labeled \"60 L\", and a stick-figure woman next to a smaller sack labeled \"30 L\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 33,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5a5ef9f4-08f0-4494-bc5f-aede95ac2d46"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small stick-figure child holding a tiny sack of grain. Next to it, a big sack of barley with a red question mark above it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 34,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "701a9e45-b6f0-4e51-a785-1bd2e37a4f3e"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A barley stalk in the middle with two red arrows: one pointing to a round flatbread, one pointing to a clay jar of beer. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 35,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7b7bd7ae-9137-482f-9c18-3e2f06993fde"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Two stick figures drinking from one big clay jar of cloudy brown beer using long straws. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 36,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "198a52c0-34ab-48f0-8bb9-08a446d209af"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A bowl of porridge on one side, and a flatbread baking on a hot flat stone over a small orange fire on the other side. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 37,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "6372b081-7a9a-46ba-a460-5a96080733ff"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A happy stick figure receiving a sack of grain, with a clock and a green check mark above. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 38,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "89a4b68a-a535-41ee-b0f9-a2a02ce36f7d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A sad stick figure holding a tiny sack of grain. Handwritten text: \"FOOD = WAGES\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 39,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d9e0e49a-e5a0-4a64-b31a-885b032d459d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A sack of grain with a big red circular arrow around it. A small yellow pyramid in the corner. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 40,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "fba9462d-c052-489b-ac14-2c365659a135"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Three yellow pyramids in a flat desert with a yellow sun. Handwritten text: \"GIZA\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 41,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "666160ce-2159-4be0-973c-68d4e43af777"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A thought bubble showing stick figures pulling a big stone block with ropes, a big red question mark next to the bubble. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 42,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ffa522ec-c4f8-401d-ba5a-4f30f1334e02"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure archaeologists with shovels and brushes digging up the low walls of small houses, with pyramids in the background. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 43,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5277368d-1a5d-4894-831c-26db04b43fba"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure archaeologist holding a magnifying glass with a surprised face and a red exclamation mark. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 44,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "cb5bfc97-4c55-49a0-b007-414e71256c85"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A huge pile of broken brown pottery pieces and bell-shaped clay bread molds, with a tiny stick figure next to the pile for scale. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 45,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "c15199ac-cc18-438b-af8b-c39d2e5c57a6"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A pile of white animal bones, with a wide-eyed stick-figure archaeologist next to it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 46,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "77059b3f-e965-4245-9aea-89b731d366fc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A brown cow, a white sheep, a goat and a small pink pig standing in a row. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 47,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b90217b6-67a2-47af-8550-c64d92021207"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure herder with a stick driving cows along a wavy blue river toward pyramids, with a red arrow showing the direction. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 48,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "c63b5f96-ee64-444e-b560-1834fd438b0f"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A team of smiling stick-figure workers in a row pulling a stone block with ropes. One of them holds a piece of meat on a bone. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 49,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "cc6c772b-e960-4f93-9e6d-49c15b08ffd8"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Two stick-figure scholars talking, each with a speech bubble containing a question mark, standing next to a simple chart on a board. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 50,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "36e6cf70-6c4d-4372-806e-a3a3f22aa9da"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure worker sitting on a block, holding bread, with a clay beer jar and a piece of meat on a bone next to him. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 51,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "fa4d602d-6b8b-40f6-82a8-e2880c4afef9"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A woven basket full of onions, garlic and green leeks. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 52,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "46ec4752-f003-4ba7-afd3-cc5f59c1306a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small village of square mud-brick houses in a dry valley between brown hills. Handwritten text: \"DEIR EL-MEDINA\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 53,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "4033ce23-fa00-43f2-abde-b1addfe4806b"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure craftsman painting simple pictures on a tomb wall with a brush, a chisel on the floor. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 54,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e1b9f84d-42b3-4c65-a396-95e3f80750da"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A gray donkey carrying sacks of grain toward a small village, with a calendar in the corner. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 55,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e493e7a7-8f1d-4059-b175-596ae9e943cc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure pharaoh with a blue and yellow striped headdress sitting on a simple throne, a clock next to him. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 56,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "a0484842-4ba0-439e-87fa-cadefa3e68d8"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure workers waiting at a gate, looking at a big red clock, with cobwebs on the gate. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 57,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "55c24787-ccd4-441c-9ccf-05e9b229d8c3"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure family sitting at a table with empty bowls and sad faces. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 58,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "3e869267-76a7-4a63-9ab3-a998054a28bc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A chisel, a hammer and a brush dropped on the ground. Stick-figure workers walking away with their arms crossed. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 59,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5722f58b-0d73-4d77-a3f5-2dc9c99629b7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure workers sitting on the ground in front of a simple temple, holding signs. One sign says: \"GIVE US GRAIN\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 60,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e41b5fc0-28ad-41b4-8d46-3a7c18019023"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A rolled-out papyrus with simple scribbles inside a glass museum case. A small sign below says: \"TURIN\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 61,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "afa5a191-6d45-49a7-96f2-f64bd802c716"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A gold crown and jewels crossed out with a red X, and a loaf of bread with a green check mark. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 62,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "bc025244-754b-44c1-a7ce-6e86a5ff0194"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A donkey arriving with sacks of grain, stick-figure workers cheering with raised arms. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 63,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "873f41dd-b5b9-44c2-b4c0-acbfa40c25eb"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A red stop sign with a loaf of bread drawn on it. Stick-figure workers frozen in place with their tools. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 64,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "bc27cab0-3dee-47c0-81ec-52c9a6460ece"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small sailing boat on a wavy blue sea, heading toward a white Greek temple on a green hill. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 65,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d09489b1-0b58-41bf-a985-a17d0a70a687"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure in a simple Greek tunic holding a round barley cake. Handwritten text: \"MAZA\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 66,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5f435daa-3589-4f1a-bf5d-d21d5b07e9bd"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A bowl of barley flour with water pouring into it from a jug, and two stick-figure hands mixing it into dough. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 67,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b8e7259f-56a0-4e34-bce0-5ab0ca82dc08"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A ship with sacks of wheat arriving at a small harbor. A loaf of wheat bread with a big price tag next to it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 68,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7f38f627-de6b-4a2f-9829-5acea737fadf"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A smiling stick figure holding a golden barley stalk, next to a calendar. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 69,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "db11e27b-00b0-4cc5-b517-ad57effd4b3f"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A rough loaf of bread with bits of straw sticking out of it. A stick figure chewing it with a funny face. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 70,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5302609b-8ebf-4552-a726-e94339b664c9"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure worker eating from a steaming bowl of brown lentil soup. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 71,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "647eccdc-80a4-4448-862b-7f463adb3713"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A steaming bowl of lentil soup next to a strong flexing stick-figure arm. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 72,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9ee153bd-5494-4da5-bf17-90f10cb4737a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple table with a bowl of lentil soup, olives, a piece of cheese, green leeks and three small fish. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 73,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "83e9ef1c-36df-4701-ba13-d2f78160bfe8"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big magnifying glass over a row of foods: barley, lentils, olives, a small fish and vegetables. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 74,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9f7bdf19-1cf5-4ee1-a0b0-6fa459e5cf10"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern stick-figure doctor with a stethoscope giving a thumbs up next to olives, lentils and a small fish. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 75,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "db62d1ad-c3e4-4a51-a1f6-d977d65cb841"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A poor stick figure with an empty purse looking at a fancy roast chicken with a big price tag. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 76,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7930a23a-0602-45a9-a949-75c65f055133"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure archaeologist pinching his nose and pointing at a dark hole in the ground, with a red question mark. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 77,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "efaf1972-f619-4fbe-ad1f-042293fba1ae"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A tall crowded apartment building with many small windows, stick-figure heads poking out of the windows. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 78,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "813a5746-55fd-4b92-bdb7-4e7ff7a75c84"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A cheaply built apartment building leaning to one side with red crack lines on its walls. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 79,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d146abd7-b14a-47aa-96de-502ad6bf4758"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small orange fire inside a crowded apartment room, worried stick figures, and a red warning triangle sign. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 80,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "198b0799-4463-4cab-9e0f-cf2c894d3e36"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure in a white Roman toga with a big red question mark. A big number \"2\" next to him. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 81,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "af94a813-8afc-4ba4-8159-49297fa2ede1"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A pot of thick porridge with beans in it and a wooden spoon standing straight up in it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 82,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "541757cd-66e4-4a50-b9fe-b8c8f91c2c74"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An old stick-figure Roman farmer sitting by a small hut, eating porridge from a bowl. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 83,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f926f7a7-dd19-4922-a792-313a798f7ac7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small street shop with an L-shaped counter that has round clay pots built into it. Stick figures line up in front of it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 84,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e5021182-515a-4c1f-90c4-b6a77c1340b9"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A street food counter with steaming pots. A sign above it says: \"THERMOPOLIA\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 85,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f490c347-45a2-4e02-a2eb-648250041655"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure archaeologists digging out a street food counter, with a gray volcano in the background. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 86,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "77313f68-4680-46de-a2b7-94a4f28bcd2d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A street food counter decorated with simple colorful paintings of a duck and a rooster. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 87,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "37a53f34-314f-4d66-8e85-2444d2ff19f0"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A duck, a pig, a fish and a snail, with red arrows pointing into a clay pot. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 88,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "2bdaa9b4-4307-4721-a31a-00753478f413"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big bubbling stew pot with a duck foot and a snail shell sticking out. A stick figure tasting it with a spoon. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 89,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "a184aa12-410f-4f5e-a38b-b805ad89831a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A small town of houses next to a blue sea, with a gray volcano behind it. Handwritten text: \"HERCULANEUM\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 90,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "848a634e-881f-408f-8657-d3d1c3805dc5"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A cut-away view: small shops at the top and a brown pit underground below them. Stick-figure archaeologists in the pit with buckets, pinching their noses. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 91,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e5d67937-6896-4640-a4ee-f8ff03a234f7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple stone toilet hole above a brown pit, with green stink lines and a stick figure making a funny face. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 92,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "373f3abd-5b89-4287-8f13-54d26992336d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure scientist looking through a microscope next to a sieve, a yellow lightbulb above his head. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 93,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "c606d7dc-4fad-46f3-850d-fd841c69a243"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Many small fish swimming near a sandy shore, with a tiny fishing boat. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 94,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ccbc47fb-9c42-493d-8ed9-bcc0dfa6011a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A row of foods: a seashell, an egg, olives, a fig, a walnut and a purple spiky sea urchin. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 95,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f14ad1d8-c7d4-4266-ad04-510fefe9a949"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An ordinary stick figure holding a plate of food, standing between a gold crown on one side and an empty bowl on the other. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 96,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "3c544314-f3a6-4b4a-8d20-31da024c11e7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure falling into a big net held by other stick figures, with sacks of grain on the ground. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 97,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "6a4c7219-eb49-41ec-a9f0-8c3f5cb7d998"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A Roman stick-figure politician holding a scroll labeled \"LAW\", next to a sack of grain with a small price tag. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 98,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "94aeea8b-c7f2-463f-8f4b-fbe1f200270d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A sack of grain with a sign that says \"FREE\", and a happy crowd of stick figures. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 99,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "1d09f4ce-acc6-465d-9993-57a1b59ab6a4"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure Roman emperor with a green leaf crown, and a long line of tiny stick figures each carrying a sack. Handwritten text: \"200,000\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 100,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "dfe3cafd-388d-4837-ab21-836322877b42"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A Roman stick figure holding an empty purse in one hand and a loaf of bread in the other, smiling. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 101,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9b912cfb-38e5-4cf0-810b-0cc1302fdc3e"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A round stone mill grinding grain into flour, and a dome-shaped oven with loaves of bread. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 102,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "760978a7-81a0-4fc5-adae-3384790bdb53"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stack of stick figures arranged in a pyramid. At the very bottom, a small sad stick figure holding an empty bowl. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 103,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "7ddb8096-0a6e-4237-b297-2d1624e105d1"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An old bald Roman stick figure writing on a scroll, with a small farmhouse behind him. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 104,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "abedde54-649a-48a2-9462-eb2c1504af34"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A simple balance scale weighing grain, next to a farmhouse and stick figures working in a field. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 105,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "83d4f6ae-81dc-40b4-a5e3-ef076752f2de"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Two sacks of wheat: a small one with a blue snowflake above it, and a slightly bigger one with a yellow sun above it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 106,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "f8433e49-7d19-498f-8394-7b19a5b80adc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An olive tree with green olives falling to the ground, with red arrows pointing down. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 107,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "e5b70235-942f-4c61-bf44-a957d284317d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A hand dropping a few olives one by one into a small bowl. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 108,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "8e0dfcad-8490-49f1-b926-7ea51c926a4b"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Three clay jars in a row with labels: \"FISH SAUCE\", \"VINEGAR\" and \"WINE\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 109,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "076d287c-ed6c-44d4-b8da-35207d183d81"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An unrolled scroll with a list and check marks, with a few blue ice crystals around it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 110,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "4d85bb6e-4f09-45df-8dec-cb874c2b1e84"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A calendar where every day shows an empty bowl, and a hand holding a small measuring scoop. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 111,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "cfae1c7a-32da-453a-ac14-a699bcd55ceb"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A dry cracked brown field with dead plants and sad stick figures. Handwritten text: \"FAMINE\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 112,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9d0d9851-c28d-4c28-8b1c-cfa5d34d0672"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A bearded stick-figure doctor writing on a scroll. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 113,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "b4486dea-2dc3-4289-99a4-84c7db6ca803"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure woman picking wild green plants in a field. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 114,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "1d575ed2-8afb-4b64-a6a4-b4c0848992b7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure geographer holding a map, pointing at gray mountains. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 115,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "50a015e5-4c3c-4e96-b5f8-83108c5f9fef"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: An oak tree with brown acorns, a round loaf of brown acorn bread, and a simple pie chart with two thirds colored in. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 116,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "244f0f7f-28c8-4437-a7a9-2b5240ec90c5"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure historian with a magnifying glass next to a yellow caution sign. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 117,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "54cc04cc-1f02-4bca-b4c5-9e8e28580a0e"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure telling a story with a huge speech bubble full of exclamation marks, and a red question mark next to it. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 118,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "14a5de16-f9b2-4072-b63d-504b539d628c"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure archaeologist holding up an acorn found in a dig, with green hills and red dots on a simple map behind. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 119,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "cdfab2f9-085b-4e12-a602-08171d82c8f1"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big red circular arrow linking an acorn, a bunch of wild greens and a brown root. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 120,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "493d3b22-6195-41a8-a875-bdb945bdcdff"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure hunter-gatherer digging up a brown tuber with a stick. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 121,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "3afa1bc0-8460-4ec5-a5d9-521a00a49dbf"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern stick figure holding a phone looking at an ancient stick figure in a tunic, a red question mark between them. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 122,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "3720e297-165c-48d4-a65f-8e9165e8f4f8"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A neat grid of eight simple food icons: barley, lentils, beans, a bowl of porridge, a small fish, olives, an onion and wild greens. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 123,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "21b9bd5e-5c05-4b4b-b7fb-eaa727b6c1e5"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern grocery shelf with bags of beans, oats and lentils, each with a small cheap price tag. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 124,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "1e243278-de05-430f-8156-09c83b132dd3"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big red heart with a green check mark above a bowl full of beans, lentils and greens. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 125,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "502f703a-e48c-43ff-adc9-f79c46a3722a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Two bowls side by side, an ancient clay bowl and a modern bowl, filled with the same lentils and greens. A red equals sign between them. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 126,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "85b53101-8c07-43be-845f-0582eefd3eeb"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A sad ancient stick figure with an empty bowl and a gray rain cloud above. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 127,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "ccc133c6-4f92-46c7-9545-d142f809d09b"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A rope tying a loaf of bread and a pickaxe together. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 128,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "5f239eb4-ea29-4b5b-8d8c-38cf0786768d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick-figure worker receiving a loaf of bread on a plate instead of money. Handwritten text: \"WAGES\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 129,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "1de041bd-03e8-4158-bd87-e660e9db97ba"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure workers sitting on the ground with their arms crossed, holding signs, tools on the ground. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 130,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "56e1a2b9-108e-4ccb-ad88-3c3bc09be0b3"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern stick figure holding an envelope labeled \"PAYCHECK\", a clock next to it, and a small plate with very little food. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 131,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "70b9d7c2-ab10-427b-8ec0-51e28007271f"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Stick-figure hunter-gatherers sitting around a campfire, sharing pieces of meat. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 132,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "4f284fb2-5225-4c76-b299-650ea155959a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: Three icons in a row: a clay tablet with a barley stalk, a sack of grain labeled \"FREE\", and two hands holding each other. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 133,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "9a5976db-5af7-4826-91fc-6f9fde06640d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A group of smiling stick figures sharing one big pot of food, with small red hearts above them. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 134,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "6a9a221c-9694-4abe-8bbf-cf90ccb1cead"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern stick figure eating a bowl of rice and beans at a small table, with a calendar on the wall that says \"PAYDAY\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 135,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "73cfd316-7ed9-45e5-965c-697fd3b7180d"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A modern stick figure eating with a caveman, an Egyptian worker and a Roman in a toga, all holding bowls and smiling. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 136,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "abbb5195-4fc7-42ca-aef3-215463ff594a"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A winding road drawn across the image with small food icons along it: a tuber, bread, a jar of beer, lentil soup and an acorn. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 137,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "d132d658-4f4d-4c33-b533-cb82facef8c7"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A big red button with a white play triangle, a stick figure pointing at it. Handwritten text: \"SUBSCRIBE\". A small sign says: \"WHY WE WORK\". Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 138,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "70dbff2e-9633-4c39-9e45-369b11f864c6"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure typing on a laptop, with a speech bubble showing a bowl and a question mark. Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ },
+ {
+  "index": 139,
+  "params": {
+   "model": "minimax_hailuo",
+   "variant": "minimax-fast",
+   "resolution": "512",
+   "duration": 6,
+   "use_unlim": false,
+   "medias": [
+    {
+     "role": "start_image",
+     "value": "89ac7de7-035f-4421-8918-43fa39f310bc"
+    }
+   ],
+   "prompt": "This MS Paint stick-figure drawing comes alive with small, simple cartoon motion: A stick figure waving goodbye, holding a bowl, next to a small yellow sun. Handwritten text: \"SEE YOU!\" Keep the exact drawing, colors, text and white background. Static camera, flat 2D."
+  }
+ }
+]
