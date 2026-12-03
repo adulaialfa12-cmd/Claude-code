@@ -6,3 +6,7 @@ stills/
 *.mp4
 *.wav
 __pycache__/
+
+# Large rendered video files (too big for GitHub)
+videos/*/final_video.mp4
+videos/*/frames/anim/_segments/
