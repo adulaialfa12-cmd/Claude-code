@@ -16,12 +16,13 @@ Angle: For most ancient people, a "broke day" meant falling back on cheap staple
 ## Stats
 - Word count: 2,158
 - Estimated runtime: about 14.4 minutes at 150 words per minute
+- Actual voiceover length: 14:21 (Part 1 5:00 + Part 2 4:45 + Part 3 4:35)
 
 ## Voiceover (ElevenLabs)
 - Voice: BALDE 1 (voice_id `sp0M69jsB2DII2YW0cWt`)
 - Model: eleven_v4, 1 take per part
 - Flow: https://elevenlabs.io/app/flows/T2k8cmdthL4ILH7nCV5M
-- File order: Part 1 → Part 2 → Part 3
+- File order: Part 1 → Part 2 → Part 3 (joined in `voiceover_full.mp3`)
 
 ## Sources
 - Marlowe & Berbesque (2009), "Tubers as fallback foods and their impact on Hadza hunter-gatherers", *American Journal of Physical Anthropology*. https://carta.anthropogeny.org/node/308277
