@@ -10,3 +10,4 @@ __pycache__/
 # Large rendered video files (too big for GitHub)
 videos/*/final_video.mp4
 videos/*/frames/anim/_segments/
+videos/*/*.zip
