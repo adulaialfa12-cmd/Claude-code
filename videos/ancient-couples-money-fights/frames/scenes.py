@@ -30,7 +30,7 @@ SCENES = [
     ('1:41', 'Left: a stick-figure man in a house far away, with a small sign "KANESH". Right: a stick-figure woman in a different house, with a small sign "ASSUR". A long gap between them.'),
     ('1:48', 'A busy stick-figure woman at a small wooden desk with clay tablets, a scale and a pile of cloth. A small sign above her reads "OPEN".'),
     ('1:53', 'A stick-figure woman sitting at a simple wooden loom weaving colorful striped cloth.'),
-    ('1:59', 'A stick-figure woman juggling several things at once: a baby, a clay tablet, a coin and a roll of cloth, with motion lines.'),
+    ('1:59', 'A very busy stick-figure woman with four arms, holding a baby, a clay tablet, a coin and a roll of cloth at the same time, with little motion lines and sweat drops.'),
     ('2:08', 'A tall stack of brown clay tablets. A stick-figure scholar with round glasses and a magnifying glass reading one of them.'),
     ('2:14', 'A row of determined ancient stick-figure women standing with hands on hips in front of their houses, small yellow stars above their heads.'),
     ('2:19', 'A big clay tablet with a speech bubble coming out of it. Handwritten text in the bubble: "WHERE IS MY SILVER?"'),
