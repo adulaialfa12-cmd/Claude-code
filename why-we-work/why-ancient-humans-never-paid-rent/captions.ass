@@ -1,0 +1,295 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,DejaVu Sans,40,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,1,2,60,60,40,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.93,Default,,0,0,0,,For most of the time our species has existed,
+Dialogue: 0,0:00:02.96,0:00:04.50,Default,,0,0,0,,almost nobody paid rent.
+Dialogue: 0,0:00:04.53,0:00:07.18,Default,,0,0,0,,No coins.
+Dialogue: 0,0:00:07.21,0:00:07.93,Default,,0,0,0,,No sacks of grain.
+Dialogue: 0,0:00:07.96,0:00:09.57,Default,,0,0,0,,No favours in exchange for a roof.
+Dialogue: 0,0:00:09.60,0:00:12.48,Default,,0,0,0,,And that was not because ancient people were more
+Dialogue: 0,0:00:12.51,0:00:13.73,Default,,0,0,0,,generous than we are.
+Dialogue: 0,0:00:13.76,0:00:17.13,Default,,0,0,0,,It was because the idea of rent would have
+Dialogue: 0,0:00:17.16,0:00:18.90,Default,,0,0,0,,made no sense to them.
+Dialogue: 0,0:00:18.93,0:00:22.13,Default,,0,0,0,,So how did something so normal today, something that
+Dialogue: 0,0:00:22.16,0:00:24.98,Default,,0,0,0,,can swallow a third of a paycheck, become part
+Dialogue: 0,0:00:25.01,0:00:25.85,Default,,0,0,0,,of human life?
+Dialogue: 0,0:00:25.88,0:00:29.08,Default,,0,0,0,,And what did the very first renters actually get
+Dialogue: 0,0:00:29.11,0:00:30.15,Default,,0,0,0,,for their money?
+Dialogue: 0,0:00:30.18,0:00:34.22,Default,,0,0,0,,Stay with me, because the answer starts long before
+Dialogue: 0,0:00:34.25,0:00:37.33,Default,,0,0,0,,cities exist, and it ends with a set of
+Dialogue: 0,0:00:37.36,0:00:40.92,Default,,0,0,0,,laws that are almost four thousand years old.
+Dialogue: 0,0:00:40.95,0:00:43.66,Default,,0,0,0,,In this video, we will look at how people
+Dialogue: 0,0:00:43.69,0:00:47.40,Default,,0,0,0,,lived before rent, what changed, who the first landlords
+Dialogue: 0,0:00:47.43,0:00:50.94,Default,,0,0,0,,were, and what the oldest rules about renting reveal.
+Dialogue: 0,0:00:50.97,0:00:53.37,Default,,0,0,0,,By the end, I think you will look at
+Dialogue: 0,0:00:53.40,0:00:56.26,Default,,0,0,0,,your own monthly bill a little differently.
+Dialogue: 0,0:00:56.29,0:00:58.01,Default,,0,0,0,,One quick promise.
+Dialogue: 0,0:00:58.04,0:01:00.88,Default,,0,0,0,,Where historians agree, I will say so.
+Dialogue: 0,0:01:00.91,0:01:04.71,Default,,0,0,0,,Where something is debated, I will tell you.
+Dialogue: 0,0:01:04.74,0:01:06.57,Default,,0,0,0,,The deep past leaves us very little, and honesty
+Dialogue: 0,0:01:06.60,0:01:07.77,Default,,0,0,0,,matters more than a tidy story.
+Dialogue: 0,0:01:07.80,0:01:10.82,Default,,0,0,0,,Let's start with the world before rent.
+Dialogue: 0,0:01:10.85,0:01:13.71,Default,,0,0,0,,Modern humans have been around
+Dialogue: 0,0:01:13.74,0:01:17.68,Default,,0,0,0,,for roughly three hundred thousand years.
+Dialogue: 0,0:01:17.71,0:01:19.10,Default,,0,0,0,,For nearly all of that
+Dialogue: 0,0:01:19.13,0:01:21.57,Default,,0,0,0,,time, our ancestors lived by foraging.
+Dialogue: 0,0:01:21.60,0:01:24.59,Default,,0,0,0,,They gathered plants, hunted animals,
+Dialogue: 0,0:01:24.62,0:01:26.79,Default,,0,0,0,,and moved with the seasons.
+Dialogue: 0,0:01:26.82,0:01:30.52,Default,,0,0,0,,That is a huge simplification, because foraging societies were
+Dialogue: 0,0:01:30.55,0:01:32.45,Default,,0,0,0,,very different from one another.
+Dialogue: 0,0:01:32.48,0:01:35.89,Default,,0,0,0,,But it gives us a starting point.
+Dialogue: 0,0:01:35.92,0:01:36.69,Default,,0,0,0,,So what did a home
+Dialogue: 0,0:01:36.72,0:01:37.75,Default,,0,0,0,,mean to a foraging band?
+Dialogue: 0,0:01:37.78,0:01:41.20,Default,,0,0,0,,Mostly, it meant a shelter you could build in
+Dialogue: 0,0:01:41.23,0:01:43.97,Default,,0,0,0,,a day or two, and then leave behind.
+Dialogue: 0,0:01:44.00,0:01:47.37,Default,,0,0,0,,Among groups that anthropologists have studied, like the Hadza
+Dialogue: 0,0:01:47.40,0:01:49.51,Default,,0,0,0,,of Tanzania, a camp is a place you stay
+Dialogue: 0,0:01:49.54,0:01:50.17,Default,,0,0,0,,for a while.
+Dialogue: 0,0:01:50.20,0:01:53.39,Default,,0,0,0,,Then you walk away.
+Dialogue: 0,0:01:53.42,0:01:56.03,Default,,0,0,0,,Nobody holds the deed to a patch of bush.
+Dialogue: 0,0:01:56.06,0:01:58.38,Default,,0,0,0,,Researchers have tried to measure this.
+Dialogue: 0,0:01:58.41,0:02:02.89,Default,,0,0,0,,In one well known cross-cultural survey of twenty-five hunter-gatherer
+Dialogue: 0,0:02:02.92,0:02:06.05,Default,,0,0,0,,societies, land was held in common in about three
+Dialogue: 0,0:02:06.08,0:02:07.14,Default,,0,0,0,,quarters of them.
+Dialogue: 0,0:02:07.17,0:02:09.16,Default,,0,0,0,,A few had mixed arrangements,
+Dialogue: 0,0:02:09.19,0:02:11.66,Default,,0,0,0,,and two had mostly private holdings.
+Dialogue: 0,0:02:11.69,0:02:13.12,Default,,0,0,0,,So this is a pattern,
+Dialogue: 0,0:02:13.15,0:02:14.51,Default,,0,0,0,,not a law of nature.
+Dialogue: 0,0:02:14.54,0:02:20.22,Default,,0,0,0,,Even then, the picture is not perfectly simple.
+Dialogue: 0,0:02:20.25,0:02:22.96,Default,,0,0,0,,Researchers who study the San people of southern Africa
+Dialogue: 0,0:02:22.99,0:02:25.61,Default,,0,0,0,,report that certain families had a special claim over
+Dialogue: 0,0:02:25.64,0:02:26.60,Default,,0,0,0,,the best waterholes.
+Dialogue: 0,0:02:26.63,0:02:29.57,Default,,0,0,0,,Nobody sent an invoice.
+Dialogue: 0,0:02:29.60,0:02:32.29,Default,,0,0,0,,But the idea of this place is ours was
+Dialogue: 0,0:02:32.32,0:02:33.87,Default,,0,0,0,,not completely absent.
+Dialogue: 0,0:02:33.90,0:02:35.79,Default,,0,0,0,,Still, here is the key point.
+Dialogue: 0,0:02:35.82,0:02:38.78,Default,,0,0,0,,If you wanted somewhere to sleep, you did not
+Dialogue: 0,0:02:38.81,0:02:39.65,Default,,0,0,0,,need a lease.
+Dialogue: 0,0:02:39.68,0:02:43.97,Default,,0,0,0,,You needed materials, friends, and a little time.
+Dialogue: 0,0:02:44.00,0:02:46.86,Default,,0,0,0,,But there is a second reason rent did not exist,
+Dialogue: 0,0:02:46.89,0:02:49.75,Default,,0,0,0,,and it has to do with something even more basic.
+Dialogue: 0,0:02:49.78,0:02:50.67,Default,,0,0,0,,It has to do with
+Dialogue: 0,0:02:50.70,0:02:52.07,Default,,0,0,0,,what people did with food.
+Dialogue: 0,0:02:52.10,0:02:55.39,Default,,0,0,0,,Hunting is unpredictable.
+Dialogue: 0,0:02:55.42,0:02:57.28,Default,,0,0,0,,A hunter can come home empty-handed for days.
+Dialogue: 0,0:02:57.31,0:03:01.29,Default,,0,0,0,,Then one afternoon, he brings back an animal far too
+Dialogue: 0,0:03:01.32,0:03:05.14,Default,,0,0,0,,big for his own family to finish before it spoils.
+Dialogue: 0,0:03:05.17,0:03:09.56,Default,,0,0,0,,Anthropologists who study the Hadza and the San describe
+Dialogue: 0,0:03:09.59,0:03:11.30,Default,,0,0,0,,sharing as the answer.
+Dialogue: 0,0:03:11.33,0:03:14.32,Default,,0,0,0,,Meat gets spread widely across the camp.
+Dialogue: 0,0:03:14.35,0:03:16.51,Default,,0,0,0,,And often, it is not pure generosity.
+Dialogue: 0,0:03:16.54,0:03:18.27,Default,,0,0,0,,Other people ask for their
+Dialogue: 0,0:03:18.30,0:03:20.09,Default,,0,0,0,,share, and they ask firmly.
+Dialogue: 0,0:03:20.12,0:03:22.56,Default,,0,0,0,,Think about what that means.
+Dialogue: 0,0:03:22.59,0:03:24.25,Default,,0,0,0,,Sharing worked like insurance.
+Dialogue: 0,0:03:24.28,0:03:25.77,Default,,0,0,0,,Today you have plenty.
+Dialogue: 0,0:03:25.80,0:03:27.25,Default,,0,0,0,,Tomorrow I do.
+Dialogue: 0,0:03:27.28,0:03:27.92,Default,,0,0,0,,If I help you now,
+Dialogue: 0,0:03:27.95,0:03:28.82,Default,,0,0,0,,I can expect help later.
+Dialogue: 0,0:03:28.85,0:03:31.52,Default,,0,0,0,,You could not keep your wealth in a bank,
+Dialogue: 0,0:03:31.55,0:03:33.83,Default,,0,0,0,,so people kept it in relationships.
+Dialogue: 0,0:03:33.86,0:03:36.21,Default,,0,0,0,,Some anthropologists call this an
+Dialogue: 0,0:03:36.24,0:03:38.31,Default,,0,0,0,,immediate return way of life.
+Dialogue: 0,0:03:38.34,0:03:41.20,Default,,0,0,0,,Food is eaten soon after it is gathered.
+Dialogue: 0,0:03:41.23,0:03:42.56,Default,,0,0,0,,Tools are simple.
+Dialogue: 0,0:03:42.59,0:03:45.52,Default,,0,0,0,,There is little to store, and little to defend.
+Dialogue: 0,0:03:45.55,0:03:48.61,Default,,0,0,0,,And in many of these groups, people worked to
+Dialogue: 0,0:03:48.64,0:03:51.84,Default,,0,0,0,,keep anyone from rising too far above the rest.
+Dialogue: 0,0:03:51.87,0:03:55.36,Default,,0,0,0,,Joking, teasing, and playing down a big kill were
+Dialogue: 0,0:03:55.39,0:03:58.52,Default,,0,0,0,,all ways to keep a successful hunter humble.
+Dialogue: 0,0:03:58.55,0:04:01.84,Default,,0,0,0,,Many researchers see this as something the group had
+Dialogue: 0,0:04:01.87,0:04:03.44,Default,,0,0,0,,to keep doing on purpose.
+Dialogue: 0,0:04:03.47,0:04:05.94,Default,,0,0,0,,Equality was not automatic.
+Dialogue: 0,0:04:05.97,0:04:09.25,Default,,0,0,0,,And to be fair, some scholars think the picture
+Dialogue: 0,0:04:09.28,0:04:12.28,Default,,0,0,0,,of the perfectly equal forager is too neat.
+Dialogue: 0,0:04:12.31,0:04:14.17,Default,,0,0,0,,It is debated.
+Dialogue: 0,0:04:14.20,0:04:15.23,Default,,0,0,0,,But hold that thought.
+Dialogue: 0,0:04:15.26,0:04:18.81,Default,,0,0,0,,Because something was coming that would make the word
+Dialogue: 0,0:04:18.84,0:04:21.71,Default,,0,0,0,,mine far more important than the word ours.
+Dialogue: 0,0:04:21.74,0:04:23.87,Default,,0,0,0,,And it started with a seed.
+Dialogue: 0,0:04:23.90,0:04:27.54,Default,,0,0,0,,Around twelve thousand years ago, in parts of the Middle
+Dialogue: 0,0:04:27.57,0:04:31.88,Default,,0,0,0,,East, people began cultivating wild grasses like wheat and barley.
+Dialogue: 0,0:04:31.91,0:04:34.65,Default,,0,0,0,,This was not an overnight invention.
+Dialogue: 0,0:04:34.68,0:04:37.76,Default,,0,0,0,,It took many centuries, and it happened in several
+Dialogue: 0,0:04:37.79,0:04:40.20,Default,,0,0,0,,parts of the world, at different times.
+Dialogue: 0,0:04:40.23,0:04:42.56,Default,,0,0,0,,But here is what it changed.
+Dialogue: 0,0:04:42.59,0:04:44.31,Default,,0,0,0,,A hunter can simply walk
+Dialogue: 0,0:04:44.34,0:04:46.59,Default,,0,0,0,,away from a bad hunting ground.
+Dialogue: 0,0:04:46.62,0:04:49.68,Default,,0,0,0,,A farmer cannot walk away from a field she
+Dialogue: 0,0:04:49.71,0:04:52.92,Default,,0,0,0,,has cleared, planted, and weeded all season.
+Dialogue: 0,0:04:52.95,0:04:55.81,Default,,0,0,0,,Her work is now stuck in that soil.
+Dialogue: 0,0:04:55.84,0:04:58.72,Default,,0,0,0,,And the harvest can be stored, in jars, in
+Dialogue: 0,0:04:58.75,0:05:00.04,Default,,0,0,0,,pits, in granaries.
+Dialogue: 0,0:05:00.07,0:05:01.06,Default,,0,0,0,,Stored food can be counted.
+Dialogue: 0,0:05:01.09,0:05:03.25,Default,,0,0,0,,It can be guarded.
+Dialogue: 0,0:05:03.28,0:05:04.46,Default,,0,0,0,,And it can also be taken.
+Dialogue: 0,0:05:04.49,0:05:09.18,Default,,0,0,0,,Suddenly, one piece of land is worth more than
+Dialogue: 0,0:05:09.21,0:05:11.34,Default,,0,0,0,,the piece next to it.
+Dialogue: 0,0:05:11.37,0:05:12.09,Default,,0,0,0,,Especially if it has water.
+Dialogue: 0,0:05:12.12,0:05:14.55,Default,,0,0,0,,Now, you might expect landlords to appear right away.
+Dialogue: 0,0:05:14.58,0:05:17.37,Default,,0,0,0,,But the evidence says it was not that fast.
+Dialogue: 0,0:05:17.40,0:05:20.46,Default,,0,0,0,,Take Çatalhöyük, in what is now Turkey.
+Dialogue: 0,0:05:20.49,0:05:24.86,Default,,0,0,0,,It was a crowded town of mud-brick houses, packed together
+Dialogue: 0,0:05:24.89,0:05:29.26,Default,,0,0,0,,so tightly that people entered through holes in the roofs.
+Dialogue: 0,0:05:29.29,0:05:31.68,Default,,0,0,0,,It was lived in for well over a thousand
+Dialogue: 0,0:05:31.71,0:05:34.59,Default,,0,0,0,,years, starting roughly nine thousand years ago.
+Dialogue: 0,0:05:34.62,0:05:37.14,Default,,0,0,0,,Archaeologists have not found a palace there.
+Dialogue: 0,0:05:37.17,0:05:41.70,Default,,0,0,0,,They have not found one obviously grand house that
+Dialogue: 0,0:05:41.73,0:05:43.62,Default,,0,0,0,,towers over the rest.
+Dialogue: 0,0:05:43.65,0:05:48.24,Default,,0,0,0,,A study published in twenty twenty-four looked at many
+Dialogue: 0,0:05:48.27,0:05:50.55,Default,,0,0,0,,kinds of evidence together.
+Dialogue: 0,0:05:50.58,0:05:52.75,Default,,0,0,0,,It found no sign of lasting, built-in inequality.
+Dialogue: 0,0:05:52.78,0:05:55.65,Default,,0,0,0,,But the same study did not claim the town
+Dialogue: 0,0:05:55.68,0:05:57.00,Default,,0,0,0,,was perfectly flat.
+Dialogue: 0,0:05:57.03,0:05:59.80,Default,,0,0,0,,Differences in wealth seem to
+Dialogue: 0,0:05:59.83,0:06:02.88,Default,,0,0,0,,have risen and fallen over time.
+Dialogue: 0,0:06:02.91,0:06:06.69,Default,,0,0,0,,And researchers still argue about how to measure inequality
+Dialogue: 0,0:06:06.72,0:06:09.15,Default,,0,0,0,,from old buildings and broken pottery.
+Dialogue: 0,0:06:09.18,0:06:10.84,Default,,0,0,0,,So even in a big farming town, we cannot
+Dialogue: 0,0:06:10.87,0:06:11.98,Default,,0,0,0,,clearly point to landlords.
+Dialogue: 0,0:06:12.01,0:06:14.61,Default,,0,0,0,,Rent needs more than farmers.
+Dialogue: 0,0:06:14.64,0:06:17.16,Default,,0,0,0,,It needs a gap.
+Dialogue: 0,0:06:17.19,0:06:19.68,Default,,0,0,0,,Someone who holds the land, and someone who needs
+Dialogue: 0,0:06:19.71,0:06:20.51,Default,,0,0,0,,it but does not.
+Dialogue: 0,0:06:20.54,0:06:22.87,Default,,0,0,0,,To find that gap, we have to travel to
+Dialogue: 0,0:06:22.90,0:06:27.29,Default,,0,0,0,,southern Mesopotamia, the land between the Tigris and Euphrates rivers.
+Dialogue: 0,0:06:27.32,0:06:31.85,Default,,0,0,0,,Farming here depended on water, and the water had
+Dialogue: 0,0:06:31.88,0:06:32.96,Default,,0,0,0,,to be moved.
+Dialogue: 0,0:06:32.99,0:06:35.01,Default,,0,0,0,,Canals had to be dug and kept clear.
+Dialogue: 0,0:06:35.04,0:06:38.44,Default,,0,0,0,,That took organisation, and it took people with the
+Dialogue: 0,0:06:38.47,0:06:39.92,Default,,0,0,0,,authority to organise.
+Dialogue: 0,0:06:39.95,0:06:41.04,Default,,0,0,0,,Cities grew.
+Dialogue: 0,0:06:41.07,0:06:45.28,Default,,0,0,0,,By about five thousand years ago, places like Uruk
+Dialogue: 0,0:06:45.31,0:06:46.97,Default,,0,0,0,,were large and busy.
+Dialogue: 0,0:06:47.00,0:06:51.53,Default,,0,0,0,,Historians believe that the great institutions, first the temples and
+Dialogue: 0,0:06:51.56,0:06:55.50,Default,,0,0,0,,later the palaces, came to control enormous amounts of land.
+Dialogue: 0,0:06:55.53,0:06:58.35,Default,,0,0,0,,They were, in effect, the first big landlords.
+Dialogue: 0,0:06:58.38,0:07:00.17,Default,,0,0,0,,But land was not only held by institutions.
+Dialogue: 0,0:07:00.19,0:07:03.97,Default,,0,0,0,,Evidence from early sale records suggests that land was
+Dialogue: 0,0:07:04.00,0:07:08.19,Default,,0,0,0,,often held by extended families, and that relatives sometimes
+Dialogue: 0,0:07:08.22,0:07:11.10,Default,,0,0,0,,had to agree before a field could be sold.
+Dialogue: 0,0:07:11.13,0:07:15.25,Default,,0,0,0,,So land was not just a personal asset.
+Dialogue: 0,0:07:15.28,0:07:16.16,Default,,0,0,0,,It was a family anchor.
+Dialogue: 0,0:07:16.19,0:07:18.64,Default,,0,0,0,,And notice what survives from this period.
+Dialogue: 0,0:07:18.67,0:07:21.37,Default,,0,0,0,,Some of the earliest written documents we have are
+Dialogue: 0,0:07:21.40,0:07:23.18,Default,,0,0,0,,records of land sales and grants.
+Dialogue: 0,0:07:23.21,0:07:26.65,Default,,0,0,0,,The people with power cared a great deal about
+Dialogue: 0,0:07:26.68,0:07:28.70,Default,,0,0,0,,writing down who held what.
+Dialogue: 0,0:07:28.73,0:07:31.40,Default,,0,0,0,,Now picture a temple with
+Dialogue: 0,0:07:31.43,0:07:34.53,Default,,0,0,0,,more fields than it can farm.
+Dialogue: 0,0:07:34.56,0:07:37.49,Default,,0,0,0,,Or a family with land, but not enough hands.
+Dialogue: 0,0:07:37.52,0:07:39.10,Default,,0,0,0,,The solution is simple.
+Dialogue: 0,0:07:39.13,0:07:40.95,Default,,0,0,0,,Let someone else work it.
+Dialogue: 0,0:07:40.98,0:07:43.29,Default,,0,0,0,,In return, they hand over part of the crop,
+Dialogue: 0,0:07:43.32,0:07:44.75,Default,,0,0,0,,or a fixed amount of grain.
+Dialogue: 0,0:07:44.78,0:07:47.71,Default,,0,0,0,,That is rent in its oldest form.
+Dialogue: 0,0:07:47.74,0:07:50.91,Default,,0,0,0,,Notice that much of the early evidence is about
+Dialogue: 0,0:07:50.94,0:07:52.48,Default,,0,0,0,,fields, not apartments.
+Dialogue: 0,0:07:52.51,0:07:56.13,Default,,0,0,0,,Rent seems to have grown out of farmland first.
+Dialogue: 0,0:07:56.16,0:08:00.36,Default,,0,0,0,,So when does the rent we recognise show up?
+Dialogue: 0,0:08:00.39,0:08:02.01,Default,,0,0,0,,The kind with a landlord,
+Dialogue: 0,0:08:02.04,0:08:03.46,Default,,0,0,0,,a tenant, and a house?
+Dialogue: 0,0:08:03.49,0:08:05.16,Default,,0,0,0,,Among early Babylonian documents, there
+Dialogue: 0,0:08:05.19,0:08:06.64,Default,,0,0,0,,are contracts for renting a house.
+Dialogue: 0,0:08:06.67,0:08:11.22,Default,,0,0,0,,One collection dates a house rental to around two
+Dialogue: 0,0:08:11.25,0:08:15.80,Default,,0,0,0,,thousand B.C.E., roughly four thousand years ago.
+Dialogue: 0,0:08:15.83,0:08:17.80,Default,,0,0,0,,The terms are strikingly familiar.
+Dialogue: 0,0:08:17.83,0:08:18.55,Default,,0,0,0,,A one year term.
+Dialogue: 0,0:08:18.58,0:08:20.43,Default,,0,0,0,,A set payment in silver.
+Dialogue: 0,0:08:20.46,0:08:22.04,Default,,0,0,0,,The names of the two people involved.
+Dialogue: 0,0:08:22.06,0:08:23.93,Default,,0,0,0,,I want to be honest here.
+Dialogue: 0,0:08:23.96,0:08:26.56,Default,,0,0,0,,I cannot promise this is the very first rental
+Dialogue: 0,0:08:26.59,0:08:27.88,Default,,0,0,0,,agreement ever written.
+Dialogue: 0,0:08:27.91,0:08:30.01,Default,,0,0,0,,Older ones may exist, and
+Dialogue: 0,0:08:30.04,0:08:32.32,Default,,0,0,0,,many more were surely lost.
+Dialogue: 0,0:08:32.35,0:08:33.91,Default,,0,0,0,,And the dates on many
+Dialogue: 0,0:08:33.94,0:08:36.41,Default,,0,0,0,,of these tablets are approximate.
+Dialogue: 0,0:08:36.44,0:08:39.54,Default,,0,0,0,,But it tells us something important.
+Dialogue: 0,0:08:39.57,0:08:41.72,Default,,0,0,0,,By then, renting a home was ordinary business.
+Dialogue: 0,0:08:41.75,0:08:45.82,Default,,0,0,0,,And once something becomes ordinary business, the next thing
+Dialogue: 0,0:08:45.85,0:08:47.93,Default,,0,0,0,,that appears is rules about it.
+Dialogue: 0,0:08:47.96,0:08:52.83,Default,,0,0,0,,Around seventeen fifty B.C.E., the Babylonian king Hammurabi had
+Dialogue: 0,0:08:52.86,0:08:56.80,Default,,0,0,0,,a large collection of laws carved on a stone pillar.
+Dialogue: 0,0:08:56.83,0:08:58.68,Default,,0,0,0,,Many of those laws deal
+Dialogue: 0,0:08:58.71,0:09:01.62,Default,,0,0,0,,with farming, and with renting land.
+Dialogue: 0,0:09:01.64,0:09:03.05,Default,,0,0,0,,Here is the part that surprised me.
+Dialogue: 0,0:09:03.08,0:09:05.56,Default,,0,0,0,,The rules were very much about risk.
+Dialogue: 0,0:09:05.59,0:09:09.64,Default,,0,0,0,,According to standard translations, if a farmer rented a
+Dialogue: 0,0:09:09.67,0:09:13.44,Default,,0,0,0,,field for a fixed payment, and bad weather destroyed
+Dialogue: 0,0:09:13.47,0:09:16.43,Default,,0,0,0,,the harvest, the loss fell on the farmer.
+Dialogue: 0,0:09:16.46,0:09:18.50,Default,,0,0,0,,The landlord still expected his share.
+Dialogue: 0,0:09:18.53,0:09:21.29,Default,,0,0,0,,That is a harsh deal.
+Dialogue: 0,0:09:21.32,0:09:24.08,Default,,0,0,0,,But if the arrangement was a share of the
+Dialogue: 0,0:09:24.11,0:09:27.48,Default,,0,0,0,,crop, then the landlord and the farmer divided the
+Dialogue: 0,0:09:27.51,0:09:29.93,Default,,0,0,0,,loss, in proportion to their shares.
+Dialogue: 0,0:09:29.96,0:09:31.64,Default,,0,0,0,,Another rule dealt with debt.
+Dialogue: 0,0:09:31.67,0:09:34.20,Default,,0,0,0,,If a storm or a flood destroyed a farmer's
+Dialogue: 0,0:09:34.23,0:09:36.88,Default,,0,0,0,,crop, or the water simply failed, he did not
+Dialogue: 0,0:09:36.91,0:09:39.38,Default,,0,0,0,,have to pay his creditor grain that year.
+Dialogue: 0,0:09:39.41,0:09:42.44,Default,,0,0,0,,And there was a rule for careless neighbours.
+Dialogue: 0,0:09:42.47,0:09:46.28,Default,,0,0,0,,If you let your irrigation water flood someone else's
+Dialogue: 0,0:09:46.31,0:09:49.32,Default,,0,0,0,,field, you owed them grain for the damage.
+Dialogue: 0,0:09:49.35,0:09:51.54,Default,,0,0,0,,Be careful here.
+Dialogue: 0,0:09:51.57,0:09:56.19,Default,,0,0,0,,Some websites claim the code capped rents at certain
+Dialogue: 0,0:09:56.22,0:09:58.16,Default,,0,0,0,,fractions of the crop.
+Dialogue: 0,0:09:58.19,0:10:00.08,Default,,0,0,0,,I could not confirm that in the translations I
+Dialogue: 0,0:10:00.11,0:10:01.42,Default,,0,0,0,,checked, so I am leaving it out.
+Dialogue: 0,0:10:01.45,0:10:06.09,Default,,0,0,0,,But look at what the supported rules tell us.
+Dialogue: 0,0:10:06.12,0:10:09.32,Default,,0,0,0,,Ancient rent was never just about space.
+Dialogue: 0,0:10:09.35,0:10:10.85,Default,,0,0,0,,It was about who carries
+Dialogue: 0,0:10:10.88,0:10:12.77,Default,,0,0,0,,the risk when things go wrong.
+Dialogue: 0,0:10:12.80,0:10:14.21,Default,,0,0,0,,Fixed payment, the farmer carries it.
+Dialogue: 0,0:10:14.24,0:10:16.98,Default,,0,0,0,,Shared crop, both of them carry it.
+Dialogue: 0,0:10:17.01,0:10:18.64,Default,,0,0,0,,Even four thousand years ago,
+Dialogue: 0,0:10:18.67,0:10:20.88,Default,,0,0,0,,people were arguing over that question.
+Dialogue: 0,0:10:20.91,0:10:23.06,Default,,0,0,0,,So what does any of this mean for you?
+Dialogue: 0,0:10:23.09,0:10:26.27,Default,,0,0,0,,Rent, at its core, is a trade.
+Dialogue: 0,0:10:26.30,0:10:29.85,Default,,0,0,0,,You pay someone else to hold the cost and the
+Dialogue: 0,0:10:29.88,0:10:33.67,Default,,0,0,0,,risk of owning something, so you do not have to.
+Dialogue: 0,0:10:33.70,0:10:35.17,Default,,0,0,0,,The foragers handled risk with community.
+Dialogue: 0,0:10:35.20,0:10:38.23,Default,,0,0,0,,Early farmers handled it with family land.
+Dialogue: 0,0:10:38.26,0:10:40.82,Default,,0,0,0,,The first cities handled it
+Dialogue: 0,0:10:40.85,0:10:43.90,Default,,0,0,0,,with contracts, written in clay.
+Dialogue: 0,0:10:43.93,0:10:46.33,Default,,0,0,0,,Your lease is a very old tool, with a
+Dialogue: 0,0:10:46.36,0:10:48.17,Default,,0,0,0,,very old question inside it.
+Dialogue: 0,0:10:48.20,0:10:50.44,Default,,0,0,0,,What am I actually paying for?
+Dialogue: 0,0:10:50.47,0:10:51.19,Default,,0,0,0,,Is it the space?
+Dialogue: 0,0:10:51.22,0:10:52.87,Default,,0,0,0,,Is it the freedom to leave?
+Dialogue: 0,0:10:52.90,0:10:55.13,Default,,0,0,0,,Is it that someone else carries the repair bills
+Dialogue: 0,0:10:55.16,0:10:55.98,Default,,0,0,0,,and the bad years?
+Dialogue: 0,0:10:56.01,0:11:00.01,Default,,0,0,0,,Asking that is not financial advice.
+Dialogue: 0,0:11:00.04,0:11:01.83,Default,,0,0,0,,It is simply a way to see your own
+Dialogue: 0,0:11:01.86,0:11:03.23,Default,,0,0,0,,arrangements more clearly.
+Dialogue: 0,0:11:03.26,0:11:06.96,Default,,0,0,0,,Whether you rent or own, the same ancient trade
+Dialogue: 0,0:11:06.99,0:11:08.95,Default,,0,0,0,,is hiding in the numbers.
+Dialogue: 0,0:11:08.98,0:11:12.10,Default,,0,0,0,,And there is one more lesson from the foragers.
+Dialogue: 0,0:11:12.13,0:11:15.32,Default,,0,0,0,,When times got hard, people leaned on each other.
+Dialogue: 0,0:11:15.35,0:11:18.75,Default,,0,0,0,,Nobody wrote that into a contract.
+Dialogue: 0,0:11:18.78,0:11:19.50,Default,,0,0,0,,But it worked.
+Dialogue: 0,0:11:19.53,0:11:22.21,Default,,0,0,0,,Even today, in a rough month, a friend, a
+Dialogue: 0,0:11:22.24,0:11:25.64,Default,,0,0,0,,family member, a neighbour is often the first safety
+Dialogue: 0,0:11:25.67,0:11:26.76,Default,,0,0,0,,net we reach for.
+Dialogue: 0,0:11:26.79,0:11:30.34,Default,,0,0,0,,So, why did ancient humans never pay rent?
+Dialogue: 0,0:11:30.37,0:11:32.07,Default,,0,0,0,,Not because they were kinder.
+Dialogue: 0,0:11:32.10,0:11:34.20,Default,,0,0,0,,Not because they were simpler.
+Dialogue: 0,0:11:34.23,0:11:37.49,Default,,0,0,0,,For most of our history, there was no fixed,
+Dialogue: 0,0:11:37.52,0:11:41.74,Default,,0,0,0,,valuable, hard-to-replace land to rent out, and no stored
+Dialogue: 0,0:11:41.77,0:11:43.76,Default,,0,0,0,,surplus to collect from it.
+Dialogue: 0,0:11:43.79,0:11:46.22,Default,,0,0,0,,Rent needed farming, stored grain, cities, and writing.
+Dialogue: 0,0:11:46.25,0:11:48.87,Default,,0,0,0,,It is not a law of nature.
+Dialogue: 0,0:11:48.90,0:11:52.82,Default,,0,0,0,,It is an invention, and a surprisingly recent one.
+Dialogue: 0,0:11:52.85,0:11:56.39,Default,,0,0,0,,If this story made you see something differently, subscribing to
+Dialogue: 0,0:11:56.42,0:11:59.18,Default,,0,0,0,,Why We Work helps us keep making videos like this.
+Dialogue: 0,0:11:59.21,0:12:00.78,Default,,0,0,0,,And I would love to
+Dialogue: 0,0:12:00.81,0:12:03.31,Default,,0,0,0,,hear from you in the comments.
+Dialogue: 0,0:12:03.34,0:12:07.00,Default,,0,0,0,,If you could live in that ancient world, would
+Dialogue: 0,0:12:07.03,0:12:10.54,Default,,0,0,0,,you pick the hunter with no landlord, or the
+Dialogue: 0,0:12:10.57,0:12:12.39,Default,,0,0,0,,farmer with a contract?
+Dialogue: 0,0:12:12.42,0:12:14.82,Default,,0,0,0,,Thanks for watching, and I will see you in
+Dialogue: 0,0:12:14.85,0:12:15.57,Default,,0,0,0,,the next one.
