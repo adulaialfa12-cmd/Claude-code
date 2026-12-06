@@ -1,0 +1,211 @@
+image_no,timestamp,start_sec,end_sec,narration_line,higgsfield_job_id
+0,0:00,0,4,Almost everyone you know works about 40 hours a week.,5bacdba9-870a-496f-96f4-cc5649f2fd9b
+1,0:04,4,7,"It feels natural, like the number of days in a year.",b3950d70-ca71-4f40-b125-4f4be6dcc226
+2,0:07,7,11,But no scientist ever discovered that number.,29ec1544-9039-431a-9ff9-8719102f0fdf
+3,0:11,11,13,No king ever declared it.,c72d5cb0-fa71-437a-9664-00cbf9112fed
+4,0:13,13,17,"And for most of human history, almost nobody lived by it.",43b0291b-c1b6-42c2-9b3c-5626a1328b19
+5,0:17,17,21,"So, when did humans invent the 40-hour work week?",da589c00-54ef-4b52-b420-d9e603917827
+6,0:21,21,24,The honest answer is not a date.,b7b099a7-967c-4832-bd37-3f59ab59ec04
+7,0:24,24,27,It is a long argument that lasted more than a century.,be19bde7-9992-44e6-99db-3474467240c2
+8,0:27,27,34,"It includes a famous slogan, a bomb in Chicago, a carmaker with a surprising motive,",43c9e1bc-6c7f-45f3-bd71-1d24749518fa
+9,0:34,34,38,and a law with a detail most people never notice.,a24f8b13-f18b-4956-a1b0-8f9139c0ae99
+10,0:38,38,42,"By the end of this video, you will know where your work week really came from.",68bda92b-7022-4836-8264-0b9ff033c211
+11,0:42,42,47,And you will see why that matters for how you think about your own time today.,4d5d5538-2fa9-4a6e-aa42-25ed18213859
+12,0:47,47,50,Let's start before the clock existed.,99270f6c-5b3b-4de8-9956-b2b7253e7876
+13,0:50,50,56,"Imagine a world with no factory whistle, no time card, no boss watching a clock.",4ae61715-8439-476e-aa25-4099f601b9d0
+14,0:56,56,60,"For most of history, work followed the sun and the seasons.",7ed00bd0-bc42-433d-92bd-6740d4e1c362
+15,1:00,60,65,"Planting, harvesting, hunting, building, resting.",6286860c-54f3-4045-8a4f-3aeef78d3665
+16,1:05,65,67,Some days were brutal.,37999f4a-99b5-4533-bf23-9274c7d3bafd
+17,1:07,67,68,Some days were light.,ae0e7c77-0f14-4a34-993a-d630cfc82c69
+18,1:08,68,72,"So, how many hours did people actually work?",d14864f9-3bc8-49ef-b82b-358ad3810f0c
+19,1:12,72,76,"Here is where we have to be careful, because historians disagree.",514299ca-4b3d-4030-8aac-0f0e7e02b369
+20,1:16,76,81,"Some studies of hunter-gatherer groups, like the Ju/'hoansi of southern Africa,",7701bda2-5bad-4266-a0d2-ab9b6ef0918d
+21,1:21,81,86,estimated roughly 15 hours of food-related work a week.,f0834e43-8261-4268-bf45-12a7d67741ad
+22,1:26,86,90,But critics point out that this depends on what you count as work.,b499df2f-6b16-4c45-a30e-4d1c9f4c90b3
+23,1:30,90,94,"Cooking, tool-making, and childcare were often left out.",71cfe71b-b2af-4913-bd1f-b4baee9ce030
+24,1:34,94,99,"For medieval Europe, the economist Juliet Schor estimated that many workers labored",83dcbbbb-eea2-4832-834e-5f2d556bf777
+25,1:39,99,101,about two-thirds of the year.,5b79eb20-ff94-4024-ad9c-420b7ae7a802
+26,1:41,101,108,"Other historians, like Thorold Rogers, argued that the typical day was around eight hours.",9fc8ca57-d232-4b8f-a2b5-9c9987fb3dc5
+27,1:48,108,110,Both agree on one thing.,115f2f56-a58e-4fa4-a945-23895bba6b5c
+28,1:50,110,113,The calendar was full of holidays.,d8a06d21-ec0a-4a50-925f-cf0c32d56277
+29,1:53,113,119,"So, the evidence suggests that before industry, work was often irregular, seasonal,",4d59a777-045d-488f-b1d1-573afc8521b0
+30,1:59,119,122,"and tied to tasks, not to the clock.",c602bc4a-c653-4545-89e8-40696f0e5ef4
+31,2:02,122,127,"But the numbers are debated, and we should not pretend that life then was easy.",3c5c1d55-9535-4a16-9792-69a90cc8d666
+32,2:07,127,128,It was not.,6fc51a54-8f0d-4c1b-9482-1c5403775181
+33,2:08,128,132,What changed was not just how long people worked.,e24b343d-f572-42d6-bf40-235b5e346476
+34,2:12,132,134,It was how work was measured.,b0f5c7a0-9b5c-4fd9-a522-487744641254
+35,2:14,134,136,Then came the factory.,f9054880-de70-4160-b289-2467771a2e43
+36,2:16,136,138,A machine does not get tired.,369f31a1-0198-4f3d-957e-3bc03f183433
+37,2:18,138,141,It does not care about harvest time or winter.,c95a2c9b-6882-4e9e-a2c6-8c196895e563
+38,2:21,141,145,"If the machine runs, the owner earns.",2fef80ad-be56-4659-8acc-b5ba5d1c4f90
+39,2:25,145,149,"So, the pressure was to keep people at their stations for as long as possible.",a59a08c4-bdf3-42bf-b6a4-54560a1b65e6
+40,2:29,149,151,How long was that?,e9a7a259-b425-4adb-b240-aec28e13111f
+41,2:31,151,153,We do not need to guess.,3a053044-eec7-49c9-8426-2cf28a0f726b
+42,2:33,153,160,"In Britain, in 1833, Parliament passed a Factory Act that limited the hours of children and teenagers.",4f7ea634-09e5-4340-9526-ecd4cd3e051c
+43,2:40,160,165,Children aged 9 to 13 could work 8 hours a day.,d13d2ee1-b53d-498c-8433-0ba9a58c7c76
+44,2:45,165,168,Young people aged 14 to 18 could work 12.,8ffe43cc-0ce6-455d-9bf7-799ed6684907
+45,2:48,168,170,Think about what that tells you.,c462f940-2cf4-4423-9339-1004ecb6366b
+46,2:50,170,176,A law had to be written to say that a teenager should not work more than 12 hours a day.,69b1059d-7afa-4c50-b477-e42e3d390126
+47,2:56,176,178,That was the problem being solved.,970862a8-61f6-458f-a01c-95e4583f7d04
+48,2:58,178,180,And the law was hard to enforce.,cce716ad-638c-4e6a-a730-51d725381dd4
+49,3:00,180,183,"So, the fight went on.",3d5cf8ff-e361-4283-82b7-ac90d1e9866e
+50,3:03,183,185,"Now, here is a question to hold on to.",e9c22e62-616f-4e1b-812e-33018f59570a
+51,3:05,185,189,Who do you think pushed hardest for the shorter work week?,9e9dc808-7adb-4643-bdb9-a2b216bdfed3
+52,3:09,189,190,Workers?,1953288b-5fd1-4fc3-a7b7-e0aa68263058
+53,3:10,190,191,Politicians?,5d5f7639-f5f2-43e6-a784-ab221f76b3a4
+54,3:11,191,192,Keep that in mind.,3a031ebd-eeba-482d-bd5a-f1a2da8c0f77
+55,3:12,192,196,"The answer is coming, and it is more surprising than you might expect.",4a3c2e4e-e738-4ea3-b002-05001b46f37b
+56,3:16,196,199,The next chapter starts with a slogan.,49b97e5c-c686-46a3-82ff-68b515a00902
+57,3:19,199,207,"In 1817, a Welsh-born mill owner and reformer named Robert Owen argued that the working day should be shortened.",ffdb87f8-1922-4d22-9de1-d55fe7220743
+58,3:27,207,210,He is remembered for a simple idea.,c38eb56f-80b1-4ec8-be53-140ebc808cb9
+59,3:30,210,215,"Eight hours of labour, eight hours of recreation, eight hours of rest.",397b9911-387d-4795-b1e0-2508f4800a07
+60,3:35,215,219,Historians believe Owen promoted the idea in 1817.,062201a4-6582-4bef-922c-2e543d3c593d
+61,3:39,219,226,It is debated whether that exact wording came from him at the time or whether it was attached to his name later.,b32a6e60-b06d-423a-826e-256381597f78
+62,3:46,226,228,"Either way, the idea stuck.",5b98e020-8433-4a16-a2fd-8fe8357d44d2
+63,3:48,228,235,It gave workers something they had never had before – a clear picture of what a fair day might look like.,ec8aae99-152b-4fcb-b3cb-37a40346bfd3
+64,3:55,235,238,"Owen was a business owner, not a rebel.",6dca0661-7732-467c-975b-a0fc7fc0dc64
+65,3:58,238,239,That matters.,032d9237-922a-49ac-b793-7d1ca1b21e60
+66,3:59,239,243,The idea of shorter hours did not begin as an attack on business.,58418ade-0d20-4a37-87a4-27de50ac67ce
+67,4:03,243,249,It began as an argument that people might do better work if they had a life outside of it.,6b95194a-a295-441a-9be2-cae1992a408e
+68,4:09,249,252,"Meanwhile, in Britain, change came slowly.",2951daa5-41bd-4e32-bc13-b48e11bad5ed
+69,4:12,252,260,"In 1847, the Ten Hours Act limited women and young people in textile mills to 10 hours a day.",0c2d8b99-de7c-4be5-b9aa-bd696f2df183
+70,4:20,260,263,It took effect on the 1st of July.,6ea56a12-ffbf-4885-ad32-91765f972046
+71,4:23,263,268,"But it had flaws, and a follow-up law in 1850 adjusted the rules.",44c3deec-dbf7-4bc4-92e4-3d0b3845abce
+72,4:28,268,274,"It allowed a day of 10 and a half hours, with a weekly maximum of 60 hours.",d811da65-e010-447b-88b9-0807711ce58b
+73,4:34,274,276,60 hours!,5fddbeb5-7b3c-4b26-948f-67a1ef104344
+74,4:36,276,277,Hold that number.,5ae9d177-0c5e-43f3-9fe0-7910695476e1
+75,4:37,277,280,We are still a long way from 40.,e5ded281-b7d1-4fcd-9965-098f83a45295
+76,4:40,280,284,"Now, let's cross the ocean, because the story gets more dramatic.",b6587b57-3cbe-49de-80e9-261da6e0c1b2
+77,4:44,284,291,"In 1884, American labor groups chose a date – the 1st of May, 1886.",25964193-9c7b-4315-8cd7-b294f718360f
+78,4:51,291,295,"On that day, they said, the 8-hour day should begin.",2b683e1d-1433-4e38-8d89-13529852f4a2
+79,4:55,295,299,"If employers refused, workers would strike.",74cdda58-7acc-4d25-80bf-8e1c072b6420
+80,4:59,299,302,Chicago became the center of the movement.,636660f1-36a4-44e5-9f3c-fda4140f4b34
+81,5:02,302,306,"On that 1st of May, tens of thousands of workers walked off their jobs.",d4bb64c4-eb4f-4d6b-a7f8-486d84c58a8e
+82,5:06,306,313,"Estimates vary, from about 35,000 to as many as 80,000 people in Chicago alone.",bb91b3d7-cb97-469c-a8b3-bee51bd9739d
+83,5:13,313,320,"Two days later, on May 3rd, police clashed with strikers near the McCormick Harvesting Machine Company.",20e2fdcd-59d4-4026-8d0e-9fc95d806278
+84,5:20,320,324,"At least one person was killed, and some accounts say two.",e71aaa8e-9743-4571-a416-929196244ded
+85,5:24,324,328,"The next evening, a protest gathered at Haymarket Square.",8f4ba3f5-71a1-4f3c-8cbc-ea43121612d4
+86,5:28,328,330,"By most accounts, it was peaceful.",94cc46ad-8ca8-4f8c-af92-b9ecba14e306
+87,5:30,330,332,The mayor himself attended and said so.,5dce80fb-de44-4772-8a91-80c8da2052a5
+88,5:32,332,337,"But as police moved in to break it up, someone threw a bomb.",f5e06428-77df-4da2-852b-9684ca049efb
+89,5:37,337,342,Several police officers and civilians died in the chaos that followed.,3baf5f84-0577-4292-81d1-0ad4d9fb601f
+90,5:42,342,346,Eight men – labor leaders and anarchists – were put on trial.,8d65b011-9712-40c1-9158-4beb8e078bd5
+91,5:46,346,348,All eight were found guilty.,69eb93b4-c68d-4764-8a87-0f9800446fe8
+92,5:48,348,355,"In 1893, Illinois Governor John Peter Altgeld pardoned the men who were still in prison.",3e1ba123-f4df-4047-a5fe-7b730dda1f78
+93,5:55,355,361,"Many historians believe the trial was deeply unfair, though this remains a subject of debate.",8276c1e2-49ea-4a6e-ac46-413a0bba6803
+94,6:01,361,362,And the eight-hour day?,49d4012a-04a6-494a-bc24-8ea70d07cf1b
+95,6:02,362,365,It did not arrive that year.,5260c2cc-188e-4701-9a98-722d3f234f97
+96,6:05,365,370,"The movement was shaken, and many labor leaders turned away from mass strikes.",798c2641-9d01-4303-ae85-f5a52e30f1da
+97,6:10,370,372,But the date survived.,60d4b270-0ffc-473b-a817-ae0b0b61a3fb
+98,6:12,372,379,"In 1889, an international gathering of socialist groups chose the 1st of May as a day to honor workers.",d5cb464d-d529-43ef-bbe2-155298abffd0
+99,6:19,379,384,"Today, much of the world still marks it as International Workers' Day.",741b9f61-7d25-4dc3-98ed-92ce97351884
+100,6:24,384,388,"So, the battle was not won in one moment.",c8a1b3cf-575d-495c-b448-d95ce6e9cb78
+101,6:28,388,390,It was won in pieces.,642d54ca-c010-4465-9341-27614616eef0
+102,6:30,390,394,And the next piece came from an unexpected place.,f7ee7737-c0fd-461b-b381-f069566309f2
+103,6:34,394,398,"By the early 20th century, the eight-hour day was gaining ground.",4f308805-d223-44b7-97ee-84c3fdc1c57c
+104,6:38,398,405,"In 1916, the Adamson Act became the first federal law in the United States to require an eight-hour day.",d494243a-74b9-44a8-ba9a-11279344ea7b
+105,6:45,405,409,But it applied to just one industry – the railroads.,c092562b-6bfa-4da9-8387-9188ccf4a7c7
+106,6:49,409,415,"Then, in January 1914, Henry Ford announced something that shocked the business world.",5710295a-8bf6-4c87-b84a-cdbbc9a62552
+107,6:55,415,421,A pay rate of $5 a day and an eight-hour day at his factory.,bc1c7149-813c-4d01-af8c-25cff0f9fc0b
+108,7:01,421,423,Why would an owner do this?,740810c9-67ed-4881-8e70-0d0d9cb0fb20
+109,7:03,423,426,Historians offer several explanations.,83400f04-5b43-4902-a4b4-fb1492ef9e40
+110,7:06,426,431,"One is that factory work had become so monotonous that workers kept quitting,",43d3d63e-071c-4a37-acb5-6f56d57b8700
+111,7:11,431,434,and Ford needed to keep them.,cc06cbe1-24e3-4924-acf1-ebc6034c6e21
+112,7:14,434,438,Another is that he wanted workers who could afford the cars they were building.,74ac00b3-9b34-4b4c-a08d-0fee64b5a433
+113,7:18,438,444,A later economic study found that productivity and profits at Ford rose after the change.,c01d9a59-6b58-4929-a8f3-aced9bb0db54
+114,7:24,444,450,"So, it is hard to say how much was generosity and how much was good business.",36946da5-be84-469d-9664-8bdc6d1bb7a3
+115,7:30,450,451,Probably both.,fd6be2a9-c473-4dd4-9f22-96992d54648c
+116,7:31,451,454,And that leads us to the part you have been waiting for.,60a91635-d170-43c8-bd38-126dc413f2bd
+117,7:34,454,458,"In 1926, Ford went further.",6cf0b8c5-9dc1-426c-9dc2-173a75cf6c86
+118,7:38,458,462,"His company moved to a five-day, 40-hour week.",27947593-8abd-4198-98e7-49099eb88183
+119,7:42,462,467,The idea had been discussed inside the company as early as 1922.,e3355ebf-1b93-4532-9f83-11aaf6386528
+120,7:47,467,470,Sources disagree on the exact date it took effect.,3251a131-f293-4faf-b12f-80c004f4ad85
+121,7:50,470,471,Some say May 1st.,5f8216bc-5117-4c75-9950-5878d2956e21
+122,7:51,471,476,Others say it was announced in September of 1926.,3cb77a79-d3c5-4ff9-b230-6fa95f9093be
+123,7:56,476,478,What is clear is the reasoning.,0c7b26d7-a766-4ac4-b840-c8258b0e1bcd
+124,7:58,478,483,Ford argued that leisure for workers was not wasted time.,4226c877-ddd3-4f42-80c0-d051afc78142
+125,8:03,483,487,"People with free days, he believed, would travel, shop, and spend money.",90ac39e1-769e-423e-a28f-f1f985abb961
+126,8:07,487,494,"People who have more leisure, he said, need more clothes, more cars, more of everything.",b72ee2a1-4240-4672-a727-385868b88f4e
+127,8:14,494,497,"So, here is the answer to our question from earlier.",9fc0e55c-192d-45fe-a6c4-3107995a425b
+128,8:17,497,501,One of the loudest voices for the shorter week was a factory owner.,b019e4e2-e7e8-4668-a7a7-6d4fa329c50b
+129,8:21,501,504,Not out of pure kindness.,aef9ed18-e04e-4507-a0fe-aa079e82c705
+130,8:24,504,510,Out of a belief that rested workers and free Saturdays would be good for his business and for the economy.,c7b53a31-0631-40c9-baf8-bde2b8f2c4a1
+131,8:30,510,513,That does not make the idea less important.,444ec736-a22a-48c7-aea2-21783152f368
+132,8:33,513,515,It makes it more interesting.,3f4e2d54-4b5a-4f6e-ab47-3448b2ac82bd
+133,8:35,515,518,But notice what had not happened yet.,af9dc6fc-e638-4257-8407-f777b4fd5dcb
+134,8:38,518,520,One company had changed.,21725b91-d4d2-4da3-ad4d-a2627187e880
+135,8:40,520,522,The country had not.,40c199f1-8ac2-456e-b673-691946865fef
+136,8:42,522,525,Many manufacturers followed Ford.,34bf6aab-f6d9-4629-95b0-4fc804c3b2ea
+137,8:45,525,530,But at least one historian argues that the 40-hour week was not truly widespread,90fd2f76-5f34-4a27-b6c0-7bfd2ca66556
+138,8:50,530,532,until the government made it the law.,335b1f2b-602a-4046-91f1-0479376c7109
+139,8:52,532,535,"So, let's talk about the law.",42aadbb2-4de4-44bd-b89c-3a941d38d3b2
+140,8:55,535,537,Then came the Great Depression.,7ebb5e50-74dc-4f3c-b522-6a70f54ac02d
+141,8:57,537,539,Millions were out of work.,c0ad5d2e-b50d-4f85-b652-d277543f3d51
+142,8:59,539,545,"And a new argument took hold, which historians often describe as spreading the work.",659c3f61-d946-4eb3-a038-f87e86bb832a
+143,9:05,545,550,"If those who had jobs worked fewer hours, there would be more jobs to go around.",d9b45f35-70d2-48bf-99da-cc0014e04669
+144,9:10,550,556,"In June of 1938, President Franklin Roosevelt signed the Fair Labor Standards Act.",d3a81201-4ece-485a-a745-6a84b27608c1
+145,9:16,556,563,"It set a minimum wage, limited child labor, and set a maximum work week of 44 hours.",71bdd68c-3d04-4942-a9ff-6241ad089967
+146,9:23,563,566,But the number did not stay there.,23fc8590-4798-4198-b0b4-fdc80fb9db9c
+147,9:26,566,574,The limit dropped to 42 hours in October of 1939 and then to 40 hours in October of 1940.,2af2ac97-bd00-4b7f-8a0c-9e4ca7539966
+148,9:34,574,577,That is the closest we have to a birthday.,39804737-a5c1-4dbc-b210-b2150dd0c1e1
+149,9:37,577,583,"October of 1940, when the law made 40 hours the standard for workers it covered.",0eae0753-ca6f-4174-afba-f19746937cb5
+150,9:43,583,586,But here is the detail most people miss.,3061bdc8-7e40-4ccd-a12c-c356e3cad8c9
+151,9:46,586,591,The law does not actually forbid you from working more than 40 hours.,d02955b7-6090-4378-826b-c2f06ee206f8
+152,9:51,591,593,"What it says, for covered workers,",515539f5-b2b4-4c3c-8796-8aa9fec2e432
+153,9:53,593,600,is that hours beyond the limit must be paid at a higher rate – time and a half.,c9e46dda-c7af-4d17-a042-3fb5863bc20a
+154,10:00,600,602,The goal was to make long hours expensive,87fb15cc-fe06-4f92-9a0d-20ae44b0a866
+155,10:02,602,607,so that employers would hire more people instead of working fewer people longer.,a1ec04af-6eba-4973-9c28-2609347294ec
+156,10:07,607,613,"Also, not every worker was covered then, and not every worker is covered now.",7c621db0-910b-4263-bbba-7743203b9fac
+157,10:13,613,617,"Rules differ by job, by industry, and by country.",b3aba305-4e3c-4531-84a3-5644352e0f81
+158,10:17,617,620,"So, let's pull it all together.",48c2d28d-1972-4413-9a68-e96050ca2287
+159,10:20,620,624,The idea of an eight-hour day was argued in 1817.,09d5d07a-2d10-4f2f-82f5-e74d0b827229
+160,10:24,624,629,Britain limited hours for some workers in the 1830s and 1840s.,0dec67bd-f7d5-41b8-96eb-676c253a51aa
+161,10:29,629,634,American workers fought for the eight-hour day in 1886.,63f7da0a-c444-4c14-9ba4-72681206c49c
+162,10:34,634,640,Ford adopted it in his factories in 1914 and the five-day week in 1926.,9777012e-cfca-462c-b889-c5de30916a0d
+163,10:40,640,646,"And in the United States, the law made 40 hours the standard in 1940.",f02df294-89fe-4b45-9789-a0fc4bd5c6e3
+164,10:46,646,650,"So, when was the 40-hour workweek invented?",bc238221-ff33-49c7-bd96-c62bc6a33918
+165,10:50,650,652,It was not invented.,f38b127e-658a-49ca-acf0-e6ad9696b368
+166,10:52,652,653,It was negotiated.,1f395046-fe34-40f0-bb8f-f8c4866b3af2
+167,10:53,653,654,Slowly.,32ee1fcd-3ad4-4736-91a4-e9dd68c65ef3
+168,10:54,654,656,Painfully.,4d2ef704-97ee-48a2-91c7-dbb0c8fe0348
+169,10:56,656,659,Over about 120 years.,31e1690a-2dad-489e-bf3f-bf70f2040b43
+170,10:59,659,661,"Now, why does this matter to you?",d8382f8e-0709-448c-8289-e6dacc854e66
+171,11:01,661,666,"First, it reminds us that the workweek is not a law of nature.",902f99ae-f3eb-41b5-b954-87ab5de49873
+172,11:06,666,668,It is a deal that people made.,39a294d6-c7fe-4bd2-8189-4f7e41b8eaf0
+173,11:08,668,674,"It reflects the factories, the economy, and the politics of one particular era.",72069796-c5d4-4874-be79-4a0c4ef7bb34
+174,11:14,674,676,Our world has changed since then.,fd869dce-8611-413b-9475-0f9c2c188ae6
+175,11:16,676,681,Many people now work from home or in jobs that never switch off.,1b5dd505-0352-4971-b51c-a12c5380a6ff
+176,11:21,681,683,Some work far more than 40 hours.,73a7f3e8-8419-4bf2-a83c-8cb98b654278
+177,11:23,683,685,Some work fewer.,fad0e140-d218-4c37-9026-680660447c24
+178,11:25,685,690,"Second, it shows that the length of work has always been connected to money.",f7053316-34a9-4f7a-83d8-99b2631f53b6
+179,11:30,690,692,Owners wanted output.,5efaebc3-8eac-4ada-8ec7-e012740c22f1
+180,11:32,692,694,Workers wanted time.,0cd1b0e0-208c-4bb5-b22a-7680abfdae9a
+181,11:34,694,696,Governments wanted jobs.,46faa61d-c2ab-4a02-9545-55f0e63e4b91
+182,11:36,696,699,Every change came from a mix of those pressures.,ec8fface-ea92-4966-9fe0-60a3b6008331
+183,11:39,699,702,"And third, it invites a simple question.",e5397c8e-316a-4090-b731-a9bf37e889db
+184,11:42,702,706,"Not what the law says, but what your own time is worth to you.",58b62e90-9e8c-4dc2-be3b-2479f864345e
+185,11:46,706,708,This is not financial advice.,1d5fb2ee-938e-4afb-a90e-e7abafc9e6dd
+186,11:48,708,710,It is just a way of thinking.,52472bfd-2aff-44fd-9535-ff53c690546c
+187,11:50,710,712,How many hours do you spend working?,10d425ea-3001-40e0-8e97-9bc95e2dbda6
+188,11:52,712,714,How many do you spend resting?,6bab37b2-6b24-4121-978f-5a6847ad32c3
+189,11:54,714,717,And does that balance feel like something you chose?,f49f887b-2854-44e4-9b87-f713ac5ab863
+190,11:57,717,721,Some companies and countries today are experimenting with shorter weeks.,9112f242-6dc4-4db6-b02f-1d6307e05a1f
+191,12:01,721,725,"The results are still being studied, and the evidence is mixed.",ec9894aa-97db-4320-b6a3-dd2f955f95c7
+192,12:05,725,730,"So, it is worth being skeptical of anyone who claims it is a simple fix.",759d91dc-6cdc-4e83-8f74-26eaab7fc613
+193,12:10,730,735,But the experiment itself shows that the conversation is not over.,bd29fb1f-fc18-4a6c-96a2-379e93c7b14f
+194,12:15,735,736,The 8-hour day.,476e1035-6e7a-4d76-be14-3c9253382822
+195,12:16,736,737,The weekend.,de2c2e93-b05f-4f06-b8e3-dbd14da128b4
+196,12:17,737,739,The 40-hour week.,913585bc-35b8-4ba4-8660-43c9bacb67b4
+197,12:19,739,741,These were not gifts.,aa7b5b83-c9ca-4c75-9a3e-2f81f27a3863
+198,12:21,741,744,They were ideas that someone had to argue for.,0159203e-b825-41eb-a4e0-75961e38145d
+199,12:24,744,745,Again and again.,2025d484-6bbb-4a65-b535-5c0a00f81a63
+200,12:25,745,746,Until they became normal.,ee73077e-02e8-47bd-9b3a-e698a8e9944b
+201,12:26,746,752,"If this story made you see your own week a little differently, consider subscribing.",055e384f-76c7-4c7c-89f0-f153b16fabc3
+202,12:32,752,755,"We look at money, business, and the history of work.",105cef73-6a80-4e04-aa87-673ff481c6c3
+203,12:35,755,757,One story at a time.,7986282e-0ec9-45c5-8fff-a693c9d94337
+204,12:37,757,759,And I would love to hear from you.,9dfd09e3-5a50-4c3d-b8a3-d9258cce8b50
+205,12:39,759,761,Is 40 hours the right number today?,de5bb56a-7a15-4b86-ab46-9ec756b0ccbe
+206,12:41,761,765,Or is it something we have simply never stopped to question?,cc10aa9f-462b-45dc-b913-24bfbeda5a23
+207,12:45,765,766,Tell me in the comments.,59bb6037-c550-4dd8-bf5c-4930f18f3bb8
+208,12:46,766,767,Thanks for watching.,aa1ebc28-4e7c-4784-afc7-5d8061c68b50
+209,12:47,767,768,See you in the next one.,83398a2b-c692-471e-aa98-265387cec1ac
