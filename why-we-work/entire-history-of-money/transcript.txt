@@ -1,0 +1,63 @@
+(0:00) Right now, you probably have money somewhere. In your pocket, on your phone, or in a bank account. (0:07) And here is the strange part.
+Almost none of it is backed by anything you can hold. (0:13) No gold, no silver. Most of it is numbers in a computer.
+(0:18) So, how did we get here? How did humans go from clay tablets and barley (0:23) to a world where money is mostly a shared promise? (0:27) The answer is stranger than most people imagine. And it explains why prices rise, (0:34) why banks have failed again and again, and why your savings behave the way they do. (0:40) In the next few minutes, we will follow money across 5,000 years.
+(0:45) From ancient Mesopotamia, to the first coins, to the first paper notes, to the gold standard, (0:50) and to one night in 1971 that quietly changed everything. (0:56) I will tell you what historians know, and I will tell you where they still argue. (1:02) This is history, not financial advice.
+(1:05) Let's begin with a story you were probably taught, and it may not be true. (1:11) Most of us learned that money began with barter. A farmer has wheat, a potter has pots.
+They swap. (1:18) But sometimes, the potter does not want wheat. That is awkward.
+(1:24) So, the story goes, people invented money to fix the problem. (1:28) It sounds logical. Economists repeated it for centuries.
+(1:33) But anthropologists have never found the society that fits it. (1:37) The Cambridge anthropologist Carolyn Humphrey has written that no example of a pure barter (1:42) economy has ever been described. And the anthropologist David Graeber argued, (1:48) in his 2011 book on debt, that credit came first.
+People simply kept track of who owed what. (1:55) Not everyone agrees. Some economists say barter did exist, just not as a whole economy.
+(2:02) So, the honest answer is this. It is debated. (2:06) What we can say is that early societies leaned heavily on trust, favours, and debts.
+(2:12) Long before anyone held a coin. And the oldest evidence we have comes from clay. (2:19) Around 3000 BCE, in Sumer, in what is now southern Iraq, scribes pressed marks into wet clay.
+(2:28) Many of these early tablets are not poems or laws. They are accounts. How much barley was handed out.
+(2:35) How much beer was owed. Temples and palaces ran these books. And over the following centuries, (2:41) they settled on a standard.
+Silver, measured by weight. The unit was the shekel, roughly 8 grams (2:49) of silver, according to scholars of early money. In one well-studied period, called Ur III, (2:55) a shekel of silver was treated as equal to about 300 litres of barley.
+(3:00) That gave everyone a common yardstick for value. Notice what this is. It is not coins.
+Not yet. (3:08) It is a way of keeping score. Loans were common, and they were often paid back at harvest time.
+(3:15) But there was a problem. Silver by weight is a hassle. You have to carry a scale.
+You have to (3:21) check that the metal is pure. Every single deal needs someone to weigh and someone to doubt. (3:28) So, someone, somewhere, had an idea.
+What if the metal came with a guarantee stamped right onto it? (3:35) That idea shows up in a kingdom called Lydia, in what is now western Turkey. (3:41) Sometime around the late 7th century BCE, its people began making small lumps of a natural (3:48) gold and silver mix called electrum. The earliest pieces were plain.
+Later ones were stamped with (3:54) a symbol, a sign that an authority stood behind the weight. Exact dates are debated. Some historians (4:02) place the first coins a little earlier, some a little later.
+Some argue that coin-like money (4:08) appeared independently in other places, including India and China. The ancient Greek writer Herodotus (4:14) credited the Lydians as the first to use gold and silver coins, and many historians still repeat (4:20) that. Here is why it mattered.
+Before coins, you had to trust the metal. After coins, you had to (4:28) trust the stamp. Trust moved from your own scale to a ruler.
+And rulers soon learned that they could (4:35) use that trust to pay armies, collect taxes, and build empires. Which brings us to a problem that (4:41) kept coming back. What happens when the ruler cheats? Rome gives us the clearest example.
+(4:49) Its main silver coin was the denarius. Over time, emperors who needed money for armies and buildings (4:55) began mixing in cheaper metal. Sources disagree on exactly when it started.
+Some point to the (5:02) emperor Nero, who reduced the silver a little. By the early 3rd century, the denarius was only (5:08) about half silver. Then, in the year 215, the emperor Caracalla introduced a new coin, the (5:16) Antoninianus.
+On paper, it was worth 2 denarii, but it held only about 1.5 denarii worth of silver. (5:24) The difference went to the emperor. It did not stop there.
+By the reign of the emperor Gallienus, (5:31) in the middle of that century, the silver content had fallen to 2% or less. Historians link this to (5:38) the rising prices and instability of the 3rd century. Some blame falling silver supply.
+(5:45) Others blame the cost of war. Probably both mattered. The lesson is simple.
+When money is (5:52) only as good as someone's word, it is only as good as their restraint. Think about what that (5:58) meant for an ordinary person. The coin in their hand still carried the emperor's face.
+It looked (6:04) almost the same. But historians believe people slowly noticed it bought less because sellers (6:10) asked for more of those coins in return. Nobody announced the change.
+It simply arrived. In prices. (6:18) Now, let's travel east, because something remarkable was happening in China.
+Copper (6:24) coins were heavy. Carrying a large sum meant carrying a cart's worth of metal. And during (6:29) the Song dynasty, around a thousand years ago, copper was even in short supply.
+Merchants in (6:36) the region of Sichuan began using paper notes as receipts for coins they had left on deposit. (6:42) These notes were called jiaozi. Soon, the government took over the system.
+(6:47) Sources date the first widely circulating notes to somewhere between the year 960 (6:52) and the year 994. Either way, China had paper money centuries before Europe. (6:59) And here is the key idea.
+At first, a paper note was just a claim on real coins. A receipt. (7:06) But people discovered that the receipt itself was easier to use than the coins.
+(7:11) So, the receipt became the money. Europe took longer. (7:16) The first European bank to print banknotes was the Stockholms Banko in Sweden.
+It began (7:21) issuing them in 1661. And at first, it was a great success. People loved the lighter, (7:29) easier notes.
+But the bank put more notes into circulation than it could pay back in coin. (7:34) The bank ran into trouble. And by 1667, it was shut down.
+(7:40) A promise works wonderfully, right up until there are too many promises. (7:44) So, the world tried to make that promise stronger. And the strongest promise anyone (7:50) could think of was gold.
+In the 19th century, many of the world's major economies tied their (7:56) money to gold. The idea was that a note was a receipt for a fixed amount of metal. That (8:02) limited how much money a government could print.
+But it also had a cost. When the economy needed (8:08) more money, there was not always enough gold to provide it. Then came the Great Depression.
+(8:14) And in April of 1933, the American president Franklin Roosevelt signed Executive Order 6102. (8:22) It required Americans to hand in their gold coins, gold bars, and gold certificates to (8:27) the government by May 1st. The price paid was $20.67 an ounce, in paper money.
+Soon after, (8:36) in 1934, the government set the official price of gold at $35 an ounce. And owning gold bars (8:43) stayed illegal for most Americans until the last day of 1974. In July of 1944, as World War II was (8:51) ending, the Allied Nations met at Bretton Woods in New Hampshire.
+They built a new system. Currencies (8:59) would be fixed to the American dollar, and the dollar would be redeemable in gold at $35 an ounce (9:06) for foreign governments. For a while, it worked.
+But the system had a weak spot. As the American (9:13) economy spent more abroad, more dollars piled up overseas. Foreign governments held more dollars (9:20) than the United States had gold to cover.
+And everyone knew it. In May of 1971, West Germany (9:28) stopped supporting the dollar. In August, Switzerland pulled out.
+Then, on August 15, 1971, (9:36) President Richard Nixon went on television and announced a new economic policy. Buried inside (9:42) it was one decision. The United States would no longer exchange dollars for gold for foreign (9:48) governments.
+The same package included a 90-day freeze on wages and prices. At the time, it was (9:56) described as temporary. It was not.
+Within a couple of years, major currencies were floating against (10:03) each other, and the link between money and gold was gone for good. Think about how big that is. (10:11) For thousands of years, in one form or another, money had been tied to something physical.
+Barley, (10:17) silver, gold. After 1971, for the first time, the major currencies of the world were no longer tied (10:26) to any metal at all. Their value rested on rules, institutions, and confidence.
+Economists still (10:34) argue about whether this was a mistake, a rescue, or simply the unavoidable end of something that (10:40) had stopped working. But the result is not in doubt. Since 1971, the money in your wallet has (10:47) been what economists call fiat money.
+The word comes from the Latin for let it be done. That (10:54) does not mean it is worthless. Its value comes from things like laws, taxes, and the shared (11:00) belief that other people will keep accepting it.
+In other words, it comes from trust. Which is where (11:07) money started. There is one more chapter, and it is still being written.
+Today, most money in (11:14) modern economies is not paper at all. Central banks have explained that the bulk of it exists (11:20) as entries in bank records, digits that move when you tap a card. And in October of 2008, in the (11:27) middle of a global financial crisis, someone using the name Satoshi Nakamoto published a paper (11:33) describing a different idea.
+A digital cash system with no bank in the middle. In January of 2009, (11:41) the first block of that network was created. It carried a short message referring to a newspaper (11:47) headline about bank bailouts.
+Whether Bitcoin counts as real money is something people still (11:53) debate. It has been extremely volatile, and its long-term role is unknown. We do not know how (11:59) this chapter ends.
+So, what does 5,000 years of money teach us? First, money keeps changing shape. (12:08) Barley, silver, stamped metal, paper, numbers. Each step made money easier to use, and each step (12:16) required a little more trust.
+Second, whenever those in charge could quietly make money worth (12:22) less, some of them did. That is why inflation is not a modern invention. Romans felt it, (12:29) and you feel it at the checkout.
+Notice also that the same cycle keeps repeating. A new kind of money (12:36) appears because the old kind is clumsy. People love it because it is easier.
+Then, someone issues (12:42) too much of it, and trust gets tested. Rome, Sweden, and the 1930s all show versions of that pattern. (12:50) It does not mean the next crisis is coming.
+It means the questions are old. And third, (12:56) money is a tool, not a law of nature. It works because people agree it works.
+(13:03) Understanding that does not tell you what to do with your own money, but it does help you (13:08) read the news about interest rates, prices, and banks without feeling that it is magic. (13:14) If this story made you see money a little differently, subscribe, and you will catch (13:18) the next one. And I would love to know in the comments, which part of this story surprised (13:23) you the most.
+Thanks for watching!
