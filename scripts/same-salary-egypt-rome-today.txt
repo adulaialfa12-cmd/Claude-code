@@ -1,0 +1,103 @@
+One month of wages, converted to bread.
+
+That is the whole experiment. Take a worker from ancient Egypt. Take a worker from the Roman Empire. Take a worker from today. Pay each one for a month of work, and ask a simple question. How much bread does that month actually buy?
+
+The winner is obvious. But the runner-up is not who you would expect. And one of these three workers did something over three thousand years ago that, as far as we know, had never been written down before.
+
+Stay with me. The ranking comes near the end, and so does the catch.
+
+Here is what you will get from this video. A fair, simple way to compare pay across thousands of years. Three real workers, with real numbers. And a section on why you should not trust any ranking like this blindly, including mine. It matters today because the question behind it is the one you ask every payday. Not how much did I earn, but what does it buy?
+
+So first, why bread?
+
+Because for most of human history, bread was not a side dish. It was the bill. In an ancient household, grain was usually the biggest cost by far. Coins change. Currencies collapse. Even the length of a working day changes. But a kilogram of grain is still a kilogram of grain. That makes it a fair place to start.
+
+The method is simple. For each worker, I find the best documented pay I can. Then I find the price of grain from the same period. Then I divide. Where the evidence is thin, I will say so.
+
+Let's begin with the oldest.
+
+Around eleven hundred BC, in the desert west of Thebes, there was a small walled village called Deir el-Medina. Its people were the craftsmen who cut and painted the royal tombs in the Valley of the Kings. They were not slaves. We know this because the village left behind thousands of notes, written on flakes of limestone and scraps of pottery. Many of them are about pay.
+
+And the pay came mostly as food.
+
+There were no coins in Egypt at that time. Coinage arrived centuries later. Prices could be quoted in a unit of weight, usually copper, but the wages themselves were handed out in grain. So bread and beer were not only dinner. They were the paycheck.
+
+Records from the reign of Ramesses the Third show a typical workman receiving about four sacks of emmer wheat and one and a half sacks of barley every month. The emmer was for bread. The barley was for beer. One sack, called a khar, held roughly seventy-seven litres. So that is about four hundred and twenty litres of grain, every single month.
+
+That sounds enormous. And it is. But here is the first detail that matters. The Dutch Egyptologist Jac Janssen argued that this was probably an allowance for a whole family, not just one man. An individual's own share was likely closer to one litre a day.
+
+By my own rough arithmetic, four hundred and twenty litres is somewhere between two hundred and fifty and three hundred kilograms of grain. Hold on to that number. We will come back to it.
+
+But first, I need to tell you what happened when the grain was late.
+
+In the twenty-ninth year of Ramesses the Third, the rations stopped arriving. Not for a week. For long enough that the workmen of Deir el-Medina had families to feed, and the state that had promised to feed them was not delivering.
+
+So they stopped working.
+
+A document kept today in Turin, in Italy, called the Turin Strike Papyrus, records what followed. The men walked out of the village. They sat down near temples. The reports say that hunger was the reason they gave. This is generally treated as the earliest recorded labour strike in history.
+
+Dates vary between sources, but most place it around eleven fifty-seven BC. Historians believe the cause was a wider crisis, an economic and political strain on the kingdom that left the state unable to pay its own workers. We cannot be certain of every detail. But the pattern is very old, and very familiar. When the bread is late, people stop.
+
+Now let's move forward about fourteen hundred years.
+
+It is the year three hundred and one. The Roman Empire is in trouble, and prices are climbing fast. The emperor Diocletian answers with something dramatic. He issues the Edict on Maximum Prices. It is a list of the most that anyone may legally charge, for hundreds of goods and services, and for wages too.
+
+Pieces of that edict survive, carved in stone, mostly in the eastern half of the empire. And they give us something rare. Prices and wages from the same year, in the same unit of money.
+
+Here are the figures. A farm labourer's daily wage was capped at twenty-five denarii, plus food. Top-grade wheat was capped at one hundred denarii for one modius, a Roman measure of about nine litres, which is around six and a half kilograms of wheat. Ordinary wine was eight denarii for roughly half a litre. And first-quality olive oil was forty denarii for the same half litre.
+
+Now do the division. One day of work buys a quarter of a modius of wheat, about one point six kilograms. Or a bit under two litres of ordinary wine. Or about a third of a litre of the best olive oil. Not all three. Just one of them.
+
+The economic historian Robert Allen studied these numbers and concluded that an unskilled Roman worker could afford roughly a basic survival basket for a family, and not much more.
+
+Now, a warning, because it matters. This edict listed maximum prices. It does not prove that people actually paid them. Ancient writers suggest that it was widely ignored, and that it was dropped soon after. So these numbers are ceilings. They are not receipts.
+
+There is one more twist about Roman bread, and it changes the picture for a very different kind of Roman. If you lived in the city of Rome itself, and you were a citizen, the state ran a grain programme. It began as cheap grain, and later became a free handout. Emperors took it seriously, because a hungry capital was a dangerous one. So the farm labourer in my calculation is not the whole Roman story. He is only the part of it that the edict lets us measure.
+
+Hold that thought, because the third worker has a very different problem.
+
+Now, you.
+
+According to the United States Bureau of Labor Statistics, average hourly earnings for private-sector workers were about thirty-eight dollars in the autumn of two thousand and twenty-six. The same agency tracks plain white bread at around one dollar eighty-five a pound. That is about four dollars a kilogram.
+
+Do the same division. Four dollars buys a kilogram of bread. Thirty-eight dollars arrives every hour. So the average worker earns a kilogram of sliced, packaged, ready-to-eat bread in about six or seven minutes.
+
+Now compare that with the Roman. Roughly one point six kilograms of raw wheat, which still needs grinding and kneading and baking, took a whole day. If we assume a working day of eight to ten hours, a kilogram of wheat cost him five or six hours of labour.
+
+Six minutes against five hours. That is a gap of roughly fifty times. And it is wider than it looks, because the modern number is for finished bread, not raw grain.
+
+But notice what happened to the bill. For the Egyptian and the Roman, bread was the problem. For you, it almost is not. A kilogram takes a few minutes of an hour. The big costs have moved somewhere else. Housing. Healthcare. Transport. Education. Those are the new bread. That is the different problem I mentioned, and it is why a bread ranking can never be the whole story.
+
+So here is the ranking. By how much bread a month of work buys.
+
+Third place. The Roman farm labourer. Working a full month at the edict's wage, and buying wheat at the ceiling price, he comes out at somewhere around forty to fifty kilograms of wheat. That is a bare bones diet for a small family. It matches what Robert Allen found.
+
+Second place. The tomb builder of Deir el-Medina. Roughly two hundred and fifty to three hundred kilograms of grain a month. That is about five to seven times more than the Roman labourer. A man paid in sacks of grain, to decorate a pharaoh's tomb, out-earned a Roman farmhand in bread by a wide margin.
+
+First place. The average worker today. About sixteen hundred kilograms of finished bread a month, at average gross pay. Even a much lower paid worker today lands well above the Roman.
+
+So the winner is obvious. But that second place deserves some suspicion. Which brings us to the part I promised.
+
+The limits of this comparison. Please do not skip this.
+
+One. These three workers are separated by thousands of years. The Egyptian evidence is from about eleven hundred BC. The Roman evidence is from three hundred and one. Anything could have changed in between, including the weather.
+
+Two. The Egyptian number is a family ration for skilled specialists on a royal project. It is not the pay of a typical Egyptian, and most Egyptians were farmers who were not paid like this. My conversion from litres to kilograms is an estimate, and it is my own, not an established finding.
+
+Three. The Roman numbers are price ceilings, not market prices. The wage also came with food, which my calculation ignores. And scholars disagree about the size of the measure. Some read the modius as a larger army unit. If so, Roman wheat was cheaper per kilogram than I have shown, and the labourer looks better.
+
+Four. The modern figure is an average of everyone, from cashiers to surgeons, before tax. And it compares finished bread against raw grain. Modern workers also pay for things the other two never did. Rent, healthcare, transport, phones.
+
+Five. I could only price oil and wine for Rome. I do not have reliable numbers for all three eras. So this is a bread ranking. It is not a ranking of wealth. Wealth is also health, safety, free time, and whether your children survive childhood. On those measures, the gap between then and now is far larger than any bread calculation can show.
+
+So what does this tell us?
+
+First, what changed. A kilogram of bread now costs minutes of work, where it once cost hours. That is the quiet miracle of modern farming, machines, and trade. For most of history, feeding yourself was most of what your work was for.
+
+Second, what did not change. Food is still the first thing that breaks when a paycheck is late. Governments still fight over the price of bread, just as Diocletian did. And workers still stop working when the promised pay does not arrive, just as the tomb builders did, more than three thousand years ago.
+
+None of this is financial advice. It is just a way of seeing your own paycheck differently. The number on it matters less than what it buys, and how reliably it arrives.
+
+If you enjoyed this, subscribe to Why We Work. We have more stories like this one about money, work, and the people who built the world's first economies. And tell me in the comments. Which basket should we price next? Housing, light, or travel? I read every one.
+
+Thanks for watching. See you in the next one.
