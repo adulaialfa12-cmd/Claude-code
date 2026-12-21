@@ -4,7 +4,7 @@ Narration only. 2,214 words. Voice: "BALDE 1" (`sp0M69jsB2DII2YW0cWt`), `eleven_
 
 - `script.txt` — the narration (correct spellings)
 - `tts_part1.txt`, `tts_part2.txt` — text sent to the voice (hard names respelled)
-- `audio/part1.mp3` then `audio/part2.mp3` — 13:37 total
+- `audio/part1.mp3` then `audio/part2.mp3` — 13:37 total (`audio/full.mp3` is both joined)
 - ElevenLabs flow ID: `bL982RIYBYS2QItUdUZE` (about 6,138 credits)
 
 ## Title ideas
