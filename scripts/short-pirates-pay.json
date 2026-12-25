@@ -1,0 +1,6 @@
+{"video": "/mnt/user-data/uploads/7b38974c-7ce1-41b6-9d74-396a7c9c713a/pirates-draft.mp4",
+ "transcript": "out/transcript-pirates.json",
+ "segments": [[0, 21.6], [288.45, 318.45], [319.05, 334.85]],
+ "title": ["A PIRATE CAPTAIN GOT", "ONLY 2 SHARES"],
+ "fixes": {"boatsman": "boatswain"},
+ "out": "out/short-pirates-pay.mp4"}
