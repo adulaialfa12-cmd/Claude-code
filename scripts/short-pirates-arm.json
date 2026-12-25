@@ -1,0 +1,20 @@
+{
+ "video": "/mnt/user-data/uploads/7b38974c-7ce1-41b6-9d74-396a7c9c713a/pirates-draft.mp4",
+ "transcript": "out/transcript-pirates.json",
+ "segments": [
+  [
+   484.45,
+   522.45
+  ],
+  [
+   649.0,
+   660.6
+  ]
+ ],
+ "title": [
+  "WHAT WAS A PIRATE'S",
+  "LOST ARM WORTH?"
+ ],
+ "fixes": {},
+ "out": "out/short-pirates-arm.mp4"
+}
