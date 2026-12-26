@@ -1,0 +1,6 @@
+{"video": "out/roman-luxury/roman-luxury.mp4",
+ "transcript": "out/transcript-roman.json",
+ "segments": [[0, 9.6], [134.45, 142.9], [154.0, 165.3], [167.55, 194.4]],
+ "title": ["THIS ROMAN COLOUR", "COST 3 YEARS OF PAY"],
+ "fixes": {"Tyrion": "Tyrian", "cisterces": "sesterces", "sistercies": "sesterces", "color": "colour"},
+ "out": "out/short-roman-purple.mp4"}
