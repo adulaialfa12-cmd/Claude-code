@@ -1,0 +1,6 @@
+{"video": "out/roman-luxury/roman-luxury.mp4",
+ "transcript": "out/transcript-roman.json",
+ "segments": [[437.7, 458.6]],
+ "title": ["5 YEARS OF PAY", "FOR ONE FISH"],
+ "fixes": {"cisterces": "sesterces", "Acinius": "Asinius", "Sealer": "Celer"},
+ "out": "out/short-roman-fish.mp4"}
