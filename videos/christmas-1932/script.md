@@ -119,7 +119,7 @@ Generated with ElevenLabs, voice BALDE 1 (sp0M69jsB2DII2YW0cWt), model eleven_mu
 1. voiceover_part1.mp3 (5:03)
 2. voiceover_part2.mp3 (7:36)
 
-Total 12:39. Cost 6,106 credits, including two re-voiced paragraphs after the fact-check. ElevenLabs flow 77pqcqj55YTSuKQ3Nb1n.
+Both parts joined: voiceover_full.mp3 (12:39). Cost 6,106 credits, including two re-voiced paragraphs after the fact-check. ElevenLabs flow 77pqcqj55YTSuKQ3Nb1n.
 
 ## Sources
 These are based on web search summaries. The original pages were not opened (six were tried and blocked by this session's network; the rest were not tried).
