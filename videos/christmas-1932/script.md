@@ -59,7 +59,7 @@ So they gathered it. Members went out to farms and harvested crops that would ot
 
 Imagine what that meant in December. Wood for the stove. Fish on the table. Something good for a child to eat on Christmas morning. It wasn't charity, at least not to the people doing it. They had caught it, picked it, and chopped it.
 
-By the end of nineteen thirty-two, one count found more than three hundred self-help groups in thirty-seven states, with over three hundred thousand members. That number needs care. One historian estimated that the active membership was closer to seventy-five thousand. Signing up and showing up are two different things.
+By the end of nineteen thirty-two, one count found more than three hundred self-help groups in thirty-seven states, with over three hundred thousand members. That number needs care. Another estimate puts active membership closer to seventy-five thousand. Signing up and showing up are two different things.
 
 And barter had limits. You can trade a haircut for eggs. It's much harder to trade a haircut for your rent, or for a doctor's medicine. Surplus crops run out in winter. Many of these groups faded in the years that followed, as federal relief and work programs arrived.
 
@@ -79,7 +79,7 @@ Accepting a basket was not easy for everyone. Many people had worked all their l
 
 So dinner could be managed. But a child doesn't wake up on Christmas asking about dinner. What about the presents?
 
-That year, a farm magazine called Successful Farming ran an article on making stuffed toys cheaply. The animals had names. There was a Little Clown, a Gingham Dog, and Hattie, a red-checked elephant.
+That year, a farm magazine called Successful Farming ran an article on making stuffed toys cheaply. The toys had names. There was a Little Clown, a Gingham Dog, and Hattie, a red-checked elephant.
 
 Think about what that article assumes. It assumes you have no money for a shop. But you might have an old shirt. A worn-out dress. A stocking with no partner. A needle and thread. And an evening after the children are asleep.
 
@@ -89,7 +89,7 @@ We should be careful here. It's easy to paint this as cozy. We remember the oran
 
 And not every parent had cloth, or tools, or the skill. So some towns built something like a workshop for Santa. The workers there might surprise you.
 
-In Rhinelander, a small city in northern Wisconsin, people collected three truckloads of old and broken toys. Then they took them to the fire houses. There the toys were repaired, repainted, and made ready to be given again. City workers built an ice palace downtown, and on Christmas Eve, Santa stood there and handed out the toys. Families in need also received warm clothing.
+In Rhinelander, a small city in northern Wisconsin, people collected three truckloads of old and broken toys. Then they took them to the fire houses. There the toys were repaired, repainted, and made ready to be given again. City workers built an ice palace downtown, and on Christmas Eve, Santa stood there and handed out the toys.
 
 Rhinelander was not alone. In Poplar Bluff, Missouri, a newspaper described firemen who repaired toys and then drove them around in trucks on Christmas. In Derby, Connecticut, the Boy Scouts ran their own toy repair shop.
 
@@ -112,14 +112,14 @@ So, how do you make Christmas with no work and no money? In nineteen thirty-two,
 If you enjoy stories about how people worked, traded, and got by, subscribe to Why We Work. And tell me in the comments, is there a homemade gift or a hard-times holiday story in your own family? I'd love to read it.
 
 ## Length
-2,090 words. About 14 minutes at 150 words per minute, or 12.7 minutes at 165 (the pace your BALDE 1 voice read at last time).
+2,080 words. About 14 minutes at 150 words per minute, or 12.7 minutes at 165 (the pace your BALDE 1 voice read at last time).
 
 ## Voiceover
 Generated with ElevenLabs, voice BALDE 1 (sp0M69jsB2DII2YW0cWt), model eleven_multilingual_v2, one take each. Play in this order:
 1. voiceover_part1.mp3 (5:03)
-2. voiceover_part2.mp3 (7:41)
+2. voiceover_part2.mp3 (7:36)
 
-Total 12:44. Cost 5,855 credits. ElevenLabs flow 77pqcqj55YTSuKQ3Nb1n.
+Total 12:39. Cost 6,106 credits, including two re-voiced paragraphs after the fact-check. ElevenLabs flow 77pqcqj55YTSuKQ3Nb1n.
 
 ## Sources
 These are based on web search summaries. The original pages were not opened (six were tried and blocked by this session's network; the rest were not tried).

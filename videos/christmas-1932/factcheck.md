@@ -3,7 +3,7 @@
 Method: web search summaries only. The source pages could not be opened from this session
 (network allowlist), so nothing here was read on the original page.
 
-## Fix before publishing
+## Fixed (text and audio updated)
 | Script says | Problem | Suggested wording |
 |---|---|---|
 | "The animals had names. There was a Little Clown..." | A clown is not an animal. | "The toys had names." |
@@ -30,7 +30,7 @@ Method: web search summaries only. The source pages could not be opened from thi
 | Poplar Bluff firemen, five trucks on Christmas 1932 | https://www.newspapers.com/newspage/581169331/ |
 
 ## Weak or not confirmed
-- Rhinelander "families in need also received warm clothing": not found. Cut it, or check the WXPR page.
+- Rhinelander "families in need also received warm clothing": not found, so it was cut.
 - Rhinelander "on Christmas Eve": found only in a genealogy blog.
 - Roosevelt's election in November and inauguration in March: not returned by search; well-established history.
 - "Many of these groups faded as federal relief arrived": not checked separately.
