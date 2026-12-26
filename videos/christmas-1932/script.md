@@ -115,9 +115,11 @@ If you enjoy stories about how people worked, traded, and got by, subscribe to W
 2,090 words. About 14 minutes at 150 words per minute, or 12.7 minutes at 165 (the pace your BALDE 1 voice read at last time).
 
 ## Voiceover
-Not generated: ElevenLabs reports the workspace is out of credits. Nothing was charged.
-Planned: voice BALDE 1 (sp0M69jsB2DII2YW0cWt), model eleven_multilingual_v2, one take each of part1.txt then part2.txt.
-Estimated cost: about 5,800 credits (extrapolated from a 101-character estimate of 50 credits).
+Generated with ElevenLabs, voice BALDE 1 (sp0M69jsB2DII2YW0cWt), model eleven_multilingual_v2, one take each. Play in this order:
+1. voiceover_part1.mp3 (5:03)
+2. voiceover_part2.mp3 (7:41)
+
+Total 12:44. Cost 5,855 credits. ElevenLabs flow 77pqcqj55YTSuKQ3Nb1n.
 
 ## Sources
 These are based on web search summaries. The original pages were not opened (six were tried and blocked by this session's network; the rest were not tried).
