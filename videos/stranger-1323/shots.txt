@@ -1,0 +1,116 @@
+0:00|a confused stick figure in a brown tunic sitting up on a muddy brown road, a few green hills. Label "1323"
+0:07|the same stick figure turning empty pockets inside out, a red question mark overhead. Label "NO COINS"
+0:14|a stick figure holding a growling stomach and dreaming of a bread loaf in a thought bubble
+0:20|a big orange sun sinking behind a hill while the stick figure in a brown tunic points at it, worried. Label "SUNSET"
+0:26|three crooked simple icons in a row: a bed, a bowl of soup, a shovel. Label "BED MEAL JOB"
+0:32|two stick people shaking hands, a gray coin on one side with a small arrow pointing to the handshake. Label "?"
+0:37|the stick figure in a brown tunic looking all around with a hand shading the eyes, several small red arrows circling the head
+0:43|a huge gray rain cloud pouring blue rain over tiny crooked houses. Label "1315"
+0:50|drooping brown rotten crops in a flooded field under a gray cloud
+0:59|a thin sad cow lying down next to a wooden fence. Label "1319"
+1:04|ten stick people in a row, one drawn faded in pale gray. Label "1 IN 10"
+1:10|a sack of wheat with a price tag, a monk with a quill beside it. Label "40 PENCE"
+1:17|a simple seesaw style arrow chart: a price tag jumping up and down with red zigzag arrow. Label "40" and "6"
+1:24|stick villagers standing quietly by a small wooden grave marker, small sun peeking out
+1:32|an empty plow and an empty milk pail alone in a field with no animals
+1:40|a stick king with a yellow crown pointing a sword at a few lords with little flags. Label "1322"
+1:46|villagers peeking nervously from doorways at a stranger walking up the road
+1:53|a nearly empty grain sack with a few grains, a small green sprout, a calendar. Label "SPRING"
+1:59|a long calendar path from a small sprout to a golden wheat field far away. Label "HARVEST?"
+2:05|a town with a crooked stone wall and smoke rising from chimneys, the stick figure walking toward it happily
+2:11|the stick figure running fast toward a big wooden town gate that is half closed, sweat drops
+2:19|a long parchment scroll with a red seal beside a shut wooden gate and a setting sun. Label "1285"
+2:25|a night watchman with a lantern under a moon and stars beside the closed gate. Label "NIGHT WATCH"
+2:31|the watchman holding up a stop hand to the stranger
+2:37|a watchman leading the stranger into a tiny room with bars until a rising sun
+2:43|a stern stick sheriff with a badge and hat, pointing at the worried stranger. Label "SHERIFF"
+2:50|several villagers running after one stick figure, mouths open shouting, motion lines. Label "HUE AND CRY"
+2:56|a small crooked house outside a town wall, the stranger knocking on the door
+3:03|a householder in the doorway looking doubtful, scratching chin, the stranger waiting
+3:10|the householder with a worried face while a red arrow points from a sneaking stranger back to the householder
+3:16|an old scroll on one side and a muddy village street on the other, a red question mark between them
+3:23|the lonely stranger in the middle with many watching eyes around
+3:29|an empty coin purse, and next to it a blank name tag. Label "NO NAME?"
+3:38|the stranger shivering under a moon and stars, hugging own body, empty stomach
+3:45|three round hens in a small yard at night, the stranger peeking over a fence
+3:51|the stranger tiptoeing near a barn with a grain sack, a red question mark
+3:57|a graph with a red arrow going up beside an empty bowl. Label "THEFT"
+4:04|a big gray balance scale with coins on one side and a large red exclamation mark. Label "12d"
+4:11|an empty wooden gallows frame with a simple rope loop, gray sky, nobody there
+4:19|a laborer with a shovel holding one small gray coin. Label "1d A DAY"
+4:25|a simple number line of little calendars leading from a coin to a red X. Label "12d"
+4:32|twelve stick villagers sitting on two benches as a jury
+4:39|a juror holding a hen and writing a small price on a slate. Label "11d?"
+4:44|kind jurors patting a thin sad neighbor on the shoulder
+4:51|the jurors turning their heads to stare suspiciously at the stranger. Label "STRANGER"
+4:57|the stranger walking away from the hens, waving goodbye to them
+5:04|a kind stick person giving a bread loaf to a thin person, a small red heart, a fishing hook hidden under the bread
+5:10|a giver handing bread, with a small glowing yellow halo above the giver's head
+5:16|a monk at a church gate handing out bread to a line of stick people
+5:21|a rich stick lady in a red dress handing out food from a basket at a house door
+5:28|a simple coffin with flowers, and a basket of bread and coins beside a small group. Label "FUNERAL"
+5:34|stick people with hands together praying, each holding a bread roll
+5:39|a huge table of free bread with a big crowd and a man not looking, shrugging
+5:46|the stranger sprinting toward a church where bells ring. Label "GO!"
+5:53|a small stone house with a red cross, two beds with sick and old stick people. Label "HOSPITAL"
+5:59|a doorkeeper shaking head at the healthy stranger, all beds full behind
+6:04|one bowl of soup beside an empty paycheck crossed out with a red X. Label "NOT A SALARY"
+6:11|one plate of food then an empty plate with a red arrow between them
+6:17|a giver holding one loaf, looking between several hands reaching out
+6:24|an old widow with a cane and a man with a bandaged arm on one side, a strong young stranger on the other, a red question mark
+6:29|a line drawn down the middle separating two groups of stick people. Label "DESERVING?"
+6:36|the stranger flexing two stick arms, a man pointing at them
+6:42|a stick person pointing toward a field. Speech bubble "GO WORK"
+6:51|a worker reaching for coins that float away above the hand
+6:56|the stranger asking a farmer with a straw hat and pitchfork. Speech bubble "PAY?"
+7:04|a farmer pouring a big sack of yellow grain next to only a few tiny coins
+7:10|a worker sitting at a table with a bowl and a big smile
+7:17|three simple icons: a bread loaf, a brown ale mug, a house roof. Label "BREAD ALE ROOF"
+7:24|a household picking one servant from a line, pointing at the one they know
+7:29|a thin family around a small table holding up hands to say no to the stranger at the door
+7:34|the stranger sitting on a fence watching a calendar. Label "WAIT"
+7:42|many stick workers cutting golden wheat with sickles under a big yellow sun. Label "HARVEST"
+7:49|the stranger bending to pick up a few fallen wheat ears in a cut field
+7:55|a sign stuck in a field with a red X. Label "NOT FREE"
+8:02|an old person and a small child gathering wheat while a village leader points approvingly
+8:07|a strong stick person being handed a sickle. Label "REAP!"
+8:14|a thin person picking green peas at the edge of a long narrow field strip and eating them
+8:20|a stick person carrying a bundle of brown firewood across a green common
+8:26|a tall brown wall between the stranger and a happy village group, a red question mark
+8:29|a chicken and a pair of shoes being swapped, crossed out with a red X
+8:35|a stick villager looking through an old record book with a magnifying glass, surprised
+8:41|a long parchment with many small tally marks. Label "DEBTS"
+8:48|three tiny scenes: a grain sack, a sheep, a shovel, each with a small IOU note
+8:55|a historian with glasses sitting beside a tall pile of old scrolls
+9:00|two villagers arguing with angry eyebrows while two others shake hands over a sack
+9:05|a woman villager taking a grain sack now, with an arrow to a calendar. Label "PAY LATER"
+9:12|a big red arrow from a coin crossed out to a calendar marked for autumn. Label "SEPTEMBER"
+9:18|one big handshake glowing yellow, outweighing a gray coin on a scale. Label "TRUST"
+9:25|a woman with an empty purse receiving a sack from smiling neighbors with her family behind her
+9:31|the stranger drawn half faded with dotted lines, neighbors watching with doubt
+9:38|an old gray haired peasant handing a small patch of land to a young couple
+9:43|a clerk writing an agreement at a manor table, the old peasant holding a bowl of soup
+9:49|the old peasant sleeping peacefully under a roof while the young couple bring bread
+9:56|the stranger thinking, a coin crossed out, a hammer circled. Label "WORK"
+10:02|the stranger mending a broken wooden fence, carrying a water bucket nearby
+10:10|the next morning sun, the stranger digging a ditch again with a shovel
+10:16|a small puzzle of simple blocks being stacked one by one, each block with a green check mark
+10:22|the stranger turning from a faded blank face into a smiling figure with a name tag
+10:29|a villager standing beside the stranger with a hand on the shoulder. Speech bubble "I KNOW HIM"
+10:36|a row of doors, most shut, one slightly open with yellow light
+10:43|a big red question mark over an hourglass. Label "MY GUESS"
+10:49|the stranger sleeping under a bare tree at night. Label "WEEKS"
+10:56|a cold blue snowflake, a sick face and a hen with a red exclamation mark
+11:03|a household welcoming the stranger to their table, several calendars behind. Label "YEARS"
+11:10|a modern stick person in a blue shirt looking at the medieval stranger
+11:15|a modern stick person holding a bank card and buying bread from a shopkeeper
+11:21|the medieval stranger looking jealously at the bank card in a thought bubble
+11:27|a landlord holding a paper and a key. Label "REFERENCE"
+11:34|an employer on a telephone and a friend offering a sofa with a blanket
+11:40|friends rushing to help a stick person who tripped and fell
+11:44|a modern stick person sitting at night thinking, empty wallet on a table, red question mark
+11:50|two stick people back to back holding each other up
+11:57|the medieval villagers waving at the viewer, warm yellow sun
+12:03|a circle of many stick people holding hands around one person with a red heart
+12:08|a big red button and a handwritten sign. Labels "SUBSCRIBE" and "WHY WE WORK"
+12:13|the stranger holding a hammer beside a comment speech bubble. Label "YOUR SKILL?"
