@@ -34,6 +34,7 @@ with tempfile.NamedTemporaryFile("w", suffix=".txt") as concat:
          "-vf", "scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos,"
                 "pad=1920:1080:(ow-iw)/2:(oh-ih)/2:white,fps=30,format=yuv420p",
          "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
          "-c:a", "aac", "-b:a", "192k", "-t", str(length),
          "-movflags", "+faststart", output],
         check=True)
