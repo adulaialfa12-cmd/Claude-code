@@ -24,8 +24,19 @@ Angle: follow one ordinary sailor's money, to see whether piracy really paid.
 - Cape Coast trial: https://www.ebsco.com/research-starters/biography/bartholomew-roberts/
 - Roberts quote: A General History of the Pyrates (1724), https://www.gutenberg.org/ebooks/40580
 
-## Check before publishing
-These lines rest on background knowledge, not on a search result from this session:
-the War of the Spanish Succession layoffs; Exquemelin on fast spending; wreck found in 1984;
-Roberts captured from a slave ship in 1719; merchant captains earning several times a seaman;
-the 1,000 pound target being in Roberts' articles is confirmed, but its link to Every is our interpretation.
+## Second check (search summaries only)
+Supported:
+- Post-war naval layoffs and wage cuts: https://historynet.com/quelling-pirate-revolt/ , https://goldenageofpiracy.org/history/post-spanish-succession-period
+- Exquemelin on spending thousands of pieces of eight in a night: https://dev.gutenberg.org/cache/epub/26690/pg26690-images.html
+- Wreck found 1984, two survivors, six hanged in Boston: https://en.wikipedia.org/wiki/Whydah_Gally
+- Crew of 180 comes from one survivor's testimony (Hoof); most sources say about 146 were aboard. The script says "reportedly".
+- Roberts taken from a slave ship in 1719, elected after about six weeks: https://en.wikipedia.org/wiki/Bartholomew_Roberts
+- Cape Coast: 52 hanged; a Cambridge source says 77 Africans were sold (script: "around seventy", "by one count"): https://www.cambridge.org/core/books/suppressing-piracy-in-the-early-eighteenth-century/slave-trading-lobby-and-piracy-in-west-africa/EE59533724DA48D0B6A00809FCB14E12
+- 42 diamonds: https://goldenageofpiracy.org/history/pirate-round/capture-of-the-nossa-senhora-do-cabo
+
+Not confirmed:
+- "On a merchant ship, the captain could earn several times what his sailors did." No early 18th century merchant figure found.
+  A 1774 Ipswich figure is under twice: https://www.cnrs-scrn.org/northern_mariner/vol17/tnm_17_1_1-15.pdf
+
+Interpretation, not fact:
+- Linking the 1,000 pound clause in Roberts' articles to Every's haul (the script says "seem to").
