@@ -1,0 +1,2082 @@
+[
+ {
+  "n": 1,
+  "time": "0:00",
+  "file": "001_0m00s.png",
+  "scene": "a happy stick man holding a paycheck, a calendar on the wall, handwritten \"1900\"",
+  "request": {
+   "index": 1,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a happy stick man holding a paycheck, a calendar on the wall, handwritten \"1900\""
+   }
+  }
+ },
+ {
+  "n": 2,
+  "time": "0:06",
+  "file": "002_0m06s.png",
+  "scene": "a small government building with a flag, a coin with a big red X between a stick man and the building, a calendar page \"APRIL\" crossed out",
+  "request": {
+   "index": 2,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a small government building with a flag, a coin with a big red X between a stick man and the building, a calendar page \"APRIL\" crossed out"
+   }
+  }
+ },
+ {
+  "n": 3,
+  "time": "0:14",
+  "file": "003_0m14s.png",
+  "scene": "a hand giving a full stack of green money straight to a stick man, nothing taken, big smile",
+  "request": {
+   "index": 3,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a hand giving a full stack of green money straight to a stick man, nothing taken, big smile"
+   }
+  }
+ },
+ {
+  "n": 4,
+  "time": "0:21",
+  "file": "004_0m21s.png",
+  "scene": "a simple courthouse, a lighthouse, and a mailbox with envelopes in a row",
+  "request": {
+   "index": 4,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple courthouse, a lighthouse, and a mailbox with envelopes in a row"
+   }
+  }
+ },
+ {
+  "n": 5,
+  "time": "0:28",
+  "file": "005_0m28s.png",
+  "scene": "a stick man scratching his head under a big red question mark, a bill paper with dotted outline as if invisible",
+  "request": {
+   "index": 5,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man scratching his head under a big red question mark, a bill paper with dotted outline as if invisible"
+   }
+  }
+ },
+ {
+  "n": 6,
+  "time": "0:34",
+  "file": "006_0m34s.png",
+  "scene": "four things in a row: a whiskey bottle, a shirt, a cow, a shovel, each with a small coin above it",
+  "request": {
+   "index": 6,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: four things in a row: a whiskey bottle, a shirt, a cow, a shovel, each with a small coin above it"
+   }
+  }
+ },
+ {
+  "n": 7,
+  "time": "0:41",
+  "file": "007_0m41s.png",
+  "scene": "a box labeled \"INCOME TAX\" on a winding red arrow path that goes down, hits a wall, and comes back",
+  "request": {
+   "index": 7,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a box labeled \"INCOME TAX\" on a winding red arrow path that goes down, hits a wall, and comes back"
+   }
+  }
+ },
+ {
+  "n": 8,
+  "time": "0:48",
+  "file": "008_0m48s.png",
+  "scene": "a stick man looking closely at his paycheck with wide circle eyes and a magnifying glass",
+  "request": {
+   "index": 8,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man looking closely at his paycheck with wide circle eyes and a magnifying glass"
+   }
+  }
+ },
+ {
+  "n": 9,
+  "time": "0:53",
+  "file": "009_0m53s.png",
+  "scene": "a tiny government building next to a huge rectangle labeled \"ECONOMY\"",
+  "request": {
+   "index": 9,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny government building next to a huge rectangle labeled \"ECONOMY\""
+   }
+  }
+ },
+ {
+  "n": 10,
+  "time": "0:59",
+  "file": "010_0m59s.png",
+  "scene": "two pies labeled 1900: 3% and TODAY: 23% (remade)",
+  "request": {
+   "index": 10,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two pies labeled 1900: 3% and TODAY: 23%"
+   }
+  }
+ },
+ {
+  "n": 11,
+  "time": "1:06",
+  "file": "011_1m06s.png",
+  "scene": "an old person card, a medical cross, and a highway road, each crossed out with red X",
+  "request": {
+   "index": 11,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an old person card, a medical cross, and a highway road, each crossed out with red X"
+   }
+  }
+ },
+ {
+  "n": 12,
+  "time": "1:12",
+  "file": "012_1m12s.png",
+  "scene": "a tiny toy soldier stick figure next to a large post office with a mailman stick figure",
+  "request": {
+   "index": 12,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny toy soldier stick figure next to a large post office with a mailman stick figure"
+   }
+  }
+ },
+ {
+  "n": 13,
+  "time": "1:18",
+  "file": "013_1m18s.png",
+  "scene": "a sick stick man in bed handing coins to a stick doctor with a bag",
+  "request": {
+   "index": 13,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a sick stick man in bed handing coins to a stick doctor with a bag"
+   }
+  }
+ },
+ {
+  "n": 14,
+  "time": "1:24",
+  "file": "014_1m24s.png",
+  "scene": "an old stick man with a cane walking to a plain gray house with a sign \"POORHOUSE\"",
+  "request": {
+   "index": 14,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an old stick man with a cane walking to a plain gray house with a sign \"POORHOUSE\""
+   }
+  }
+ },
+ {
+  "n": 15,
+  "time": "1:30",
+  "file": "015_1m30s.png",
+  "scene": "a small government building next to a big green field with a \"FOR SALE\" sign",
+  "request": {
+   "index": 15,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a small government building next to a big green field with a \"FOR SALE\" sign"
+   }
+  }
+ },
+ {
+  "n": 16,
+  "time": "1:35",
+  "file": "016_1m35s.png",
+  "scene": "a simple map of land with a label \"NATIVE LANDS\", a fence being drawn across it with a red arrow, serious mood, no people",
+  "request": {
+   "index": 16,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple map of land with a label \"NATIVE LANDS\", a fence being drawn across it with a red arrow, serious mood, no people"
+   }
+  }
+ },
+ {
+  "n": 17,
+  "time": "1:42",
+  "file": "017_1m42s.png",
+  "scene": "a sad empty money bag next to a field with a \"SOLD OUT\" sign",
+  "request": {
+   "index": 17,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a sad empty money bag next to a field with a \"SOLD OUT\" sign"
+   }
+  }
+ },
+ {
+  "n": 18,
+  "time": "1:48",
+  "file": "018_1m48s.png",
+  "scene": "a big brown wooden barrel labeled \"WHISKEY\" with a red arrow pointing at it",
+  "request": {
+   "index": 18,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a big brown wooden barrel labeled \"WHISKEY\" with a red arrow pointing at it"
+   }
+  }
+ },
+ {
+  "n": 19,
+  "time": "1:56",
+  "file": "019_1m56s.png",
+  "scene": "a worried stick man in an old hat holding a long paper labeled \"DEBT\", handwritten \"1791\"",
+  "request": {
+   "index": 19,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a worried stick man in an old hat holding a long paper labeled \"DEBT\", handwritten \"1791\""
+   }
+  }
+ },
+ {
+  "n": 20,
+  "time": "2:02",
+  "file": "020_2m02s.png",
+  "scene": "a stick man with an old ponytail labeled \"HAMILTON\" holding a sign \"TAX\" over a whiskey bottle",
+  "request": {
+   "index": 20,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man with an old ponytail labeled \"HAMILTON\" holding a sign \"TAX\" over a whiskey bottle"
+   }
+  }
+ },
+ {
+  "n": 21,
+  "time": "2:09",
+  "file": "021_2m09s.png",
+  "scene": "brown triangle mountains with a red arrow going over them to a tiny farm, label \"PENNSYLVANIA\"",
+  "request": {
+   "index": 21,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: brown triangle mountains with a red arrow going over them to a tiny farm, label \"PENNSYLVANIA\""
+   }
+  }
+ },
+ {
+  "n": 22,
+  "time": "2:15",
+  "file": "022_2m15s.png",
+  "scene": "a stick farmer straining to drag huge grain sacks along a bumpy path",
+  "request": {
+   "index": 22,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick farmer straining to drag huge grain sacks along a bumpy path"
+   }
+  }
+ },
+ {
+  "n": 23,
+  "time": "2:22",
+  "file": "023_2m22s.png",
+  "scene": "a big pile of grain sacks, a red arrow, and one small whiskey jug",
+  "request": {
+   "index": 23,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a big pile of grain sacks, a red arrow, and one small whiskey jug"
+   }
+  }
+ },
+ {
+  "n": 24,
+  "time": "2:28",
+  "file": "024_2m28s.png",
+  "scene": "two stick farmers trading, one gives a whiskey jug, one gives a chicken",
+  "request": {
+   "index": 24,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two stick farmers trading, one gives a whiskey jug, one gives a chicken"
+   }
+  }
+ },
+ {
+  "n": 25,
+  "time": "2:33",
+  "file": "025_2m33s.png",
+  "scene": "a whiskey jug with a price tag \"TAX\", an empty pocket turned inside out",
+  "request": {
+   "index": 25,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a whiskey jug with a price tag \"TAX\", an empty pocket turned inside out"
+   }
+  }
+ },
+ {
+  "n": 26,
+  "time": "2:40",
+  "file": "026_2m40s.png",
+  "scene": "a stick farmer walking a very long dotted road to a faraway courthouse, sign \"300 MILES\"",
+  "request": {
+   "index": 26,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick farmer walking a very long dotted road to a faraway courthouse, sign \"300 MILES\""
+   }
+  }
+ },
+ {
+  "n": 27,
+  "time": "2:47",
+  "file": "027_2m47s.png",
+  "scene": "angry stick farmers chasing a scared stick tax collector, a bucket and floating feathers",
+  "request": {
+   "index": 27,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: angry stick farmers chasing a scared stick tax collector, a bucket and floating feathers"
+   }
+  }
+ },
+ {
+  "n": 28,
+  "time": "2:54",
+  "file": "028_2m54s.png",
+  "scene": "a stick general on a horse labeled \"WASHINGTON\" leading a line of many tiny stick soldiers, label \"1794\"",
+  "request": {
+   "index": 28,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick general on a horse labeled \"WASHINGTON\" leading a line of many tiny stick soldiers, label \"1794\""
+   }
+  }
+ },
+ {
+  "n": 29,
+  "time": "3:00",
+  "file": "029_3m00s.png",
+  "scene": "a government building flexing two stick arms with muscles, label \"TAX\"",
+  "request": {
+   "index": 29,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a government building flexing two stick arms with muscles, label \"TAX\""
+   }
+  }
+ },
+ {
+  "n": 30,
+  "time": "3:07",
+  "file": "030_3m07s.png",
+  "scene": "Jefferson holding a WHISKEY TAX paper with a red X, 1801 (remade)",
+  "request": {
+   "index": 30,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: Jefferson holding a WHISKEY TAX paper with a red X, 1801"
+   }
+  }
+ },
+ {
+  "n": 31,
+  "time": "3:14",
+  "file": "031_3m14s.png",
+  "scene": "a government stick official hiding behind a box, secretly holding out a hand for coins",
+  "request": {
+   "index": 31,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a government stick official hiding behind a box, secretly holding out a hand for coins"
+   }
+  }
+ },
+ {
+  "n": 32,
+  "time": "3:20",
+  "file": "032_3m20s.png",
+  "scene": "a simple ship with crates arriving at a dock, big handwritten \"TARIFF\"",
+  "request": {
+   "index": 32,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple ship with crates arriving at a dock, big handwritten \"TARIFF\""
+   }
+  }
+ },
+ {
+  "n": 33,
+  "time": "3:27",
+  "file": "033_3m27s.png",
+  "scene": "a stick merchant at a port handing coins to a stick officer next to crates",
+  "request": {
+   "index": 33,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick merchant at a port handing coins to a stick officer next to crates"
+   }
+  }
+ },
+ {
+  "n": 34,
+  "time": "3:32",
+  "file": "034_3m32s.png",
+  "scene": "a price tag that gets bigger three times in a row with red arrows",
+  "request": {
+   "index": 34,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a price tag that gets bigger three times in a row with red arrows"
+   }
+  }
+ },
+ {
+  "n": 35,
+  "time": "3:38",
+  "file": "035_3m38s.png",
+  "scene": "a shirt cut open showing a hidden coin inside, finger on lips",
+  "request": {
+   "index": 35,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a shirt cut open showing a hidden coin inside, finger on lips"
+   }
+  }
+ },
+ {
+  "n": 36,
+  "time": "3:46",
+  "file": "036_3m46s.png",
+  "scene": "a pie circle almost completely colored blue, labeled \"90% TARIFFS\"",
+  "request": {
+   "index": 36,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a pie circle almost completely colored blue, labeled \"90% TARIFFS\""
+   }
+  }
+ },
+ {
+  "n": 37,
+  "time": "3:51",
+  "file": "037_3m51s.png",
+  "scene": "a factory with smoke next to a tall brick wall blocking a foreign ship",
+  "request": {
+   "index": 37,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a factory with smoke next to a tall brick wall blocking a foreign ship"
+   }
+  }
+ },
+ {
+  "n": 38,
+  "time": "3:58",
+  "file": "038_3m58s.png",
+  "scene": "two stick men arguing with open mouths across a table, many year marks behind them",
+  "request": {
+   "index": 38,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two stick men arguing with open mouths across a table, many year marks behind them"
+   }
+  }
+ },
+ {
+  "n": 39,
+  "time": "4:04",
+  "file": "039_4m04s.png",
+  "scene": "a factory owner with top hat holding a sign \"HIGH\" with an up arrow",
+  "request": {
+   "index": 39,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a factory owner with top hat holding a sign \"HIGH\" with an up arrow"
+   }
+  }
+ },
+ {
+  "n": 40,
+  "time": "4:10",
+  "file": "040_4m10s.png",
+  "scene": "a stick farmer with pitchfork holding a sign \"LOW\" with a down arrow",
+  "request": {
+   "index": 40,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick farmer with pitchfork holding a sign \"LOW\" with a down arrow"
+   }
+  }
+ },
+ {
+  "n": 41,
+  "time": "4:17",
+  "file": "041_4m17s.png",
+  "scene": "a big arrow going up to \"50%\", a paper labeled \"McKINLEY TARIFF\", label \"1890\"",
+  "request": {
+   "index": 41,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a big arrow going up to \"50%\", a paper labeled \"McKINLEY TARIFF\", label \"1890\""
+   }
+  }
+ },
+ {
+  "n": 42,
+  "time": "4:23",
+  "file": "042_4m23s.png",
+  "scene": "a gray tin can with a huge price tag and a red arrow pointing up",
+  "request": {
+   "index": 42,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a gray tin can with a huge price tag and a red arrow pointing up"
+   }
+  }
+ },
+ {
+  "n": 43,
+  "time": "4:30",
+  "file": "043_4m30s.png",
+  "scene": "two stick men on opposite sides of a tin can, one frowning with a loaf of bread, one smiling with a factory",
+  "request": {
+   "index": 43,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two stick men on opposite sides of a tin can, one frowning with a loaf of bread, one smiling with a factory"
+   }
+  }
+ },
+ {
+  "n": 44,
+  "time": "4:35",
+  "file": "044_4m35s.png",
+  "scene": "a ballot box and stick voters, a sad politician falling off a chair",
+  "request": {
+   "index": 44,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a ballot box and stick voters, a sad politician falling off a chair"
+   }
+  }
+ },
+ {
+  "n": 45,
+  "time": "4:43",
+  "file": "045_4m43s.png",
+  "scene": "a stick economist with glasses looking at a tiny factory growing like a plant, label \"10 YEARS SOONER\"",
+  "request": {
+   "index": 45,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick economist with glasses looking at a tiny factory growing like a plant, label \"10 YEARS SOONER\""
+   }
+  }
+ },
+ {
+  "n": 46,
+  "time": "4:48",
+  "file": "046_4m48s.png",
+  "scene": "a balance scale with a small factory on one side and a heavy pile of coins on the other side, heavy side down",
+  "request": {
+   "index": 46,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a balance scale with a small factory on one side and a heavy pile of coins on the other side, heavy side down"
+   }
+  }
+ },
+ {
+  "n": 47,
+  "time": "4:55",
+  "file": "047_4m55s.png",
+  "scene": "a rich stick man with a small stack of shopping next to a giant money pile, a poor stick man with a similar stack and no money left",
+  "request": {
+   "index": 47,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a rich stick man with a small stack of shopping next to a giant money pile, a poor stick man with a similar stack and no money left"
+   }
+  }
+ },
+ {
+  "n": 48,
+  "time": "5:01",
+  "file": "048_5m01s.png",
+  "scene": "a big mouth biting a large chunk out of a small coin pile of a poor stick man",
+  "request": {
+   "index": 48,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a big mouth biting a large chunk out of a small coin pile of a poor stick man"
+   }
+  }
+ },
+ {
+  "n": 49,
+  "time": "5:07",
+  "file": "049_5m07s.png",
+  "scene": "a stick man tapping his head with a sticky note that says \"REMEMBER\"",
+  "request": {
+   "index": 49,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man tapping his head with a sticky note that says \"REMEMBER\""
+   }
+  }
+ },
+ {
+  "n": 50,
+  "time": "5:14",
+  "file": "050_5m14s.png",
+  "scene": "a stick tax man with a clipboard knocking on the door of a little house",
+  "request": {
+   "index": 50,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick tax man with a clipboard knocking on the door of a little house"
+   }
+  }
+ },
+ {
+  "n": 51,
+  "time": "5:21",
+  "file": "051_5m21s.png",
+  "scene": "a small house with a big tag \"PROPERTY TAX\"",
+  "request": {
+   "index": 51,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a small house with a big tag \"PROPERTY TAX\""
+   }
+  }
+ },
+ {
+  "n": 52,
+  "time": "5:27",
+  "file": "052_5m27s.png",
+  "scene": "a house and land surrounded by arrows pointing to many small household objects",
+  "request": {
+   "index": 52,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a house and land surrounded by arrows pointing to many small household objects"
+   }
+  }
+ },
+ {
+  "n": 53,
+  "time": "5:34",
+  "file": "053_5m34s.png",
+  "scene": "a row of a horse, a cow, a wagon, a chair, and a pocket watch, each with a price tag",
+  "request": {
+   "index": 53,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a row of a horse, a cow, a wagon, a chair, and a pocket watch, each with a price tag"
+   }
+  }
+ },
+ {
+  "n": 54,
+  "time": "5:41",
+  "file": "054_5m41s.png",
+  "scene": "a stick neighbor with clipboard peering over a fence writing down a value",
+  "request": {
+   "index": 54,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick neighbor with clipboard peering over a fence writing down a value"
+   }
+  }
+ },
+ {
+  "n": 55,
+  "time": "5:47",
+  "file": "055_5m47s.png",
+  "scene": "a huge red barn with a small stick man trying and failing to hide it behind a tiny bush",
+  "request": {
+   "index": 55,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a huge red barn with a small stick man trying and failing to hide it behind a tiny bush"
+   }
+  }
+ },
+ {
+  "n": 56,
+  "time": "5:54",
+  "file": "056_5m54s.png",
+  "scene": "a gold watch slipping into an open drawer, a stick man whistling innocently",
+  "request": {
+   "index": 56,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a gold watch slipping into an open drawer, a stick man whistling innocently"
+   }
+  }
+ },
+ {
+  "n": 57,
+  "time": "5:59",
+  "file": "057_5m59s.png",
+  "scene": "a stick assessor covering his eyes with one hand, a \"VOTE FOR ME\" badge",
+  "request": {
+   "index": 57,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick assessor covering his eyes with one hand, a \"VOTE FOR ME\" badge"
+   }
+  }
+ },
+ {
+  "n": 58,
+  "time": "6:04",
+  "file": "058_6m04s.png",
+  "scene": "a sweating farmer in an open field paying a big coin pile while a man with hidden papers sneaks away",
+  "request": {
+   "index": 58,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a sweating farmer in an open field paying a big coin pile while a man with hidden papers sneaks away"
+   }
+  }
+ },
+ {
+  "n": 59,
+  "time": "6:09",
+  "file": "059_6m09s.png",
+  "scene": "an old ledger book with blank ruled lines and a column headed \"PROPERTY\", next to a broken gray chain, solemn, no people, no jokes",
+  "request": {
+   "index": 59,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an old ledger book with blank ruled lines and a column headed \"PROPERTY\", next to a broken gray chain, solemn, no people, no jokes"
+   }
+  }
+ },
+ {
+  "n": 60,
+  "time": "6:17",
+  "file": "060_6m17s.png",
+  "scene": "a row of stick men, each dropping one identical coin in a box labeled \"POLL TAX\"",
+  "request": {
+   "index": 60,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a row of stick men, each dropping one identical coin in a box labeled \"POLL TAX\""
+   }
+  }
+ },
+ {
+  "n": 61,
+  "time": "6:24",
+  "file": "061_6m24s.png",
+  "scene": "same single coin shown under a rich man with top hat and under a poor man with patched clothes, equals sign between",
+  "request": {
+   "index": 61,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: same single coin shown under a rich man with top hat and under a poor man with patched clothes, equals sign between"
+   }
+  }
+ },
+ {
+  "n": 62,
+  "time": "6:30",
+  "file": "062_6m30s.png",
+  "scene": "a voting booth blocked by a red barrier and a coin sign, stick people waiting sadly, serious mood",
+  "request": {
+   "index": 62,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a voting booth blocked by a red barrier and a coin sign, stick people waiting sadly, serious mood"
+   }
+  }
+ },
+ {
+  "n": 63,
+  "time": "6:36",
+  "file": "063_6m36s.png",
+  "scene": "a stick man bending with a heavy rock on his back, label \"ROAD TAX\"",
+  "request": {
+   "index": 63,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man bending with a heavy rock on his back, label \"ROAD TAX\""
+   }
+  }
+ },
+ {
+  "n": 64,
+  "time": "6:43",
+  "file": "064_6m43s.png",
+  "scene": "a group of stick men with shovels and a horse pulling a plow on a dirt road",
+  "request": {
+   "index": 64,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a group of stick men with shovels and a horse pulling a plow on a dirt road"
+   }
+  }
+ },
+ {
+  "n": 65,
+  "time": "6:49",
+  "file": "065_6m49s.png",
+  "scene": "a road being repaired, a calendar showing a few days circled, a coin labeled \"62.5\u00a2\"",
+  "request": {
+   "index": 65,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a road being repaired, a calendar showing a few days circled, a coin labeled \"62.5\u00a2\""
+   }
+  }
+ },
+ {
+  "n": 66,
+  "time": "6:56",
+  "file": "066_6m56s.png",
+  "scene": "a calendar with ten boxes ticked, the word \"OR\", a bill labeled \"$5\", label \"ALABAMA\"",
+  "request": {
+   "index": 66,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a calendar with ten boxes ticked, the word \"OR\", a bill labeled \"$5\", label \"ALABAMA\""
+   }
+  }
+ },
+ {
+  "n": 67,
+  "time": "7:04",
+  "file": "067_7m04s.png",
+  "scene": "a very simple map outline of the United States half colored orange, label \"1900s\"",
+  "request": {
+   "index": 67,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a very simple map outline of the United States half colored orange, label \"1900s\""
+   }
+  }
+ },
+ {
+  "n": 68,
+  "time": "7:10",
+  "file": "068_7m10s.png",
+  "scene": "a muddy brown road, a shovel stuck in it, three stick neighbors smiling",
+  "request": {
+   "index": 68,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a muddy brown road, a shovel stuck in it, three stick neighbors smiling"
+   }
+  }
+ },
+ {
+  "n": 69,
+  "time": "7:15",
+  "file": "069_7m15s.png",
+  "scene": "an empty table with no tax form, a stick man with a thought bubble full of question marks",
+  "request": {
+   "index": 69,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an empty table with no tax form, a stick man with a thought bubble full of question marks"
+   }
+  }
+ },
+ {
+  "n": 70,
+  "time": "7:21",
+  "file": "070_7m21s.png",
+  "scene": "a stick man imagining a mountain of coins in a dream cloud, red question mark",
+  "request": {
+   "index": 70,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man imagining a mountain of coins in a dream cloud, red question mark"
+   }
+  }
+ },
+ {
+  "n": 71,
+  "time": "7:28",
+  "file": "071_7m28s.png",
+  "scene": "a stick clerk with a big survey paper visiting a family, label \"1901\"",
+  "request": {
+   "index": 71,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick clerk with a big survey paper visiting a family, label \"1901\""
+   }
+  }
+ },
+ {
+  "n": 72,
+  "time": "7:32",
+  "file": "072_7m32s.png",
+  "scene": "a stick family of four holding a sign \"$769 A YEAR\"",
+  "request": {
+   "index": 72,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick family of four holding a sign \"$769 A YEAR\""
+   }
+  }
+ },
+ {
+  "n": 73,
+  "time": "7:40",
+  "file": "073_7m40s.png",
+  "scene": "two pies labeled 1901: 40%+ and 2000s: 13% (remade)",
+  "request": {
+   "index": 73,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two pies labeled 1901: 40%+ and 2000s: 13%"
+   }
+  }
+ },
+ {
+  "n": 74,
+  "time": "7:48",
+  "file": "074_7m48s.png",
+  "scene": "a house labeled \"25%\" and a shirt labeled \"14%\"",
+  "request": {
+   "index": 74,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a house labeled \"25%\" and a shirt labeled \"14%\""
+   }
+  }
+ },
+ {
+  "n": 75,
+  "time": "7:55",
+  "file": "075_7m55s.png",
+  "scene": "five coins, four of them crossed into food, house and shirt, one coin left alone",
+  "request": {
+   "index": 75,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: five coins, four of them crossed into food, house and shirt, one coin left alone"
+   }
+  }
+ },
+ {
+  "n": 76,
+  "time": "8:02",
+  "file": "076_8m02s.png",
+  "scene": "a tiny garden with vegetables and two chickens next to a house",
+  "request": {
+   "index": 76,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny garden with vegetables and two chickens next to a house"
+   }
+  }
+ },
+ {
+  "n": 77,
+  "time": "8:06",
+  "file": "077_8m06s.png",
+  "scene": "a stick woman sewing a patched shirt, a lodger with a suitcase at the door, a child carrying a small basket to work",
+  "request": {
+   "index": 77,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick woman sewing a patched shirt, a lodger with a suitcase at the door, a child carrying a small basket to work"
+   }
+  }
+ },
+ {
+  "n": 78,
+  "time": "8:13",
+  "file": "078_8m13s.png",
+  "scene": "a stick man with empty pockets shrugging, a rich man label with red X",
+  "request": {
+   "index": 78,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man with empty pockets shrugging, a rich man label with red X"
+   }
+  }
+ },
+ {
+  "n": 79,
+  "time": "8:18",
+  "file": "079_8m18s.png",
+  "scene": "a shirt and a beer mug, each with a little coin peeking out",
+  "request": {
+   "index": 79,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a shirt and a beer mug, each with a little coin peeking out"
+   }
+  }
+ },
+ {
+  "n": 80,
+  "time": "8:25",
+  "file": "080_8m25s.png",
+  "scene": "a stick worker paying a coin at a shop counter, coin after coin",
+  "request": {
+   "index": 80,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick worker paying a coin at a shop counter, coin after coin"
+   }
+  }
+ },
+ {
+  "n": 81,
+  "time": "8:30",
+  "file": "081_8m30s.png",
+  "scene": "a giant millionaire with top hat beside a huge money bag, balance with tiny worker, red question mark",
+  "request": {
+   "index": 81,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a giant millionaire with top hat beside a huge money bag, balance with tiny worker, red question mark"
+   }
+  }
+ },
+ {
+  "n": 82,
+  "time": "8:36",
+  "file": "082_8m36s.png",
+  "scene": "two simple cannons and crossed flags, a very long bill unrolling, label \"1861\"",
+  "request": {
+   "index": 82,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two simple cannons and crossed flags, a very long bill unrolling, label \"1861\""
+   }
+  }
+ },
+ {
+  "n": 83,
+  "time": "8:44",
+  "file": "083_8m44s.png",
+  "scene": "a light bulb over a government building, arrow to a wallet labeled \"INCOME\"",
+  "request": {
+   "index": 83,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a light bulb over a government building, arrow to a wallet labeled \"INCOME\""
+   }
+  }
+ },
+ {
+  "n": 84,
+  "time": "8:51",
+  "file": "084_8m51s.png",
+  "scene": "a stick official with a badge \"COMMISSIONER\" holding a coin bag",
+  "request": {
+   "index": 84,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick official with a badge \"COMMISSIONER\" holding a coin bag"
+   }
+  }
+ },
+ {
+  "n": 85,
+  "time": "8:57",
+  "file": "085_8m57s.png",
+  "scene": "a simple chart with two steps: \"OVER $600: 3%\" and \"OVER $10,000: 5%\"",
+  "request": {
+   "index": 85,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple chart with two steps: \"OVER $600: 3%\" and \"OVER $10,000: 5%\""
+   }
+  }
+ },
+ {
+  "n": 86,
+  "time": "9:05",
+  "file": "086_9m05s.png",
+  "scene": "a stick worker with a small wage envelope smiling, a sign \"NO TAX\"",
+  "request": {
+   "index": 86,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick worker with a small wage envelope smiling, a sign \"NO TAX\""
+   }
+  }
+ },
+ {
+  "n": 87,
+  "time": "9:12",
+  "file": "087_9m12s.png",
+  "scene": "many boxes and goods each stamped \"TAX\"",
+  "request": {
+   "index": 87,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: many boxes and goods each stamped \"TAX\""
+   }
+  }
+ },
+ {
+  "n": 88,
+  "time": "9:17",
+  "file": "088_9m17s.png",
+  "scene": "cannons resting with a white flag, a paper \"INCOME TAX\" thrown into a trash can, label \"1872\"",
+  "request": {
+   "index": 88,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: cannons resting with a white flag, a paper \"INCOME TAX\" thrown into a trash can, label \"1872\""
+   }
+  }
+ },
+ {
+  "n": 89,
+  "time": "9:25",
+  "file": "089_9m25s.png",
+  "scene": "a closed toolbox labeled \"WAR TOOL\" put on a shelf",
+  "request": {
+   "index": 89,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a closed toolbox labeled \"WAR TOOL\" put on a shelf"
+   }
+  }
+ },
+ {
+  "n": 90,
+  "time": "9:32",
+  "file": "090_9m32s.png",
+  "scene": "huge factories and a rich man on a giant money pile next to a tired farmer and worker",
+  "request": {
+   "index": 90,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: huge factories and a rich man on a giant money pile next to a tired farmer and worker"
+   }
+  }
+ },
+ {
+  "n": 91,
+  "time": "9:38",
+  "file": "091_9m38s.png",
+  "scene": "a stick farmer carrying a giant heavy box labeled \"TARIFF\" on his back",
+  "request": {
+   "index": 91,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick farmer carrying a giant heavy box labeled \"TARIFF\" on his back"
+   }
+  }
+ },
+ {
+  "n": 92,
+  "time": "9:47",
+  "file": "092_9m47s.png",
+  "scene": "a paper \"INCOME TAX 2%\" with \"OVER $4,000\", label \"1894\"",
+  "request": {
+   "index": 92,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a paper \"INCOME TAX 2%\" with \"OVER $4,000\", label \"1894\""
+   }
+  }
+ },
+ {
+  "n": 93,
+  "time": "9:55",
+  "file": "093_9m55s.png",
+  "scene": "nine stick judges in black robes, a big gavel smashing the tax paper, label \"1895\"",
+  "request": {
+   "index": 93,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: nine stick judges in black robes, a big gavel smashing the tax paper, label \"1895\""
+   }
+  }
+ },
+ {
+  "n": 94,
+  "time": "10:01",
+  "file": "094_10m01s.png",
+  "scene": "a simple map split into states with equal coin piles by population, confused stick man",
+  "request": {
+   "index": 94,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple map split into states with equal coin piles by population, confused stick man"
+   }
+  }
+ },
+ {
+  "n": 95,
+  "time": "10:06",
+  "file": "095_10m06s.png",
+  "scene": "a giant tangled knot labeled \"IMPOSSIBLE\" in front of a stick man",
+  "request": {
+   "index": 95,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a giant tangled knot labeled \"IMPOSSIBLE\" in front of a stick man"
+   }
+  }
+ },
+ {
+  "n": 96,
+  "time": "10:12",
+  "file": "096_10m12s.png",
+  "scene": "a stick man looking at a huge scroll labeled \"CONSTITUTION\" holding a pencil",
+  "request": {
+   "index": 96,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man looking at a huge scroll labeled \"CONSTITUTION\" holding a pencil"
+   }
+  }
+ },
+ {
+  "n": 97,
+  "time": "10:19",
+  "file": "097_10m19s.png",
+  "scene": "a scroll with a new line \"16th AMENDMENT\", stick people cheering, label \"1913\"",
+  "request": {
+   "index": 97,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a scroll with a new line \"16th AMENDMENT\", stick people cheering, label \"1913\""
+   }
+  }
+ },
+ {
+  "n": 98,
+  "time": "10:24",
+  "file": "098_10m24s.png",
+  "scene": "a stick woman and man holding signs \"NO ALCOHOL\"",
+  "request": {
+   "index": 98,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick woman and man holding signs \"NO ALCOHOL\""
+   }
+  }
+ },
+ {
+  "n": 99,
+  "time": "10:30",
+  "file": "099_10m30s.png",
+  "scene": "a whiskey bottle coming back through a door with a small coin bag",
+  "request": {
+   "index": 99,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a whiskey bottle coming back through a door with a small coin bag"
+   }
+  }
+ },
+ {
+  "n": 100,
+  "time": "10:37",
+  "file": "100_10m37s.png",
+  "scene": "a pie circle with about one third colored brown, label \"LIQUOR\"",
+  "request": {
+   "index": 100,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a pie circle with about one third colored brown, label \"LIQUOR\""
+   }
+  }
+ },
+ {
+  "n": 101,
+  "time": "10:44",
+  "file": "101_10m44s.png",
+  "scene": "a worried government building with an empty pocket and a red question mark",
+  "request": {
+   "index": 101,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a worried government building with an empty pocket and a red question mark"
+   }
+  }
+ },
+ {
+  "n": 102,
+  "time": "10:50",
+  "file": "102_10m50s.png",
+  "scene": "an income tax paper handing a key to a broken bottle with a \"BANNED\" sign, label \"1919\"",
+  "request": {
+   "index": 102,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an income tax paper handing a key to a broken bottle with a \"BANNED\" sign, label \"1919\""
+   }
+  }
+ },
+ {
+  "n": 103,
+  "time": "10:55",
+  "file": "103_10m55s.png",
+  "scene": "two stick historians with glasses debating, a chicken and egg drawing between them",
+  "request": {
+   "index": 103,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: two stick historians with glasses debating, a chicken and egg drawing between them"
+   }
+  }
+ },
+ {
+  "n": 104,
+  "time": "11:02",
+  "file": "104_11m02s.png",
+  "scene": "a tiny cute coin labeled \"1%\" held gently by a stick man",
+  "request": {
+   "index": 104,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny cute coin labeled \"1%\" held gently by a stick man"
+   }
+  }
+ },
+ {
+  "n": 105,
+  "time": "11:09",
+  "file": "105_11m09s.png",
+  "scene": "a stick family with small money bag under a high bar labeled \"$3,000\"",
+  "request": {
+   "index": 105,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick family with small money bag under a high bar labeled \"$3,000\""
+   }
+  }
+ },
+ {
+  "n": 106,
+  "time": "11:16",
+  "file": "106_11m16s.png",
+  "scene": "ladder to a $500,000 bag with a large 7% (remade)",
+  "request": {
+   "index": 106,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: ladder to a $500,000 bag with a large 7%"
+   }
+  }
+ },
+ {
+  "n": 107,
+  "time": "11:23",
+  "file": "107_11m23s.png",
+  "scene": "a crowd of many stick people, only two holding tax papers, then a paycheck with a red question mark",
+  "request": {
+   "index": 107,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a crowd of many stick people, only two holding tax papers, then a paycheck with a red question mark"
+   }
+  }
+ },
+ {
+  "n": 108,
+  "time": "11:30",
+  "file": "108_11m30s.png",
+  "scene": "simple airplane and tank, a small group of stick people, label \"1939: 4 MILLION\"",
+  "request": {
+   "index": 108,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: simple airplane and tank, a small group of stick people, label \"1939: 4 MILLION\""
+   }
+  }
+ },
+ {
+  "n": 109,
+  "time": "11:37",
+  "file": "109_11m37s.png",
+  "scene": "a lowered bar with a big crowd of stick people stepping over, label \"1945: 40+ MILLION\"",
+  "request": {
+   "index": 109,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a lowered bar with a big crowd of stick people stepping over, label \"1945: 40+ MILLION\""
+   }
+  }
+ },
+ {
+  "n": 110,
+  "time": "11:44",
+  "file": "110_11m44s.png",
+  "scene": "a stick man shocked at a big lump bill in his hands",
+  "request": {
+   "index": 110,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man shocked at a big lump bill in his hands"
+   }
+  }
+ },
+ {
+  "n": 111,
+  "time": "11:50",
+  "file": "111_11m50s.png",
+  "scene": "an empty piggy bank next to a tax bill, label \"1943\"",
+  "request": {
+   "index": 111,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an empty piggy bank next to a tax bill, label \"1943\""
+   }
+  }
+ },
+ {
+  "n": 112,
+  "time": "11:58",
+  "file": "112_11m58s.png",
+  "scene": "a boss hand taking a slice from a paycheck before the worker reaches it, then a department store with sign \"MACY'S\" and a stick man labeled \"RUML\"",
+  "request": {
+   "index": 112,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a boss hand taking a slice from a paycheck before the worker reaches it, then a department store with sign \"MACY'S\" and a stick man labeled \"RUML\""
+   }
+  }
+ },
+ {
+  "n": 113,
+  "time": "12:03",
+  "file": "113_12m03s.png",
+  "scene": "a simple department store with sign \"MACY'S\", stick man with a briefcase presenting a paycheck idea",
+  "request": {
+   "index": 113,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple department store with sign \"MACY'S\", stick man with a briefcase presenting a paycheck idea"
+   }
+  }
+ },
+ {
+  "n": 114,
+  "time": "12:09",
+  "file": "114_12m09s.png",
+  "scene": "a tiny group of rich stick men, a red arrow, a huge crowd of ordinary stick people",
+  "request": {
+   "index": 114,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny group of rich stick men, a red arrow, a huge crowd of ordinary stick people"
+   }
+  }
+ },
+ {
+  "n": 115,
+  "time": "12:15",
+  "file": "115_12m15s.png",
+  "scene": "a stick man pointing at himself with a paycheck, label \"TODAY\"",
+  "request": {
+   "index": 115,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man pointing at himself with a paycheck, label \"TODAY\""
+   }
+  }
+ },
+ {
+  "n": 116,
+  "time": "12:22",
+  "file": "116_12m22s.png",
+  "scene": "ten coins in a row, seven colored yellow, label \"INCOME + PAYROLL\"",
+  "request": {
+   "index": 116,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: ten coins in a row, seven colored yellow, label \"INCOME + PAYROLL\""
+   }
+  }
+ },
+ {
+  "n": 117,
+  "time": "12:28",
+  "file": "117_12m28s.png",
+  "scene": "a simple medical cross and an old couple on a bench holding hands, then one small coin labeled \"3\u00a2\"",
+  "request": {
+   "index": 117,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a simple medical cross and an old couple on a bench holding hands, then one small coin labeled \"3\u00a2\""
+   }
+  }
+ },
+ {
+  "n": 118,
+  "time": "12:35",
+  "file": "118_12m35s.png",
+  "scene": "a swap arrow circle between a ship crate and a paycheck, red question mark",
+  "request": {
+   "index": 118,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a swap arrow circle between a ship crate and a paycheck, red question mark"
+   }
+  }
+ },
+ {
+  "n": 119,
+  "time": "12:41",
+  "file": "119_12m41s.png",
+  "scene": "stick economists of different hats all shaking their heads together",
+  "request": {
+   "index": 119,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: stick economists of different hats all shaking their heads together"
+   }
+  }
+ },
+ {
+  "n": 120,
+  "time": "12:47",
+  "file": "120_12m47s.png",
+  "scene": "a small ship crate trying to lift a giant government building and failing",
+  "request": {
+   "index": 120,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a small ship crate trying to lift a giant government building and failing"
+   }
+  }
+ },
+ {
+  "n": 121,
+  "time": "12:52",
+  "file": "121_12m52s.png",
+  "scene": "a light bulb and the handwritten word \"LESSON\"",
+  "request": {
+   "index": 121,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a light bulb and the handwritten word \"LESSON\""
+   }
+  }
+ },
+ {
+  "n": 122,
+  "time": "13:00",
+  "file": "122_13m00s.png",
+  "scene": "a loud megaphone shaped tax form with a name line on it, next to a price tag whispering \"shh\"",
+  "request": {
+   "index": 122,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a loud megaphone shaped tax form with a name line on it, next to a price tag whispering \"shh\""
+   }
+  }
+ },
+ {
+  "n": 123,
+  "time": "13:06",
+  "file": "123_13m06s.png",
+  "scene": "an old stick great grandmother and great grandfather with a house bill and a shovel",
+  "request": {
+   "index": 123,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an old stick great grandmother and great grandfather with a house bill and a shovel"
+   }
+  }
+ },
+ {
+  "n": 124,
+  "time": "13:12",
+  "file": "124_13m12s.png",
+  "scene": "a modern stick man holding both a paycheck and a shopping bag, each with a coin",
+  "request": {
+   "index": 124,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a modern stick man holding both a paycheck and a shopping bag, each with a coin"
+   }
+  }
+ },
+ {
+  "n": 125,
+  "time": "13:18",
+  "file": "125_13m18s.png",
+  "scene": "a stick man with two big question marks, one over a visible coin, one over a hidden coin behind a price tag",
+  "request": {
+   "index": 125,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man with two big question marks, one over a visible coin, one over a hidden coin behind a price tag"
+   }
+  }
+ },
+ {
+  "n": 126,
+  "time": "13:23",
+  "file": "126_13m23s.png",
+  "scene": "a stick man calmly reading a receipt with a smile and a light bulb",
+  "request": {
+   "index": 126,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a stick man calmly reading a receipt with a smile and a light bulb"
+   }
+  }
+ },
+ {
+  "n": 127,
+  "time": "13:29",
+  "file": "127_13m29s.png",
+  "scene": "three doors labeled \"CASH\", \"PRICES\", \"SHOVEL\" and a stick man choosing",
+  "request": {
+   "index": 127,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: three doors labeled \"CASH\", \"PRICES\", \"SHOVEL\" and a stick man choosing"
+   }
+  }
+ },
+ {
+  "n": 128,
+  "time": "13:34",
+  "file": "128_13m34s.png",
+  "scene": "a comment speech bubble box and a stick man typing on a simple computer",
+  "request": {
+   "index": 128,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a comment speech bubble box and a stick man typing on a simple computer"
+   }
+  }
+ },
+ {
+  "n": 129,
+  "time": "13:38",
+  "file": "129_13m38s.png",
+  "scene": "a red button labeled \"SUBSCRIBE\" with a hand cursor, text \"WHY WE WORK\"",
+  "request": {
+   "index": 129,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a red button labeled \"SUBSCRIBE\" with a hand cursor, text \"WHY WE WORK\""
+   }
+  }
+ },
+ {
+  "n": 130,
+  "time": "13:42",
+  "file": "130_13m42s.png",
+  "scene": "an open brown wallet with tiny old coins, a tiny whiskey barrel and shovel popping out, a stick man waving goodbye",
+  "request": {
+   "index": 130,
+   "params": {
+    "model": "auto",
+    "use_case": "illustration",
+    "aspect_ratio": "16:9",
+    "resolution": "1k",
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: an open brown wallet with tiny old coins, a tiny whiskey barrel and shovel popping out, a stick man waving goodbye"
+   }
+  }
+ }
+]
