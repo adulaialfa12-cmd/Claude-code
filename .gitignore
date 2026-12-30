@@ -8,3 +8,4 @@ stills/
 __pycache__/
 videos/income-tax/*.zip
 videos/income-tax/*.mp4
+videos/income-tax/shorts/*.mp4
