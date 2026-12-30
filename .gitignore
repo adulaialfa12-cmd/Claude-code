@@ -7,3 +7,4 @@ stills/
 *.wav
 __pycache__/
 videos/income-tax/*.zip
+videos/income-tax/*.mp4

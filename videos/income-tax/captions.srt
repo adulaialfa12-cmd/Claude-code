@@ -1,0 +1,520 @@
+1
+00:00:00,000 --> 00:00:06,000
+In 1900, an American could work all year, collect every paycheck, and never send the
+
+2
+00:00:06,000 --> 00:00:14,000
+federal government a single dollar of income tax. No forms. No deadline in April. Nothing taken out
+
+3
+00:00:14,000 --> 00:00:21,000
+before the money reached your hand. So here is the puzzle. The country still had an army, a navy,
+
+4
+00:00:21,000 --> 00:00:28,000
+courts, lighthouses, and post offices. Somebody was paying for all of it. Who? Very likely,
+
+5
+00:00:28,000 --> 00:00:34,000
+people who never saw a bill. In this video, we'll follow the money. We'll see how ordinary
+
+6
+00:00:34,000 --> 00:00:41,000
+Americans paid taxes through a bottle of whiskey, a new shirt, a cow in the yard, and even a shovel.
+
+7
+00:00:41,000 --> 00:00:48,000
+We'll see how the income tax arrived, vanished, got struck down, and came back. And by the end,
+
+8
+00:00:48,000 --> 00:00:53,000
+you'll look at your own paycheck a little differently. Let's start with the size of
+
+9
+00:00:53,000 --> 00:00:59,000
+the thing being paid for. In 1900, all federal spending added up to less than 3% of the whole
+
+10
+00:00:59,000 --> 00:01:06,000
+economy. Today, it is more than a fifth. There was no Social Security, no Medicare,
+
+11
+00:01:06,000 --> 00:01:12,000
+no interstate highways. The army was tiny in peacetime. For many families, the federal
+
+12
+00:01:12,000 --> 00:01:18,000
+government showed up mostly as the post office. If you got sick, you paid the doctor yourself,
+
+13
+00:01:18,000 --> 00:01:24,000
+or you went without. If you grew old, you leaned on your savings, your children, or,
+
+14
+00:01:24,000 --> 00:01:30,000
+in the worst case, the county poorhouse. So Washington needed far less money. It also
+
+15
+00:01:30,000 --> 00:01:35,000
+had another trick. It owned enormous amounts of land, much of it taken from native nations
+
+16
+00:01:35,000 --> 00:01:42,000
+through war and pressured treaties, and it sold that land to raise cash. But land sales could not
+
+17
+00:01:42,000 --> 00:01:48,000
+carry a government forever. It needed a steady income, and one of the first places it looked
+
+18
+00:01:48,000 --> 00:01:56,000
+was inside a whiskey barrel. It's 1791. The United States is brand new, and it is deep in debt from
+
+19
+00:01:56,000 --> 00:02:02,000
+the Revolution. Alexander Hamilton, the first Treasury Secretary, has a plan. Put a tax on
+
+20
+00:02:02,000 --> 00:02:09,000
+distilled spirits. Whiskey is a drink, and a tax on drink is easy to defend. But travel west,
+
+21
+00:02:09,000 --> 00:02:15,000
+over the mountains, to the frontier of Pennsylvania. Here, a farmer grows more grain than his family
+
+22
+00:02:15,000 --> 00:02:22,000
+can eat. Hauling sacks of it to market over rough trails is slow and costly. Turn that grain into
+
+23
+00:02:22,000 --> 00:02:28,000
+whiskey, though, and it takes up far less room, and it doesn't rot. People on the frontier often
+
+24
+00:02:28,000 --> 00:02:33,000
+had very little cash, so whiskey itself was traded like money. Now imagine a tax on it,
+
+25
+00:02:33,000 --> 00:02:40,000
+payable in cash. To that farmer, this was not a tax on a luxury. It was a tax on his wallet.
+
+26
+00:02:40,000 --> 00:02:47,000
+And if he was taken to court, the federal court sat in Philadelphia, about 300 miles from Pittsburgh.
+
+27
+00:02:47,000 --> 00:02:54,000
+Anger turned into violence. Some tax collectors were tarred and feathered. By 1794, it had become
+
+28
+00:02:54,000 --> 00:03:00,000
+an open rebellion, and President George Washington sent about 13,000 troops to put it down.
+
+29
+00:03:00,000 --> 00:03:07,000
+The new government had made its point. It could tax, and it could enforce. But the whiskey tax
+
+30
+00:03:07,000 --> 00:03:14,000
+stayed unpopular, and after Thomas Jefferson became president in 1801, it was repealed.
+
+31
+00:03:14,000 --> 00:03:20,000
+So Washington leaned on a different tax, one that almost nobody had to hand over in person.
+
+32
+00:03:20,000 --> 00:03:27,000
+And that was its genius. It was called the tariff. A tariff is a tax on goods coming into the
+
+33
+00:03:27,000 --> 00:03:32,000
+The importer pays it at the port. Then the importer raises the price. The shopkeeper
+
+34
+00:03:32,000 --> 00:03:38,000
+raises it again. And when you buy the cloth, the tools, or the sugar, the tax is sitting
+
+35
+00:03:38,000 --> 00:03:46,000
+inside the price, completely silent. In the early years, tariffs supplied around 90% of federal
+
+36
+00:03:46,000 --> 00:03:51,000
+revenue. For much of the 1800s, they were the biggest source of money Washington had.
+
+37
+00:03:51,000 --> 00:03:58,000
+But tariffs did a second job. By making foreign goods more expensive, they protected American
+
+38
+00:03:58,000 --> 00:04:04,000
+factories. So the country argued about them for generations. Factory owners and many of their
+
+39
+00:04:04,000 --> 00:04:10,000
+workers often wanted them high. Many farmers, who sold their crops on world markets and bought
+
+40
+00:04:10,000 --> 00:04:17,000
+manufactured goods at home, wanted them low. In 1890, Congress passed the McKinley Tariff,
+
+41
+00:04:17,000 --> 00:04:23,000
+pushing average rates to nearly 50%. The duty on tinplate, the thin coated metal used to make tin
+
+42
+00:04:23,000 --> 00:04:30,000
+cans, more than doubled. Critics said the law taxed the necessities of life. Supporters said
+
+43
+00:04:30,000 --> 00:04:35,000
+it built American industry. Voters gave their answer that same autumn. And the party that passed
+
+44
+00:04:35,000 --> 00:04:43,000
+it lost badly in the House of Representatives. Economists still study that law. One well-known
+
+45
+00:04:43,000 --> 00:04:48,000
+analysis found that it helped the American tinplate industry grow about 10 years sooner,
+
+46
+00:04:48,000 --> 00:04:55,000
+but that the cost to buyers outweighed the gain. A rich family buys more than a poor family,
+
+47
+00:04:55,000 --> 00:05:01,000
+but not endlessly more. A poor family spends almost everything it earns. So a tax hidden in
+
+48
+00:05:01,000 --> 00:05:07,000
+prices tends to take a bigger bite from those with less. Notice that and keep it in mind.
+
+49
+00:05:07,000 --> 00:05:14,000
+It is about to matter a great deal. But first, there is a tax collector we haven't met yet.
+
+50
+00:05:14,000 --> 00:05:21,000
+This one didn't wait at the port. He came to your house. For most Americans in the 1800s,
+
+51
+00:05:21,000 --> 00:05:27,000
+the tax they actually felt was local. Above all, it was the property tax. And property did not just
+
+52
+00:05:27,000 --> 00:05:34,000
+mean your house and your land. In many places, it meant almost everything you owned. Your horses,
+
+53
+00:05:34,000 --> 00:05:41,000
+your cows, your wagon, your furniture, even your watch. A local assessor, often one of your own
+
+54
+00:05:41,000 --> 00:05:47,000
+neighbors, elected to the job, came to put a value on it all. You can guess what happened next.
+
+55
+00:05:47,000 --> 00:05:54,000
+A barn is hard to hide. A gold watch slips into a drawer. Money lent to a friend is invisible.
+
+56
+00:05:54,000 --> 00:05:59,000
+Assessors who wanted to be elected again did not always look very hard. So farmers,
+
+57
+00:05:59,000 --> 00:06:04,000
+whose wealth stood out in the open field, often felt they paid more than their share,
+
+58
+00:06:04,000 --> 00:06:09,000
+while people with paper wealth slipped through. In the slave states, this same system reached
+
+59
+00:06:09,000 --> 00:06:17,000
+its cruelest form. Human beings were listed and taxed as property. Then there was the poll tax,
+
+60
+00:06:17,000 --> 00:06:24,000
+a flat charge per head, usually on adult men. It was the same amount whether you were rich or poor.
+
+61
+00:06:24,000 --> 00:06:30,000
+Later, in parts of the South, poll taxes became a weapon to keep black citizens,
+
+62
+00:06:30,000 --> 00:06:36,000
+and many poor white citizens, from voting. And in many states, there was one tax you could pay
+
+63
+00:06:36,000 --> 00:06:43,000
+with your own back. It was called statute labor, or working out your road tax. When the season came,
+
+64
+00:06:43,000 --> 00:06:49,000
+the men of a district gathered with shovels, teams, and plows and repaired the local roads
+
+65
+00:06:49,000 --> 00:06:56,000
+for a few days. In Michigan, you could instead pay 62 and a half cents for each day you owed.
+
+66
+00:06:56,000 --> 00:07:04,000
+In Alabama, as late as 1913, the law required 10 days of labor, or $5. About half the states
+
+67
+00:07:04,000 --> 00:07:10,000
+still used some form of this system in the early 1900s. So picture your weekend,
+
+68
+00:07:10,000 --> 00:07:15,000
+no tax form on the table, just a shovel, a muddy road, and your neighbors.
+
+69
+00:07:15,000 --> 00:07:21,000
+So what was daily life actually like, with no income tax? It is tempting to imagine people
+
+70
+00:07:21,000 --> 00:07:28,000
+keeping every penny and living well. The numbers tell a tighter story. In 1901,
+
+71
+00:07:28,000 --> 00:07:32,000
+a large government survey looked at how American families spent their money.
+
+72
+00:07:32,000 --> 00:07:40,000
+The average family spent about $769 in a whole year. More than 40% of it went to food. By the
+
+73
+00:07:40,000 --> 00:07:48,000
+early 2000s, that share was about 13%. Housing took nearly a quarter. Clothing took another 14%.
+
+74
+00:07:48,000 --> 00:07:55,000
+Food, shelter, and clothes swallowed about four out of every five dollars. What was left
+
+75
+00:07:55,000 --> 00:08:02,000
+had to cover fuel, the doctor, a funeral, a bad month, and anything you might call fun.
+
+76
+00:08:02,000 --> 00:08:06,000
+Many families stretched their income by growing vegetables, raising chickens,
+
+77
+00:08:06,000 --> 00:08:13,000
+mending clothes, taking in boarders, or sending children to work. So no, the lack of an income
+
+78
+00:08:13,000 --> 00:08:18,000
+tax did not make most people rich. Their taxes were still there, tucked inside the price of a
+
+79
+00:08:18,000 --> 00:08:25,000
+shirt or a glass of beer. And that raised an uncomfortable question. If a laborer paid tax
+
+80
+00:08:25,000 --> 00:08:30,000
+every time he bought something, what was a millionaire with a huge income paying
+
+81
+00:08:30,000 --> 00:08:36,000
+compared with what he could afford? America had already tried one answer.
+
+82
+00:08:36,000 --> 00:08:44,000
+In 1861, the Civil War began, and the bills were staggering. Tariffs could not cover them.
+
+83
+00:08:44,000 --> 00:08:51,000
+So Congress did something new. It taxed incomes. The following year, it expanded the law and
+
+84
+00:08:51,000 --> 00:08:57,000
+created a Commissioner of Internal Revenue to collect the money. Under the 1862 version,
+
+85
+00:08:57,000 --> 00:09:05,000
+incomes above $600 were taxed at 3%, and incomes above $10,000 at 5%.
+
+86
+00:09:05,000 --> 00:09:12,000
+$600 was a solid yearly income then. So many working people owed nothing on their wages.
+
+87
+00:09:12,000 --> 00:09:17,000
+The government also taxed all sorts of other goods to pay for the war.
+
+88
+00:09:17,000 --> 00:09:25,000
+Then, the fighting ended. The pressure to repeal grew, and in 1872, the income tax was gone.
+
+89
+00:09:25,000 --> 00:09:32,000
+It had been a wartime tool, and the war was over. In the late 1800s, huge industrial fortunes rose,
+
+90
+00:09:32,000 --> 00:09:38,000
+while many farmers and workers struggled. Reformers argued that tariffs made ordinary
+
+91
+00:09:38,000 --> 00:09:47,000
+people carry the load. In 1894, Congress tried again, with a 2% tax on incomes above $4,000.
+
+92
+00:09:47,000 --> 00:09:55,000
+It did not last long. In 1895, in a case called Pollock v. Farmers' Loan and Trust,
+
+93
+00:09:55,000 --> 00:10:01,000
+the Supreme Court struck it down. The Court ruled that key parts of it were a direct tax,
+
+94
+00:10:01,000 --> 00:10:06,000
+which the Constitution said had to be divided among the states by population.
+
+95
+00:10:06,000 --> 00:10:12,000
+In practice, that made it almost impossible. There was only one way around the Court.
+
+96
+00:10:12,000 --> 00:10:19,000
+Change the Constitution itself. Yet on February 3rd, 1913, the 16th Amendment was ratified,
+
+97
+00:10:19,000 --> 00:10:24,000
+allowing Congress to tax incomes without dividing the tax among the states.
+
+98
+00:10:24,000 --> 00:10:30,000
+There was a surprising ally in this story, the movement to ban alcohol. Remember that
+
+99
+00:10:30,000 --> 00:10:37,000
+whiskey tax? Liquor taxes had long since returned, and by the early 1900s, they brought in roughly
+
+100
+00:10:37,000 --> 00:10:44,000
+a third of federal revenue, maybe more. So anyone who wanted prohibition faced a blunt question.
+
+101
+00:10:44,000 --> 00:10:50,000
+How will the government replace the money? An income tax offered an answer. Six years after
+
+102
+00:10:50,000 --> 00:10:55,000
+the Income Tax Amendment, the Prohibition Amendment was ratified. Historians debate
+
+103
+00:10:55,000 --> 00:11:02,000
+how much one caused the other, but many believe the income tax made prohibition far easier to sell.
+
+104
+00:11:02,000 --> 00:11:09,000
+And that first modern income tax was gentle. It started at 1%. A single person owed nothing on
+
+105
+00:11:09,000 --> 00:11:16,000
+the first $3,000, which was far more than a typical family earned. The very top rate was 7%,
+
+106
+00:11:16,000 --> 00:11:23,000
+on income above half a million dollars. Only a few percent of Americans, at most, paid it at all.
+
+107
+00:11:23,000 --> 00:11:30,000
+So if it was that small, how did it end up on your paycheck? The answer is another war.
+
+108
+00:11:30,000 --> 00:11:37,000
+In 1939, only about 4 million Americans paid income tax. To fight the Second World War,
+
+109
+00:11:37,000 --> 00:11:44,000
+Congress lowered the line where the tax began, and by 1945, more than 40 million were paying.
+
+110
+00:11:44,000 --> 00:11:50,000
+But there was a problem. Most people paid in lumps, long after earning the money, and many
+
+111
+00:11:50,000 --> 00:11:58,000
+had never saved for a tax bill before. So in 1943 came withholding. Your employer took the tax out
+
+112
+00:11:58,000 --> 00:12:03,000
+of your pay before you ever touched it. One of its best-known champions was Beardsley Rummel,
+
+113
+00:12:03,000 --> 00:12:09,000
+the treasurer of Macy's department store. When the war ended, withholding stayed. In one lifetime,
+
+114
+00:12:09,000 --> 00:12:15,000
+the income tax had gone from a tax on the few to a tax on the many. So what does this mean for you
+
+115
+00:12:15,000 --> 00:12:22,000
+today? By recent official estimates, roughly seven of every ten federal dollars now come from
+
+116
+00:12:22,000 --> 00:12:28,000
+individual income taxes and payroll taxes, the ones that fund programs like Social Security
+
+117
+00:12:28,000 --> 00:12:35,000
+and Medicare. Tariffs, once the giant, brought in only about three cents of each dollar in the
+
+118
+00:12:35,000 --> 00:12:41,000
+latest fiscal year. You may have heard the idea of swapping the income tax back out for tariffs.
+
+119
+00:12:41,000 --> 00:12:47,000
+People disagree about what tariffs are good for, but economists from quite different schools of
+
+120
+00:12:47,000 --> 00:12:52,000
+thought have concluded that tariffs alone could not come close to replacing the income tax for
+
+121
+00:12:52,000 --> 00:13:00,000
+a government this size. The deeper lesson is simpler. A tax can be loud or quiet. The loud
+
+122
+00:13:00,000 --> 00:13:06,000
+one arrives as a form with your name on it. The quiet one hides inside a price. Your great-great
+
+123
+00:13:06,000 --> 00:13:12,000
+grandparents mostly paid the quiet kind, plus a property bill and maybe a few days on the road.
+
+124
+00:13:12,000 --> 00:13:18,000
+You pay both. So the next time you look at a payslip or a receipt, ask two questions.
+
+125
+00:13:18,000 --> 00:13:23,000
+What am I paying that I can see? And what am I paying that I can't? That small habit will help
+
+126
+00:13:23,000 --> 00:13:29,000
+you understand your own money and the arguments you hear about it. Now I'd love to hear from you.
+
+127
+00:13:29,000 --> 00:13:34,000
+If you had to choose, would you rather pay your taxes in cash, hidden in prices,
+
+128
+00:13:34,000 --> 00:13:38,000
+or with a few days of roadwork? Tell me in the comments.
+
+129
+00:13:38,000 --> 00:13:42,000
+And if you enjoy learning how work and money got this way,
+
+130
+00:13:42,000 --> 00:13:46,400
+subscribe to Why We Work. There is much more history hiding in your wallet.
+
