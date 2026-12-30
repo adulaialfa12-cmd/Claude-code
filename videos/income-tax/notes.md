@@ -10,6 +10,7 @@ Angle: Americans without an income tax were still taxed, mostly through prices, 
 ## Voiceover
 2,214 words. 13:46 total. Voice "BALDE 1" (sp0M69jsB2DII2YW0cWt), eleven_multilingual_v2, one take.
 Order: voiceover-part1.mp3 (8:36), then voiceover-part2.mp3 (5:10).
+Single file: voiceover-full.mp3 (the two parts joined with a 0.6 s pause).
 ElevenLabs flow: yoPkxtV2mwlaRXWqAE6y
 
 ## Sources (checked via search-result summaries; open and confirm before upload)
