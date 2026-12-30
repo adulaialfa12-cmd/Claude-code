@@ -33,3 +33,6 @@ ElevenLabs flow: yoPkxtV2mwlaRXWqAE6y
 
 ## Check before upload
 - "Seven of every ten federal dollars" is computed from CBO mid-year projections (2,365 + 1,521 of about 5,400 billion), not final FY2026 category totals.
+
+## Thumbnail
+Three options in thumbnails/ (1280x720). Recommended: A (STILL TAXED). Title stays: How Did Americans Live Before Income Tax?
