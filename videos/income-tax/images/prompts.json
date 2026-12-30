@@ -1811,7 +1811,7 @@
   "n": 114,
   "time": "12:09",
   "file": "114_12m09s.png",
-  "scene": "a tiny group of rich stick men, a red arrow, a huge crowd of ordinary stick people",
+  "scene": "long line of stick people with paychecks at a TAXES booth, red arrow (remade)",
   "request": {
    "index": 114,
    "params": {
@@ -1819,7 +1819,7 @@
     "use_case": "illustration",
     "aspect_ratio": "16:9",
     "resolution": "1k",
-    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: a tiny group of rich stick men, a red arrow, a huge crowd of ordinary stick people"
+    "prompt": "A horizontal 16:9 widescreen composition of an intentionally bad, amateur MS Paint drawing. Simple childish stick-man drawing style, wobbly hand-drawn thick uneven black outlines, flat colors only, completely white background, mostly empty space, centered composition. Extremely basic facial expressions, dot eyes, simple stick figure humans with round heads and line bodies. Drawn with basic shapes like squares and circles. Zero shading, zero 3D elements, zero cinematic lighting. Keep everything fully inside the frame with margin. Any handwritten text must be exactly the quoted words, spelled correctly; no other text. Scene: long line of stick people with paychecks at a TAXES booth, red arrow"
    }
   }
  },
