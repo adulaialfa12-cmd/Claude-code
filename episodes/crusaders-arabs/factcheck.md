@@ -2,12 +2,12 @@
 
 Method: web search summaries only. The source pages are blocked by this session's network, so no full text was read.
 
-## Needs a fix
+## Fixed (re-recorded as fix_wine.mp3, spliced into narration.mp3, video rebuilt)
 - Wine seller (about 2:24 to 2:57). The Frank "sold wine for the merchants": he carried a bottle round, announced it himself, and his pay was the wine in that bottle.
   The script makes him the owner who has it announced. The 2:40 picture (a separate town crier) is wrong for the same reason.
   Nablus as the setting is supported.
 
-Proposed wording (not yet recorded):
+New wording:
 > Now picture a street in the city of Nablus. A Frank there sells wine for the merchants. To find buyers, he pours some into a bottle and walks around, shouting that so and so the merchant has just opened a cask, and whoever wants some can find it at this address. And his fee for this advertising job? According to Usama, the wine in that bottle.
 > It is a tiny detail. But look at what it shows. A product, a merchant, a public announcement, and a worker paid in goods. Usama went on to mock this man over what happened in his own home. Yet this way of moving stock clearly worked.
 

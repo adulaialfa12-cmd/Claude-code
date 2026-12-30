@@ -2,19 +2,15 @@
 # Run from this folder:  python3 build_video.py      (needs ffmpeg)
 import json, subprocess
 
-pictures = json.load(open("image_prompts.json"))
+timeline = json.load(open("timeline.json"))  # [start in seconds, picture]
 length = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
     "format=duration", "-of", "csv=p=0", "narration.mp3"]))
 
-def seconds(stamp):
-    m, s = stamp.split(":")
-    return int(m) * 60 + int(s)
-
-starts = [seconds(p["time"]) for p in pictures] + [length]
+starts = [t for t, _ in timeline] + [length]
 with open("video_list.txt", "w") as out:
-    for i, p in enumerate(pictures):
-        out.write(f"file 'images/{p['file']}'\nduration {starts[i+1] - starts[i]:.3f}\n")
-    out.write(f"file 'images/{pictures[-1]['file']}'\n")  # ffmpeg needs the last one twice
+    for i, (_, name) in enumerate(timeline):
+        out.write(f"file 'images/{name}'\nduration {starts[i+1] - starts[i]:.3f}\n")
+    out.write(f"file 'images/{timeline[-1][1]}'\n")  # ffmpeg needs the last one twice
 
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y",
     "-f", "concat", "-safe", "0", "-i", "video_list.txt", "-i", "narration.mp3",
