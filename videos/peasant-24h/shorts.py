@@ -30,7 +30,7 @@ FIXES = {"Shore.": "Schor.", "Harriet,": "heriot,", "merchant.": "merchet.", "vi
 SHORTS = [
     ("1-fire", ["YOUR HOUSE", "COULD BURN"], [(122.35, 147.8)]),
     ("2-150-days", ["DID PEASANTS WORK", "LESS THAN YOU?"], [(406.35, 454.4)]),
-    ("3-cow", ["THE LORD TAKES", "YOUR BEST COW"], [(476.5, 517.35)]),
+    ("3-cow", ["COULD A LORD", "TAKE YOUR COW?"], [(476.5, 517.35)]),
     ("4-hue-and-cry", ["HEAR SHOUTING?", "YOU HAVE TO RUN"], [(571.05, 599.45)]),
 ]
 
