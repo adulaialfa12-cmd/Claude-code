@@ -3,7 +3,7 @@
 import difflib, json, os, re, subprocess
 
 SHORTS = [  # file name, headline, parts of the long video as (start, end) in seconds
-    ("1-hatchet", "THE MONK WHO SAID\\NNO TO A KING", [(0, 24.6), (487.6, 531.9)]),
+    ("1-hatchet", "THE MONK WHO SAID\\NNO TO A KING", [(0, 25.25), (487.6, 531.9)]),
     ("2-prince", "A PRINCE ROBBED\\NTHE SAFEST VAULT", [(413.7, "prince.")]),
     ("3-friday13", "FRIDAY THE 13TH:\\NTHE TEMPLARS FALL", [(593.5, 656.3)]),
     ("4-check", "DID THE TEMPLARS\\NINVENT THE CHECK?", [(248.6, 304.0)]),
@@ -45,7 +45,7 @@ for name, title, parts in SHORTS:
     lines, offset = [], 0.0
     for start, end in parts:
         group = []
-        picked = [(w, t) for w, t in zip(script, times) if start - 0.1 <= t[0] < end - 0.2]
+        picked = [(w, t) for w, t in zip(script, times) if start - 0.1 <= t[0] and (t[0] + t[1]) / 2 < end]
         for n, (w, t) in enumerate(picked):
             group.append((w, t))
             if len(group) == 4 or w[-1] in ".?!,:" or n == len(picked) - 1:
