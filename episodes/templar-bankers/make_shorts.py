@@ -3,7 +3,7 @@
 import difflib, json, os, re, subprocess
 
 SHORTS = [  # file name, headline, parts of the long video as (start, end) in seconds
-    ("1-hatchet", "THE MONK WHO SAID\\NNO TO A KING", [(0, 25.25), (487.6, 531.9)]),
+    ("1-hatchet", "THE MONK WHO SAID\\NNO TO A KING", [(0, 25.25), (488.0, 531.9)]),
     ("2-prince", "A PRINCE ROBBED\\NTHE SAFEST VAULT", [(413.7, "prince.")]),
     ("3-friday13", "FRIDAY THE 13TH:\\NTHE TEMPLARS FALL", [(593.5, 656.3)]),
     ("4-check", "DID THE TEMPLARS\\NINVENT THE CHECK?", [(248.6, 304.0)]),
