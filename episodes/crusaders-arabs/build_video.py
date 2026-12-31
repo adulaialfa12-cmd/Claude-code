@@ -9,8 +9,8 @@ length = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries
 starts = [t for t, _ in timeline] + [length]
 with open("video_list.txt", "w") as out:
     for i, (_, name) in enumerate(timeline):
-        out.write(f"file 'images/{name}'\nduration {starts[i+1] - starts[i]:.3f}\n")
-    out.write(f"file 'images/{timeline[-1][1]}'\n")  # ffmpeg needs the last one twice
+        out.write(f"file 'images_by_time/{name}'\nduration {starts[i+1] - starts[i]:.3f}\n")
+    out.write(f"file 'images_by_time/{timeline[-1][1]}'\n")  # ffmpeg needs the last one twice
 
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y",
     "-f", "concat", "-safe", "0", "-i", "video_list.txt", "-i", "narration.mp3",
